@@ -1,0 +1,592 @@
+{
+  "id": "tl-imbentaryo-ng-hayop-at-manok-1950-2026",
+  "name": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026)",
+  "title": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026)",
+  "description": "Bilang ng kalabaw, baka, kambing, baboy, manok at pato sa Pilipinas (libong ulo) tuwing ika-1 ng Enero ng bawat taon na may datos, mula 1950 hanggang 2026. Mula sa PSA OpenSTAT.",
+  "category": "agriculture",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__LP__INV__NEW/0012E4FILP0.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__LP__INV__NEW/0012E4FILP0.px/",
+  "updated": "2026-11",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "carabao_thousand_heads",
+      "label": "Carabao Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "cattle_thousand_heads",
+      "label": "Cattle Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "goat_thousand_heads",
+      "label": "Goat Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "swine_thousand_heads",
+      "label": "Swine Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "chicken_thousand_heads",
+      "label": "Chicken Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "duck_thousand_heads",
+      "label": "Duck Thousand Heads",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1950,
+      "carabao_thousand_heads": 1903,
+      "cattle_thousand_heads": 698,
+      "goat_thousand_heads": 355,
+      "swine_thousand_heads": 3899,
+      "chicken_thousand_heads": 25235,
+      "duck_thousand_heads": 709
+    },
+    {
+      "year": 1955,
+      "carabao_thousand_heads": 3279,
+      "cattle_thousand_heads": 806,
+      "goat_thousand_heads": 459,
+      "swine_thousand_heads": 5289,
+      "chicken_thousand_heads": 44584,
+      "duck_thousand_heads": 1696
+    },
+    {
+      "year": 1960,
+      "carabao_thousand_heads": 3696,
+      "cattle_thousand_heads": 1110,
+      "goat_thousand_heads": 617,
+      "swine_thousand_heads": 6573,
+      "chicken_thousand_heads": 52335,
+      "duck_thousand_heads": 2231
+    },
+    {
+      "year": 1965,
+      "carabao_thousand_heads": 3346,
+      "cattle_thousand_heads": 1560,
+      "goat_thousand_heads": 606,
+      "swine_thousand_heads": 6938,
+      "chicken_thousand_heads": 56929,
+      "duck_thousand_heads": 1478
+    },
+    {
+      "year": 1970,
+      "carabao_thousand_heads": 4432,
+      "cattle_thousand_heads": 1679,
+      "goat_thousand_heads": 772,
+      "swine_thousand_heads": 6456,
+      "chicken_thousand_heads": 56999,
+      "duck_thousand_heads": 2132
+    },
+    {
+      "year": 1971,
+      "carabao_thousand_heads": 4556,
+      "cattle_thousand_heads": 1795,
+      "goat_thousand_heads": 924,
+      "swine_thousand_heads": 7050,
+      "chicken_thousand_heads": 56512,
+      "duck_thousand_heads": 2352
+    },
+    {
+      "year": 1972,
+      "carabao_thousand_heads": 4711,
+      "cattle_thousand_heads": 1933,
+      "goat_thousand_heads": 1083,
+      "swine_thousand_heads": 7742,
+      "chicken_thousand_heads": 50103,
+      "duck_thousand_heads": 2600
+    },
+    {
+      "year": 1973,
+      "carabao_thousand_heads": 4937,
+      "cattle_thousand_heads": 2099,
+      "goat_thousand_heads": 1248,
+      "swine_thousand_heads": 8627,
+      "chicken_thousand_heads": 49965,
+      "duck_thousand_heads": 2906
+    },
+    {
+      "year": 1976,
+      "carabao_thousand_heads": 2725,
+      "cattle_thousand_heads": 1737,
+      "goat_thousand_heads": 785,
+      "swine_thousand_heads": 6489,
+      "chicken_thousand_heads": 45671,
+      "duck_thousand_heads": 4104
+    },
+    {
+      "year": 1977,
+      "carabao_thousand_heads": 2897,
+      "cattle_thousand_heads": 1723,
+      "goat_thousand_heads": 1104,
+      "swine_thousand_heads": 5696,
+      "chicken_thousand_heads": 45289,
+      "duck_thousand_heads": 4228
+    },
+    {
+      "year": 1978,
+      "carabao_thousand_heads": 2959,
+      "cattle_thousand_heads": 1820,
+      "goat_thousand_heads": 1290,
+      "swine_thousand_heads": 6910,
+      "chicken_thousand_heads": 58892,
+      "duck_thousand_heads": 5395
+    },
+    {
+      "year": 1979,
+      "carabao_thousand_heads": 2803,
+      "cattle_thousand_heads": 1833,
+      "goat_thousand_heads": 1374,
+      "swine_thousand_heads": 7445,
+      "chicken_thousand_heads": 49320,
+      "duck_thousand_heads": 5338
+    },
+    {
+      "year": 1980,
+      "carabao_thousand_heads": 2870,
+      "cattle_thousand_heads": 1912,
+      "goat_thousand_heads": 1691,
+      "swine_thousand_heads": 7934,
+      "chicken_thousand_heads": 52568,
+      "duck_thousand_heads": 4725
+    },
+    {
+      "year": 1981,
+      "carabao_thousand_heads": 2850,
+      "cattle_thousand_heads": 1940,
+      "goat_thousand_heads": 1696,
+      "swine_thousand_heads": 7758,
+      "chicken_thousand_heads": 57724,
+      "duck_thousand_heads": 4783
+    },
+    {
+      "year": 1982,
+      "carabao_thousand_heads": 2908,
+      "cattle_thousand_heads": 1942,
+      "goat_thousand_heads": 1783,
+      "swine_thousand_heads": 7802,
+      "chicken_thousand_heads": 59718,
+      "duck_thousand_heads": 4711
+    },
+    {
+      "year": 1983,
+      "carabao_thousand_heads": 2946,
+      "cattle_thousand_heads": 1938,
+      "goat_thousand_heads": 1859,
+      "swine_thousand_heads": 7984,
+      "chicken_thousand_heads": 62253,
+      "duck_thousand_heads": 5267
+    },
+    {
+      "year": 1984,
+      "carabao_thousand_heads": 3021,
+      "cattle_thousand_heads": 1849,
+      "goat_thousand_heads": 2362,
+      "swine_thousand_heads": 7612,
+      "chicken_thousand_heads": 59161,
+      "duck_thousand_heads": 5761
+    },
+    {
+      "year": 1985,
+      "carabao_thousand_heads": 2983,
+      "cattle_thousand_heads": 1786,
+      "goat_thousand_heads": 2191,
+      "swine_thousand_heads": 7304,
+      "chicken_thousand_heads": 52399,
+      "duck_thousand_heads": 5221
+    },
+    {
+      "year": 1986,
+      "carabao_thousand_heads": 2984,
+      "cattle_thousand_heads": 1814,
+      "goat_thousand_heads": 2177,
+      "swine_thousand_heads": 7275,
+      "chicken_thousand_heads": 53007,
+      "duck_thousand_heads": 5208
+    },
+    {
+      "year": 1987,
+      "carabao_thousand_heads": 2865,
+      "cattle_thousand_heads": 1747,
+      "goat_thousand_heads": 2016,
+      "swine_thousand_heads": 7038,
+      "chicken_thousand_heads": 53248,
+      "duck_thousand_heads": 5252
+    },
+    {
+      "year": 1988,
+      "carabao_thousand_heads": 2890,
+      "cattle_thousand_heads": 1700,
+      "goat_thousand_heads": 2120,
+      "swine_thousand_heads": 7581,
+      "chicken_thousand_heads": 60321,
+      "duck_thousand_heads": 5833
+    },
+    {
+      "year": 1989,
+      "carabao_thousand_heads": 2842,
+      "cattle_thousand_heads": 1682,
+      "goat_thousand_heads": 2212,
+      "swine_thousand_heads": 7909,
+      "chicken_thousand_heads": 70017,
+      "duck_thousand_heads": 6501
+    },
+    {
+      "year": 1990,
+      "carabao_thousand_heads": 2765,
+      "cattle_thousand_heads": 1630,
+      "goat_thousand_heads": 2136,
+      "swine_thousand_heads": 8000,
+      "chicken_thousand_heads": 82302,
+      "duck_thousand_heads": 7356
+    },
+    {
+      "year": 1991,
+      "carabao_thousand_heads": 2647,
+      "cattle_thousand_heads": 1677,
+      "goat_thousand_heads": 2159,
+      "swine_thousand_heads": 8079,
+      "chicken_thousand_heads": 78240,
+      "duck_thousand_heads": 8268
+    },
+    {
+      "year": 1992,
+      "carabao_thousand_heads": 2577,
+      "cattle_thousand_heads": 1731,
+      "goat_thousand_heads": 2306,
+      "swine_thousand_heads": 8022,
+      "chicken_thousand_heads": 81525,
+      "duck_thousand_heads": 8348
+    },
+    {
+      "year": 1993,
+      "carabao_thousand_heads": 2576,
+      "cattle_thousand_heads": 1915,
+      "goat_thousand_heads": 2562,
+      "swine_thousand_heads": 7954,
+      "chicken_thousand_heads": 87158,
+      "duck_thousand_heads": 8707
+    },
+    {
+      "year": 1994,
+      "carabao_thousand_heads": 2560,
+      "cattle_thousand_heads": 1936,
+      "goat_thousand_heads": 2633,
+      "swine_thousand_heads": 8227,
+      "chicken_thousand_heads": 93201,
+      "duck_thousand_heads": 8187
+    },
+    {
+      "year": 1995,
+      "carabao_thousand_heads": 2708,
+      "cattle_thousand_heads": 2021,
+      "goat_thousand_heads": 2828,
+      "swine_thousand_heads": 8941,
+      "chicken_thousand_heads": 96216,
+      "duck_thousand_heads": 9072
+    },
+    {
+      "year": 1996,
+      "carabao_thousand_heads": 2841,
+      "cattle_thousand_heads": 2128,
+      "goat_thousand_heads": 2982,
+      "swine_thousand_heads": 9026,
+      "chicken_thousand_heads": 115782,
+      "duck_thousand_heads": 9470
+    },
+    {
+      "year": 1997,
+      "carabao_thousand_heads": 2988,
+      "cattle_thousand_heads": 2266,
+      "goat_thousand_heads": 3025,
+      "swine_thousand_heads": 9752,
+      "chicken_thousand_heads": 134963,
+      "duck_thousand_heads": 8923
+    },
+    {
+      "year": 1998,
+      "carabao_thousand_heads": 3013,
+      "cattle_thousand_heads": 2377,
+      "goat_thousand_heads": 3085,
+      "swine_thousand_heads": 10210,
+      "chicken_thousand_heads": 138521,
+      "duck_thousand_heads": 8824
+    },
+    {
+      "year": 1999,
+      "carabao_thousand_heads": 3006,
+      "cattle_thousand_heads": 2426,
+      "goat_thousand_heads": 3051,
+      "swine_thousand_heads": 10397,
+      "chicken_thousand_heads": 113789,
+      "duck_thousand_heads": 8614
+    },
+    {
+      "year": 2000,
+      "carabao_thousand_heads": 3024,
+      "cattle_thousand_heads": 2479,
+      "goat_thousand_heads": 3151,
+      "swine_thousand_heads": 10711,
+      "chicken_thousand_heads": 115187,
+      "duck_thousand_heads": 9265
+    },
+    {
+      "year": 2001,
+      "carabao_thousand_heads": 3066,
+      "cattle_thousand_heads": 2496,
+      "goat_thousand_heads": 3215,
+      "swine_thousand_heads": 11063,
+      "chicken_thousand_heads": 115607,
+      "duck_thousand_heads": 9987
+    },
+    {
+      "year": 2002,
+      "carabao_thousand_heads": 3122,
+      "cattle_thousand_heads": 2548,
+      "goat_thousand_heads": 3294,
+      "swine_thousand_heads": 11653,
+      "chicken_thousand_heads": 126831,
+      "duck_thousand_heads": 9911
+    },
+    {
+      "year": 2003,
+      "carabao_thousand_heads": 3180,
+      "cattle_thousand_heads": 2557,
+      "goat_thousand_heads": 3270,
+      "swine_thousand_heads": 12364,
+      "chicken_thousand_heads": 128515,
+      "duck_thousand_heads": 9807
+    },
+    {
+      "year": 2004,
+      "carabao_thousand_heads": 3270,
+      "cattle_thousand_heads": 2593,
+      "goat_thousand_heads": 3358,
+      "swine_thousand_heads": 12562,
+      "chicken_thousand_heads": 122010,
+      "duck_thousand_heads": 10211
+    },
+    {
+      "year": 2005,
+      "carabao_thousand_heads": 3327,
+      "cattle_thousand_heads": 2548,
+      "goat_thousand_heads": 3535,
+      "swine_thousand_heads": 12140,
+      "chicken_thousand_heads": 136003,
+      "duck_thousand_heads": 10439
+    },
+    {
+      "year": 2006,
+      "carabao_thousand_heads": 3361,
+      "cattle_thousand_heads": 2520,
+      "goat_thousand_heads": 3736,
+      "swine_thousand_heads": 13047,
+      "chicken_thousand_heads": 134333,
+      "duck_thousand_heads": 11147
+    },
+    {
+      "year": 2007,
+      "carabao_thousand_heads": 3384,
+      "cattle_thousand_heads": 2566,
+      "goat_thousand_heads": 4049,
+      "swine_thousand_heads": 13459,
+      "chicken_thousand_heads": 135640,
+      "duck_thousand_heads": 10162
+    },
+    {
+      "year": 2008,
+      "carabao_thousand_heads": 3339,
+      "cattle_thousand_heads": 2566,
+      "goat_thousand_heads": 4174,
+      "swine_thousand_heads": 13701,
+      "chicken_thousand_heads": 154272,
+      "duck_thousand_heads": 10508
+    },
+    {
+      "year": 2009,
+      "carabao_thousand_heads": 3321,
+      "cattle_thousand_heads": 2586,
+      "goat_thousand_heads": 4222,
+      "swine_thousand_heads": 13596,
+      "chicken_thousand_heads": 158663,
+      "duck_thousand_heads": 10577
+    },
+    {
+      "year": 2010,
+      "carabao_thousand_heads": 3270,
+      "cattle_thousand_heads": 2571,
+      "goat_thousand_heads": 4178,
+      "swine_thousand_heads": 13398,
+      "chicken_thousand_heads": 158984,
+      "duck_thousand_heads": 10268
+    },
+    {
+      "year": 2011,
+      "carabao_thousand_heads": 3075,
+      "cattle_thousand_heads": 2518,
+      "goat_thousand_heads": 3882,
+      "swine_thousand_heads": 12303,
+      "chicken_thousand_heads": 162813,
+      "duck_thousand_heads": 10126
+    },
+    {
+      "year": 2012,
+      "carabao_thousand_heads": 2964,
+      "cattle_thousand_heads": 2493,
+      "goat_thousand_heads": 3715,
+      "swine_thousand_heads": 11863,
+      "chicken_thousand_heads": 164192,
+      "duck_thousand_heads": 10011
+    },
+    {
+      "year": 2013,
+      "carabao_thousand_heads": 2913,
+      "cattle_thousand_heads": 2498,
+      "goat_thousand_heads": 3694,
+      "swine_thousand_heads": 11843,
+      "chicken_thousand_heads": 166386,
+      "duck_thousand_heads": 10135
+    },
+    {
+      "year": 2014,
+      "carabao_thousand_heads": 2847,
+      "cattle_thousand_heads": 2512,
+      "goat_thousand_heads": 3696,
+      "swine_thousand_heads": 11802,
+      "chicken_thousand_heads": 167671,
+      "duck_thousand_heads": 9886
+    },
+    {
+      "year": 2015,
+      "carabao_thousand_heads": 2855,
+      "cattle_thousand_heads": 2534,
+      "goat_thousand_heads": 3674,
+      "swine_thousand_heads": 12000,
+      "chicken_thousand_heads": 176469,
+      "duck_thousand_heads": 10067
+    },
+    {
+      "year": 2016,
+      "carabao_thousand_heads": 2877,
+      "cattle_thousand_heads": 2554,
+      "goat_thousand_heads": 3663,
+      "swine_thousand_heads": 12479,
+      "chicken_thousand_heads": 178793,
+      "duck_thousand_heads": 10519
+    },
+    {
+      "year": 2017,
+      "carabao_thousand_heads": 2882,
+      "cattle_thousand_heads": 2548,
+      "goat_thousand_heads": 3710,
+      "swine_thousand_heads": 12428,
+      "chicken_thousand_heads": 175317,
+      "duck_thousand_heads": 10842
+    },
+    {
+      "year": 2018,
+      "carabao_thousand_heads": 2883,
+      "cattle_thousand_heads": 2554,
+      "goat_thousand_heads": 3725,
+      "swine_thousand_heads": 12604,
+      "chicken_thousand_heads": 175772,
+      "duck_thousand_heads": 11220
+    },
+    {
+      "year": 2019,
+      "carabao_thousand_heads": 2874,
+      "cattle_thousand_heads": 2535,
+      "goat_thousand_heads": 3756,
+      "swine_thousand_heads": 12709,
+      "chicken_thousand_heads": 186370,
+      "duck_thousand_heads": 11577
+    },
+    {
+      "year": 2020,
+      "carabao_thousand_heads": 2866,
+      "cattle_thousand_heads": 2542,
+      "goat_thousand_heads": 3813,
+      "swine_thousand_heads": 12796,
+      "chicken_thousand_heads": 178265,
+      "duck_thousand_heads": 11794
+    },
+    {
+      "year": 2021,
+      "carabao_thousand_heads": 2849,
+      "cattle_thousand_heads": 2605,
+      "goat_thousand_heads": 3868,
+      "swine_thousand_heads": 9943,
+      "chicken_thousand_heads": 176820,
+      "duck_thousand_heads": 12512
+    },
+    {
+      "year": 2022,
+      "carabao_thousand_heads": 2774,
+      "cattle_thousand_heads": 2578,
+      "goat_thousand_heads": 3908,
+      "swine_thousand_heads": 9426,
+      "chicken_thousand_heads": 185102,
+      "duck_thousand_heads": 12000
+    },
+    {
+      "year": 2023,
+      "carabao_thousand_heads": 2776,
+      "cattle_thousand_heads": 2581,
+      "goat_thousand_heads": 3902,
+      "swine_thousand_heads": 9766,
+      "chicken_thousand_heads": 191203,
+      "duck_thousand_heads": 13519
+    },
+    {
+      "year": 2024,
+      "carabao_thousand_heads": 2706,
+      "cattle_thousand_heads": 2606,
+      "goat_thousand_heads": 3824,
+      "swine_thousand_heads": 9566,
+      "chicken_thousand_heads": 199831,
+      "duck_thousand_heads": 14028
+    },
+    {
+      "year": 2025,
+      "carabao_thousand_heads": 2648,
+      "cattle_thousand_heads": 2547,
+      "goat_thousand_heads": 3728,
+      "swine_thousand_heads": 8747,
+      "chicken_thousand_heads": 206433,
+      "duck_thousand_heads": 13931
+    },
+    {
+      "year": 2026,
+      "carabao_thousand_heads": 2604,
+      "cattle_thousand_heads": 2513,
+      "goat_thousand_heads": 3558,
+      "swine_thousand_heads": 8795,
+      "chicken_thousand_heads": 217233,
+      "duck_thousand_heads": 14008
+    }
+  ],
+  "meta": {
+    "title": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026) - Free Download",
+    "description": "Bilang ng kalabaw, baka, kambing, baboy, manok at pato sa Pilipinas (libong ulo) tuwing ika-1 ng Enero ng bawat taon na may datos, mula 1950 hanggang 2026. Mula sa PSA OpenSTAT. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026) | ListBase",
+    "seo_description": "Download Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026) — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__LP__INV__NEW/0012E4FILP0.px/"
+    ]
+  }
+}

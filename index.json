@@ -1,12 +1,12 @@
 {
   "lang": "tl",
-  "generated": "2026-11-27T02:22:52.740Z",
-  "total_datasets": 562,
-  "total_records": 451586,
+  "generated": "2026-11-30T02:24:23.487Z",
+  "total_datasets": 563,
+  "total_records": 451645,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "culture",
@@ -102,6 +102,34 @@
     }
   ],
   "datasets": [
+    {
+      "id": "tl-imbentaryo-ng-hayop-at-manok-1950-2026",
+      "name": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026)",
+      "category": "agriculture",
+      "record_count": 59,
+      "columns": [
+        "year",
+        "carabao_thousand_heads",
+        "cattle_thousand_heads",
+        "goat_thousand_heads",
+        "swine_thousand_heads",
+        "chicken_thousand_heads",
+        "duck_thousand_heads"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__LP__INV__NEW/0012E4FILP0.px/",
+      "updated": "2026-11",
+      "size": 17256,
+      "files": {
+        "csv": {
+          "name": "tl-imbentaryo-ng-hayop-at-manok-1950-2026_TL.csv",
+          "size": 3166
+        },
+        "xlsx": {
+          "name": "tl-imbentaryo-ng-hayop-at-manok-1950-2026_TL.xlsx",
+          "size": 9294
+        }
+      }
+    },
     {
       "id": "tl-mga-kalihim-ng-agrikultura",
       "name": "Mga Kalihim ng Agrikultura ng Pilipinas",
