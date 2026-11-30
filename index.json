@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-11-30T02:24:34.912Z",
-  "total_datasets": 564,
-  "total_records": 451797,
+  "generated": "2026-11-30T02:28:55.085Z",
+  "total_datasets": 565,
+  "total_records": 451870,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "food",
@@ -4336,6 +4336,36 @@
         "xlsx": {
           "name": "tl-mga-perang-papel-ng-piso_TL.xlsx",
           "size": 7715
+        }
+      }
+    },
+    {
+      "id": "tl-padala-ng-ofw-ayon-sa-bansang-pinagmulan",
+      "name": "Cash Remittance ng mga Overseas Filipino ayon sa Bansang Pinagmulan (2020–2024)",
+      "category": "finance",
+      "record_count": 73,
+      "columns": [
+        "country_or_source",
+        "rehiyon",
+        "total_2020",
+        "total_2021",
+        "total_2022",
+        "total_2023",
+        "total_2024",
+        "landbased_2024",
+        "seabased_2024"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C16/0052L2BOCR0.px/",
+      "updated": "2026-11",
+      "size": 22495,
+      "files": {
+        "csv": {
+          "name": "tl-padala-ng-ofw-ayon-sa-bansang-pinagmulan_TL.csv",
+          "size": 5488
+        },
+        "xlsx": {
+          "name": "tl-padala-ng-ofw-ayon-sa-bansang-pinagmulan_TL.xlsx",
+          "size": 11112
         }
       }
     },
