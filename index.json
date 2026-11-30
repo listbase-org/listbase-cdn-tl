@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-11-30T02:24:23.487Z",
-  "total_datasets": 563,
-  "total_records": 451645,
+  "generated": "2026-11-30T02:24:34.912Z",
+  "total_datasets": 564,
+  "total_records": 451797,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "geography",
@@ -4456,6 +4456,33 @@
         "xlsx": {
           "name": "tl-presyo-ng-sariwang-isda-ayon-sa-rehiyon_TL.xlsx",
           "size": 18627
+        }
+      }
+    },
+    {
+      "id": "tl-presyong-tingi-ng-bigas-ayon-sa-rehiyon",
+      "name": "Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025)",
+      "category": "food",
+      "record_count": 152,
+      "columns": [
+        "lugar",
+        "antas",
+        "year",
+        "well_milled_rice_php_per_kg",
+        "regular_milled_rice_php_per_kg",
+        "special_rice_php_per_kg"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN01.px/",
+      "updated": "2026-11",
+      "size": 37106,
+      "files": {
+        "csv": {
+          "name": "tl-presyong-tingi-ng-bigas-ayon-sa-rehiyon_TL.csv",
+          "size": 10078
+        },
+        "xlsx": {
+          "name": "tl-presyong-tingi-ng-bigas-ayon-sa-rehiyon_TL.xlsx",
+          "size": 11866
         }
       }
     },

@@ -1,0 +1,1272 @@
+{
+  "id": "tl-presyong-tingi-ng-bigas-ayon-sa-rehiyon",
+  "name": "Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025)",
+  "title": "Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025)",
+  "description": "Taunang karaniwang presyong tingi (piso bawat kilo) ng well-milled, regular-milled at special na bigas sa buong Pilipinas at sa bawat rehiyon mula 2018 hanggang 2025. Mula sa PSA OpenSTAT.",
+  "category": "food",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN01.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN01.px/",
+  "updated": "2026-11",
+  "record_count": 152,
+  "columns": [
+    {
+      "key": "lugar",
+      "label": "Lugar",
+      "type": "string"
+    },
+    {
+      "key": "antas",
+      "label": "Antas",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "well_milled_rice_php_per_kg",
+      "label": "Well Milled Rice Php Per Kg",
+      "type": "number"
+    },
+    {
+      "key": "regular_milled_rice_php_per_kg",
+      "label": "Regular Milled Rice Php Per Kg",
+      "type": "number"
+    },
+    {
+      "key": "special_rice_php_per_kg",
+      "label": "Special Rice Php Per Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 47.23,
+      "regular_milled_rice_php_per_kg": 43.37,
+      "special_rice_php_per_kg": 54.53
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 45.24,
+      "regular_milled_rice_php_per_kg": 41.16,
+      "special_rice_php_per_kg": 54.3
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.51,
+      "regular_milled_rice_php_per_kg": 39.05,
+      "special_rice_php_per_kg": 52.76
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 43.18,
+      "regular_milled_rice_php_per_kg": 38.28,
+      "special_rice_php_per_kg": 52.66
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.58,
+      "regular_milled_rice_php_per_kg": 39.15,
+      "special_rice_php_per_kg": 53.09
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.41,
+      "regular_milled_rice_php_per_kg": 42.8,
+      "special_rice_php_per_kg": 56.84
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.58,
+      "regular_milled_rice_php_per_kg": 50.41,
+      "special_rice_php_per_kg": 64.2
+    },
+    {
+      "lugar": "Philippines",
+      "antas": "Bansa",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 49.21,
+      "regular_milled_rice_php_per_kg": 42.95,
+      "special_rice_php_per_kg": 58.96
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 44.68,
+      "regular_milled_rice_php_per_kg": 39.01,
+      "special_rice_php_per_kg": 56.03
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 41.99,
+      "regular_milled_rice_php_per_kg": 37.44,
+      "special_rice_php_per_kg": 56.01
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 42.06,
+      "regular_milled_rice_php_per_kg": 37.22,
+      "special_rice_php_per_kg": 55.45
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.8,
+      "regular_milled_rice_php_per_kg": 38.28,
+      "special_rice_php_per_kg": 54.76
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.12,
+      "regular_milled_rice_php_per_kg": 38.98,
+      "special_rice_php_per_kg": 52.95
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 45.64,
+      "regular_milled_rice_php_per_kg": 41.04,
+      "special_rice_php_per_kg": 54.79
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 52.76,
+      "regular_milled_rice_php_per_kg": 45.28,
+      "special_rice_php_per_kg": 61.06
+    },
+    {
+      "lugar": "NCR - National Capital Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 48.79,
+      "regular_milled_rice_php_per_kg": 41.17,
+      "special_rice_php_per_kg": 57.58
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 44.92,
+      "regular_milled_rice_php_per_kg": 42.92,
+      "special_rice_php_per_kg": 50.91
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 43.37,
+      "regular_milled_rice_php_per_kg": 40.98,
+      "special_rice_php_per_kg": 49.91
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 41.98,
+      "regular_milled_rice_php_per_kg": 38.35,
+      "special_rice_php_per_kg": 48.18
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.93,
+      "regular_milled_rice_php_per_kg": 38.16,
+      "special_rice_php_per_kg": 47.76
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.63,
+      "regular_milled_rice_php_per_kg": 39.2,
+      "special_rice_php_per_kg": 48.92
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 46.86,
+      "regular_milled_rice_php_per_kg": 41.98,
+      "special_rice_php_per_kg": 52.22
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.23,
+      "regular_milled_rice_php_per_kg": 49.74,
+      "special_rice_php_per_kg": 61.05
+    },
+    {
+      "lugar": "CAR - Cordillera Administrative Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 50.34,
+      "regular_milled_rice_php_per_kg": 44.27,
+      "special_rice_php_per_kg": 57.86
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 42.8,
+      "regular_milled_rice_php_per_kg": 38.72,
+      "special_rice_php_per_kg": 51.25
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 42.96,
+      "regular_milled_rice_php_per_kg": 38.48,
+      "special_rice_php_per_kg": 51.83
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 41.42,
+      "regular_milled_rice_php_per_kg": 36.4,
+      "special_rice_php_per_kg": 50.55
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 41.11,
+      "regular_milled_rice_php_per_kg": 36.35,
+      "special_rice_php_per_kg": 51.14
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 40.48,
+      "regular_milled_rice_php_per_kg": 36.7,
+      "special_rice_php_per_kg": 50.87
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 43.9,
+      "regular_milled_rice_php_per_kg": 40.14,
+      "special_rice_php_per_kg": 53.98
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 52.29,
+      "regular_milled_rice_php_per_kg": 47.84,
+      "special_rice_php_per_kg": 61.32
+    },
+    {
+      "lugar": "I - Ilocos Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 44.74,
+      "regular_milled_rice_php_per_kg": 39.99,
+      "special_rice_php_per_kg": 54.05
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 46.33,
+      "regular_milled_rice_php_per_kg": 40.14,
+      "special_rice_php_per_kg": 51.37
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 46.33,
+      "regular_milled_rice_php_per_kg": 38.01,
+      "special_rice_php_per_kg": 52.86
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 44.82,
+      "regular_milled_rice_php_per_kg": 35.13,
+      "special_rice_php_per_kg": 51.69
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 44.79,
+      "regular_milled_rice_php_per_kg": 35.44,
+      "special_rice_php_per_kg": 53.25
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 44.53,
+      "regular_milled_rice_php_per_kg": 35.5,
+      "special_rice_php_per_kg": 53.07
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 48.57,
+      "regular_milled_rice_php_per_kg": 39.49,
+      "special_rice_php_per_kg": 56.22
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.72,
+      "regular_milled_rice_php_per_kg": 47.17,
+      "special_rice_php_per_kg": 62.32
+    },
+    {
+      "lugar": "II - Cagayan Valley",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 45.8,
+      "regular_milled_rice_php_per_kg": 36.85,
+      "special_rice_php_per_kg": 56.36
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 46.39,
+      "regular_milled_rice_php_per_kg": 40.58,
+      "special_rice_php_per_kg": 52.92
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 43.77,
+      "regular_milled_rice_php_per_kg": 38.75,
+      "special_rice_php_per_kg": 52.67
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 42.84,
+      "regular_milled_rice_php_per_kg": 36.99,
+      "special_rice_php_per_kg": 53.25
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 44.17,
+      "regular_milled_rice_php_per_kg": 37.34,
+      "special_rice_php_per_kg": 52.99
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 44.25,
+      "regular_milled_rice_php_per_kg": 38.22,
+      "special_rice_php_per_kg": 54.02
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.95,
+      "regular_milled_rice_php_per_kg": 42.38,
+      "special_rice_php_per_kg": 57.19
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.26,
+      "regular_milled_rice_php_per_kg": 50.31,
+      "special_rice_php_per_kg": 62.5
+    },
+    {
+      "lugar": "III - Central Luzon",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 48.47,
+      "regular_milled_rice_php_per_kg": 41.42,
+      "special_rice_php_per_kg": 58.93
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 44.66,
+      "regular_milled_rice_php_per_kg": 41.81,
+      "special_rice_php_per_kg": 51.27
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 43.57,
+      "regular_milled_rice_php_per_kg": 40.39,
+      "special_rice_php_per_kg": 51.83
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 41.72,
+      "regular_milled_rice_php_per_kg": 38.44,
+      "special_rice_php_per_kg": 50.09
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.41,
+      "regular_milled_rice_php_per_kg": 38.08,
+      "special_rice_php_per_kg": 50.73
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.28,
+      "regular_milled_rice_php_per_kg": 38.7,
+      "special_rice_php_per_kg": 51.53
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 45.78,
+      "regular_milled_rice_php_per_kg": 41.78,
+      "special_rice_php_per_kg": 53.87
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 53.42,
+      "regular_milled_rice_php_per_kg": 48.39,
+      "special_rice_php_per_kg": 59.01
+    },
+    {
+      "lugar": "IV-A - CALABARZON",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 48.64,
+      "regular_milled_rice_php_per_kg": 42.87,
+      "special_rice_php_per_kg": 55.16
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 45.01,
+      "regular_milled_rice_php_per_kg": 42.9,
+      "special_rice_php_per_kg": 51.2
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 44.07,
+      "regular_milled_rice_php_per_kg": 40.92,
+      "special_rice_php_per_kg": 54
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.07,
+      "regular_milled_rice_php_per_kg": 39.64,
+      "special_rice_php_per_kg": 51.77
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.4,
+      "regular_milled_rice_php_per_kg": 39.35,
+      "special_rice_php_per_kg": 51.19
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.74,
+      "regular_milled_rice_php_per_kg": 40.25,
+      "special_rice_php_per_kg": 51.72
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.17,
+      "regular_milled_rice_php_per_kg": 43.04,
+      "special_rice_php_per_kg": 55.93
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 54.3,
+      "regular_milled_rice_php_per_kg": 49.71,
+      "special_rice_php_per_kg": 63.88
+    },
+    {
+      "lugar": "MIMAROPA Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 49.28,
+      "regular_milled_rice_php_per_kg": 43.49,
+      "special_rice_php_per_kg": 61.68
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 44.92,
+      "regular_milled_rice_php_per_kg": 41.86,
+      "special_rice_php_per_kg": 47.62
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 43.13,
+      "regular_milled_rice_php_per_kg": 39.12,
+      "special_rice_php_per_kg": 47.07
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 41.66,
+      "regular_milled_rice_php_per_kg": 37.86,
+      "special_rice_php_per_kg": 45.32
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 41.62,
+      "regular_milled_rice_php_per_kg": 38.21,
+      "special_rice_php_per_kg": 49.19
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 42.16,
+      "regular_milled_rice_php_per_kg": 38.86,
+      "special_rice_php_per_kg": 49.67
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 46.13,
+      "regular_milled_rice_php_per_kg": 42.62,
+      "special_rice_php_per_kg": 53.97
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.22,
+      "regular_milled_rice_php_per_kg": 51.54,
+      "special_rice_php_per_kg": 62.08
+    },
+    {
+      "lugar": "V - Bicol Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 47.44,
+      "regular_milled_rice_php_per_kg": 42.77,
+      "special_rice_php_per_kg": 56.81
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 45.88,
+      "regular_milled_rice_php_per_kg": 43.06,
+      "special_rice_php_per_kg": 54.68
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 45.1,
+      "regular_milled_rice_php_per_kg": 41.43,
+      "special_rice_php_per_kg": 56.78
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.45,
+      "regular_milled_rice_php_per_kg": 38.73,
+      "special_rice_php_per_kg": 55.77
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 41.18,
+      "regular_milled_rice_php_per_kg": 36,
+      "special_rice_php_per_kg": 54.62
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 41.69,
+      "regular_milled_rice_php_per_kg": 36.64,
+      "special_rice_php_per_kg": 54.19
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 44.96,
+      "regular_milled_rice_php_per_kg": 39.49,
+      "special_rice_php_per_kg": 57.08
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.86,
+      "regular_milled_rice_php_per_kg": 47.23,
+      "special_rice_php_per_kg": 63.84
+    },
+    {
+      "lugar": "VI - Western Visayas",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 50.22,
+      "regular_milled_rice_php_per_kg": 42.23,
+      "special_rice_php_per_kg": 57.95
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 49.21,
+      "regular_milled_rice_php_per_kg": 45.34,
+      "special_rice_php_per_kg": 55.06
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 50.13,
+      "regular_milled_rice_php_per_kg": 42.69,
+      "special_rice_php_per_kg": 56.22
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 46.81,
+      "regular_milled_rice_php_per_kg": 40.26,
+      "special_rice_php_per_kg": 56.15
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 45.06,
+      "regular_milled_rice_php_per_kg": 40.03,
+      "special_rice_php_per_kg": 54.05
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 44.62,
+      "regular_milled_rice_php_per_kg": 41.92,
+      "special_rice_php_per_kg": 54.57
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 49.22,
+      "regular_milled_rice_php_per_kg": 45.29,
+      "special_rice_php_per_kg": 59.2
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 58.55,
+      "regular_milled_rice_php_per_kg": 53.07,
+      "special_rice_php_per_kg": 63.38
+    },
+    {
+      "lugar": "Negros Island Region (NIR)",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 52.48,
+      "regular_milled_rice_php_per_kg": 46.34,
+      "special_rice_php_per_kg": 61.6
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 56.96,
+      "regular_milled_rice_php_per_kg": 49.52,
+      "special_rice_php_per_kg": 93.34
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 54.11,
+      "regular_milled_rice_php_per_kg": 47.12,
+      "special_rice_php_per_kg": 90.12
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 51.72,
+      "regular_milled_rice_php_per_kg": 44.95,
+      "special_rice_php_per_kg": 86.71
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 49.97,
+      "regular_milled_rice_php_per_kg": 42.65,
+      "special_rice_php_per_kg": 85.34
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 49.2,
+      "regular_milled_rice_php_per_kg": 43.1,
+      "special_rice_php_per_kg": 87.19
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 51.78,
+      "regular_milled_rice_php_per_kg": 45.91,
+      "special_rice_php_per_kg": 93.39
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 57.52,
+      "regular_milled_rice_php_per_kg": 52.54,
+      "special_rice_php_per_kg": 106.3
+    },
+    {
+      "lugar": "VII - Central Visayas",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 53.85,
+      "regular_milled_rice_php_per_kg": 44.41,
+      "special_rice_php_per_kg": 92.61
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 48.89,
+      "regular_milled_rice_php_per_kg": 43.47,
+      "special_rice_php_per_kg": 54.36
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 46.24,
+      "regular_milled_rice_php_per_kg": 40.85,
+      "special_rice_php_per_kg": 52.84
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 44.82,
+      "regular_milled_rice_php_per_kg": 39.33,
+      "special_rice_php_per_kg": 50.57
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 44.95,
+      "regular_milled_rice_php_per_kg": 39.55,
+      "special_rice_php_per_kg": 52.95
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 44.72,
+      "regular_milled_rice_php_per_kg": 40.4,
+      "special_rice_php_per_kg": 53.2
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 48.38,
+      "regular_milled_rice_php_per_kg": 43.6,
+      "special_rice_php_per_kg": 55.4
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 56.94,
+      "regular_milled_rice_php_per_kg": 51.01,
+      "special_rice_php_per_kg": 63.9
+    },
+    {
+      "lugar": "VIII - Eastern Visayas",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 51.01,
+      "regular_milled_rice_php_per_kg": 44.13,
+      "special_rice_php_per_kg": 59.37
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 48.97,
+      "regular_milled_rice_php_per_kg": 46.71,
+      "special_rice_php_per_kg": 53.09
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 48.37,
+      "regular_milled_rice_php_per_kg": 45.52,
+      "special_rice_php_per_kg": 53.34
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.63,
+      "regular_milled_rice_php_per_kg": 41.02,
+      "special_rice_php_per_kg": 48.76
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.66,
+      "regular_milled_rice_php_per_kg": 38.57,
+      "special_rice_php_per_kg": 47.11
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 43.38,
+      "regular_milled_rice_php_per_kg": 39.28,
+      "special_rice_php_per_kg": 47.06
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 48.14,
+      "regular_milled_rice_php_per_kg": 44.3,
+      "special_rice_php_per_kg": 51.29
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 56.69,
+      "regular_milled_rice_php_per_kg": 51.53,
+      "special_rice_php_per_kg": 59.17
+    },
+    {
+      "lugar": "IX - Zamboanga Peninsula",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 49.77,
+      "regular_milled_rice_php_per_kg": 44.19,
+      "special_rice_php_per_kg": 52.69
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 46.7,
+      "regular_milled_rice_php_per_kg": 44.72,
+      "special_rice_php_per_kg": 50.82
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 45.81,
+      "regular_milled_rice_php_per_kg": 44.47,
+      "special_rice_php_per_kg": 49.64
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.49,
+      "regular_milled_rice_php_per_kg": 40.73,
+      "special_rice_php_per_kg": 49.97
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.19,
+      "regular_milled_rice_php_per_kg": 39.54,
+      "special_rice_php_per_kg": 49.34
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 42.38,
+      "regular_milled_rice_php_per_kg": 40.11,
+      "special_rice_php_per_kg": 47.68
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.71,
+      "regular_milled_rice_php_per_kg": 44.52,
+      "special_rice_php_per_kg": 53.09
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 56.61,
+      "regular_milled_rice_php_per_kg": 51.91,
+      "special_rice_php_per_kg": 63.21
+    },
+    {
+      "lugar": "X - Northern Mindanao",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 50.72,
+      "regular_milled_rice_php_per_kg": 45.18,
+      "special_rice_php_per_kg": 57.27
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 49.86,
+      "regular_milled_rice_php_per_kg": 43.76,
+      "special_rice_php_per_kg": 57.78
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 44.91,
+      "regular_milled_rice_php_per_kg": 39.6,
+      "special_rice_php_per_kg": 54.6
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 42.85,
+      "regular_milled_rice_php_per_kg": 38.37,
+      "special_rice_php_per_kg": 52.4
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 41.73,
+      "regular_milled_rice_php_per_kg": 37.37,
+      "special_rice_php_per_kg": 49.35
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 42.45,
+      "regular_milled_rice_php_per_kg": 38.5,
+      "special_rice_php_per_kg": 50.23
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.21,
+      "regular_milled_rice_php_per_kg": 43.45,
+      "special_rice_php_per_kg": 54.95
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 56.38,
+      "regular_milled_rice_php_per_kg": 52.1,
+      "special_rice_php_per_kg": 60.23
+    },
+    {
+      "lugar": "XI - Davao Region",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 50.54,
+      "regular_milled_rice_php_per_kg": 42.97,
+      "special_rice_php_per_kg": 55.63
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 47.39,
+      "regular_milled_rice_php_per_kg": 44.64,
+      "special_rice_php_per_kg": 53.65
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 41.44,
+      "regular_milled_rice_php_per_kg": 38.8,
+      "special_rice_php_per_kg": 51.19
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 41,
+      "regular_milled_rice_php_per_kg": 38.41,
+      "special_rice_php_per_kg": 49.01
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 40.46,
+      "regular_milled_rice_php_per_kg": 36.12,
+      "special_rice_php_per_kg": 46.46
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 40.6,
+      "regular_milled_rice_php_per_kg": 38.09,
+      "special_rice_php_per_kg": 45.99
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 45.42,
+      "regular_milled_rice_php_per_kg": 42.15,
+      "special_rice_php_per_kg": 49.8
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 53.38,
+      "regular_milled_rice_php_per_kg": 49.82,
+      "special_rice_php_per_kg": 58.24
+    },
+    {
+      "lugar": "XII - SOCCSKSARGEN",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 45.15,
+      "regular_milled_rice_php_per_kg": 40.48,
+      "special_rice_php_per_kg": 52.62
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 48.45,
+      "regular_milled_rice_php_per_kg": 46.69,
+      "special_rice_php_per_kg": 52.68
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 43.96,
+      "regular_milled_rice_php_per_kg": 42.16,
+      "special_rice_php_per_kg": 51.7
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 42.84,
+      "regular_milled_rice_php_per_kg": 40.33,
+      "special_rice_php_per_kg": 49.09
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 42.12,
+      "regular_milled_rice_php_per_kg": 38.13,
+      "special_rice_php_per_kg": 47.27
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 42.91,
+      "regular_milled_rice_php_per_kg": 39.2,
+      "special_rice_php_per_kg": 48.01
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 47.25,
+      "regular_milled_rice_php_per_kg": 42.78,
+      "special_rice_php_per_kg": 51.85
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 55.54,
+      "regular_milled_rice_php_per_kg": 50.81,
+      "special_rice_php_per_kg": 59.71
+    },
+    {
+      "lugar": "XIII - Caraga",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 47.44,
+      "regular_milled_rice_php_per_kg": 42.93,
+      "special_rice_php_per_kg": 54.28
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2018,
+      "well_milled_rice_php_per_kg": 48.18,
+      "regular_milled_rice_php_per_kg": 41.94,
+      "special_rice_php_per_kg": 51.57
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2019,
+      "well_milled_rice_php_per_kg": 45.68,
+      "regular_milled_rice_php_per_kg": 41.74,
+      "special_rice_php_per_kg": 52.42
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2020,
+      "well_milled_rice_php_per_kg": 43.77,
+      "regular_milled_rice_php_per_kg": 39.56,
+      "special_rice_php_per_kg": 50.91
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2021,
+      "well_milled_rice_php_per_kg": 44.64,
+      "regular_milled_rice_php_per_kg": 39.59,
+      "special_rice_php_per_kg": 53.03
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2022,
+      "well_milled_rice_php_per_kg": 46.73,
+      "regular_milled_rice_php_per_kg": 40.61,
+      "special_rice_php_per_kg": 55.2
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2023,
+      "well_milled_rice_php_per_kg": 50,
+      "regular_milled_rice_php_per_kg": 44.81,
+      "special_rice_php_per_kg": 58.97
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2024,
+      "well_milled_rice_php_per_kg": 56.54,
+      "regular_milled_rice_php_per_kg": 52.62,
+      "special_rice_php_per_kg": 63.35
+    },
+    {
+      "lugar": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "antas": "Rehiyon",
+      "year": 2025,
+      "well_milled_rice_php_per_kg": 49.86,
+      "regular_milled_rice_php_per_kg": 44.25,
+      "special_rice_php_per_kg": 56.94
+    }
+  ],
+  "meta": {
+    "title": "Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025) - Free Download",
+    "description": "Taunang karaniwang presyong tingi (piso bawat kilo) ng well-milled, regular-milled at special na bigas sa buong Pilipinas at sa bawat rehiyon mula 2018 hanggang 2025. Mula sa PSA OpenSTAT. Contains 152 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025) | ListBase",
+    "seo_description": "Download Karaniwang Presyong Tingi ng Bigas ayon sa Rehiyon (2018–2025) — 152 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 152 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN01.px/"
+    ]
+  }
+}
