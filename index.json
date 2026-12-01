@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-01T02:19:55.307Z",
-  "total_datasets": 567,
-  "total_records": 451905,
+  "generated": "2026-12-01T02:20:07.382Z",
+  "total_datasets": 568,
+  "total_records": 452020,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "history",
@@ -5854,6 +5854,44 @@
         "xlsx": {
           "name": "tl-mga-kalihim-ng-kalusugan_TL.xlsx",
           "size": 8836
+        }
+      }
+    },
+    {
+      "id": "tl-mga-namatay-ayon-sa-sanhi-at-buwan-2024",
+      "name": "Mga Rehistradong Namatay ayon sa Sanhi ng Kamatayan at Buwan (2024)",
+      "category": "health",
+      "record_count": 115,
+      "columns": [
+        "code",
+        "cause_of_death",
+        "level",
+        "chapter",
+        "total",
+        "january",
+        "february",
+        "march",
+        "april",
+        "may",
+        "june",
+        "july",
+        "august",
+        "september",
+        "october",
+        "november",
+        "december"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__VS__DE/0141A1BDEE8.px/",
+      "updated": "2026-12",
+      "size": 54234,
+      "files": {
+        "csv": {
+          "name": "tl-mga-namatay-ayon-sa-sanhi-at-buwan-2024_TL.csv",
+          "size": 18899
+        },
+        "xlsx": {
+          "name": "tl-mga-namatay-ayon-sa-sanhi-at-buwan-2024_TL.xlsx",
+          "size": 17467
         }
       }
     },
