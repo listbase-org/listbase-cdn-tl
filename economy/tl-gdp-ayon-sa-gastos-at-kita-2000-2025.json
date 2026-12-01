@@ -1,0 +1,419 @@
+{
+  "id": "tl-gdp-ayon-sa-gastos-at-kita-2000-2025",
+  "name": "Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025)",
+  "title": "Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025)",
+  "description": "Taunang GDP ng Pilipinas sa kasalukuyang presyo (milyong piso) at mga bahagi nito — gastos ng sambahayan at pamahalaan, pagbuo ng kapital, eksport at import, kompensasyon ng mga empleyado, operating surplus, buwis at subsidiya. Mula sa PSA OpenSTAT (Consolidated Accounts I).",
+  "category": "economy",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2B__CA/0012B5BCA01.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2B__CA/0012B5BCA01.px/",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "gdp_mln_php",
+      "label": "Gdp Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "household_consumption_mln_php",
+      "label": "Household Consumption Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "government_consumption_mln_php",
+      "label": "Government Consumption Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "gross_capital_formation_mln_php",
+      "label": "Gross Capital Formation Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "exports_mln_php",
+      "label": "Exports Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "imports_mln_php",
+      "label": "Imports Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "compensation_of_employees_mln_php",
+      "label": "Compensation Of Employees Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "gross_operating_surplus_mln_php",
+      "label": "Gross Operating Surplus Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "taxes_on_production_imports_mln_php",
+      "label": "Taxes On Production Imports Mln Php",
+      "type": "number"
+    },
+    {
+      "key": "subsidies_mln_php",
+      "label": "Subsidies Mln Php",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "gdp_mln_php": 3697556,
+      "household_consumption_mln_php": 2651809,
+      "government_consumption_mln_php": 409049,
+      "gross_capital_formation_mln_php": 579938,
+      "exports_mln_php": 1602677,
+      "imports_mln_php": 1545917,
+      "compensation_of_employees_mln_php": 1280216,
+      "gross_operating_surplus_mln_php": 2148253,
+      "taxes_on_production_imports_mln_php": 282868,
+      "subsidies_mln_php": 13781
+    },
+    {
+      "year": 2001,
+      "gdp_mln_php": 4024399,
+      "household_consumption_mln_php": 2933886,
+      "government_consumption_mln_php": 432291,
+      "gross_capital_formation_mln_php": 762429,
+      "exports_mln_php": 1656262,
+      "imports_mln_php": 1760469,
+      "compensation_of_employees_mln_php": 1360353,
+      "gross_operating_surplus_mln_php": 2395050,
+      "taxes_on_production_imports_mln_php": 276569,
+      "subsidies_mln_php": 7573
+    },
+    {
+      "year": 2002,
+      "gdp_mln_php": 4350560,
+      "household_consumption_mln_php": 3180445,
+      "government_consumption_mln_php": 446804,
+      "gross_capital_formation_mln_php": 890087,
+      "exports_mln_php": 1740471,
+      "imports_mln_php": 1907247,
+      "compensation_of_employees_mln_php": 1463896,
+      "gross_operating_surplus_mln_php": 2581514,
+      "taxes_on_production_imports_mln_php": 314361,
+      "subsidies_mln_php": 9212
+    },
+    {
+      "year": 2003,
+      "gdp_mln_php": 4717809,
+      "household_consumption_mln_php": 3467809,
+      "government_consumption_mln_php": 468536,
+      "gross_capital_formation_mln_php": 921328,
+      "exports_mln_php": 1995870,
+      "imports_mln_php": 2135734,
+      "compensation_of_employees_mln_php": 1542960,
+      "gross_operating_surplus_mln_php": 2856591,
+      "taxes_on_production_imports_mln_php": 342036,
+      "subsidies_mln_php": 23778
+    },
+    {
+      "year": 2004,
+      "gdp_mln_php": 5323904,
+      "household_consumption_mln_php": 3918376,
+      "government_consumption_mln_php": 486654,
+      "gross_capital_formation_mln_php": 1103699,
+      "exports_mln_php": 2226821,
+      "imports_mln_php": 2411646,
+      "compensation_of_employees_mln_php": 1659897,
+      "gross_operating_surplus_mln_php": 3315056,
+      "taxes_on_production_imports_mln_php": 366875,
+      "subsidies_mln_php": 17924
+    },
+    {
+      "year": 2005,
+      "gdp_mln_php": 5917282,
+      "household_consumption_mln_php": 4376060,
+      "government_consumption_mln_php": 524578,
+      "gross_capital_formation_mln_php": 1098634,
+      "exports_mln_php": 2439698,
+      "imports_mln_php": 2521687,
+      "compensation_of_employees_mln_php": 1839646,
+      "gross_operating_surplus_mln_php": 3680905,
+      "taxes_on_production_imports_mln_php": 422224,
+      "subsidies_mln_php": 25493
+    },
+    {
+      "year": 2006,
+      "gdp_mln_php": 6550417,
+      "household_consumption_mln_php": 4799974,
+      "government_consumption_mln_php": 593919,
+      "gross_capital_formation_mln_php": 1049071,
+      "exports_mln_php": 2701750,
+      "imports_mln_php": 2594298,
+      "compensation_of_employees_mln_php": 2087323,
+      "gross_operating_surplus_mln_php": 3950589,
+      "taxes_on_production_imports_mln_php": 537146,
+      "subsidies_mln_php": 24641
+    },
+    {
+      "year": 2007,
+      "gdp_mln_php": 7198245,
+      "household_consumption_mln_php": 5201191,
+      "government_consumption_mln_php": 664512,
+      "gross_capital_formation_mln_php": 1160980,
+      "exports_mln_php": 2736354,
+      "imports_mln_php": 2564792,
+      "compensation_of_employees_mln_php": 2203717,
+      "gross_operating_surplus_mln_php": 4484812,
+      "taxes_on_production_imports_mln_php": 557670,
+      "subsidies_mln_php": 47954
+    },
+    {
+      "year": 2008,
+      "gdp_mln_php": 8050201,
+      "household_consumption_mln_php": 5891606,
+      "government_consumption_mln_php": 709580,
+      "gross_capital_formation_mln_php": 1526893,
+      "exports_mln_php": 2685292,
+      "imports_mln_php": 2763170,
+      "compensation_of_employees_mln_php": 2412200,
+      "gross_operating_surplus_mln_php": 5054269,
+      "taxes_on_production_imports_mln_php": 645144,
+      "subsidies_mln_php": 61413
+    },
+    {
+      "year": 2009,
+      "gdp_mln_php": 8390421,
+      "household_consumption_mln_php": 6140884,
+      "government_consumption_mln_php": 824493,
+      "gross_capital_formation_mln_php": 1462595,
+      "exports_mln_php": 2535546,
+      "imports_mln_php": 2573096,
+      "compensation_of_employees_mln_php": 2675563,
+      "gross_operating_surplus_mln_php": 5155314,
+      "taxes_on_production_imports_mln_php": 616327,
+      "subsidies_mln_php": 56783
+    },
+    {
+      "year": 2010,
+      "gdp_mln_php": 9399451,
+      "household_consumption_mln_php": 6597705,
+      "government_consumption_mln_php": 913664,
+      "gross_capital_formation_mln_php": 1921414,
+      "exports_mln_php": 3090053,
+      "imports_mln_php": 3123386,
+      "compensation_of_employees_mln_php": 3015042,
+      "gross_operating_surplus_mln_php": 5771142,
+      "taxes_on_production_imports_mln_php": 670273,
+      "subsidies_mln_php": 57006
+    },
+    {
+      "year": 2011,
+      "gdp_mln_php": 10144661,
+      "household_consumption_mln_php": 7317487,
+      "government_consumption_mln_php": 985415,
+      "gross_capital_formation_mln_php": 2103996,
+      "exports_mln_php": 2952647,
+      "imports_mln_php": 3214885,
+      "compensation_of_employees_mln_php": 3329814,
+      "gross_operating_surplus_mln_php": 6133538,
+      "taxes_on_production_imports_mln_php": 753956,
+      "subsidies_mln_php": 72646
+    },
+    {
+      "year": 2012,
+      "gdp_mln_php": 11060589,
+      "household_consumption_mln_php": 8025008,
+      "government_consumption_mln_php": 1193675,
+      "gross_capital_formation_mln_php": 2163532,
+      "exports_mln_php": 3038020,
+      "imports_mln_php": 3359646,
+      "compensation_of_employees_mln_php": 3648634,
+      "gross_operating_surplus_mln_php": 6641159,
+      "taxes_on_production_imports_mln_php": 841199,
+      "subsidies_mln_php": 70403
+    },
+    {
+      "year": 2013,
+      "gdp_mln_php": 12050592,
+      "household_consumption_mln_php": 8677723,
+      "government_consumption_mln_php": 1303507,
+      "gross_capital_formation_mln_php": 2487510,
+      "exports_mln_php": 3154534,
+      "imports_mln_php": 3572683,
+      "compensation_of_employees_mln_php": 3936832,
+      "gross_operating_surplus_mln_php": 7247519,
+      "taxes_on_production_imports_mln_php": 947901,
+      "subsidies_mln_php": 81659
+    },
+    {
+      "year": 2014,
+      "gdp_mln_php": 13206828,
+      "household_consumption_mln_php": 9413037,
+      "government_consumption_mln_php": 1394796,
+      "gross_capital_formation_mln_php": 2763393,
+      "exports_mln_php": 3612662,
+      "imports_mln_php": 3977060,
+      "compensation_of_employees_mln_php": 4319761,
+      "gross_operating_surplus_mln_php": 7866633,
+      "taxes_on_production_imports_mln_php": 1123586,
+      "subsidies_mln_php": 103152
+    },
+    {
+      "year": 2015,
+      "gdp_mln_php": 13944157,
+      "household_consumption_mln_php": 10105734,
+      "government_consumption_mln_php": 1521536,
+      "gross_capital_formation_mln_php": 2975815,
+      "exports_mln_php": 3793934,
+      "imports_mln_php": 4452862,
+      "compensation_of_employees_mln_php": 4579149,
+      "gross_operating_surplus_mln_php": 8284102,
+      "taxes_on_production_imports_mln_php": 1170525,
+      "subsidies_mln_php": 89619
+    },
+    {
+      "year": 2016,
+      "gdp_mln_php": 15132381,
+      "household_consumption_mln_php": 10979086,
+      "government_consumption_mln_php": 1703599,
+      "gross_capital_formation_mln_php": 3725366,
+      "exports_mln_php": 4036261,
+      "imports_mln_php": 5311929,
+      "compensation_of_employees_mln_php": 5127324,
+      "gross_operating_surplus_mln_php": 9049256,
+      "taxes_on_production_imports_mln_php": 1078961,
+      "subsidies_mln_php": 123160
+    },
+    {
+      "year": 2017,
+      "gdp_mln_php": 16556651,
+      "household_consumption_mln_php": 11950864,
+      "government_consumption_mln_php": 1874770,
+      "gross_capital_formation_mln_php": 4231677,
+      "exports_mln_php": 4892870,
+      "imports_mln_php": 6393529,
+      "compensation_of_employees_mln_php": 5605915,
+      "gross_operating_surplus_mln_php": 9864549,
+      "taxes_on_production_imports_mln_php": 1243929,
+      "subsidies_mln_php": 157741
+    },
+    {
+      "year": 2018,
+      "gdp_mln_php": 18265190,
+      "household_consumption_mln_php": 13250084,
+      "government_consumption_mln_php": 2199637,
+      "gross_capital_formation_mln_php": 4959105,
+      "exports_mln_php": 5518573,
+      "imports_mln_php": 7662209,
+      "compensation_of_employees_mln_php": 6297084,
+      "gross_operating_surplus_mln_php": 10583751,
+      "taxes_on_production_imports_mln_php": 1556691,
+      "subsidies_mln_php": 172335
+    },
+    {
+      "year": 2019,
+      "gdp_mln_php": 19517863,
+      "household_consumption_mln_php": 14288333,
+      "government_consumption_mln_php": 2433439,
+      "gross_capital_formation_mln_php": 5153069,
+      "exports_mln_php": 5539739,
+      "imports_mln_php": 7896717,
+      "compensation_of_employees_mln_php": 6718910,
+      "gross_operating_surplus_mln_php": 11298212,
+      "taxes_on_production_imports_mln_php": 1695921,
+      "subsidies_mln_php": 195180
+    },
+    {
+      "year": 2020,
+      "gdp_mln_php": 17951574,
+      "household_consumption_mln_php": 13476075,
+      "government_consumption_mln_php": 2739671,
+      "gross_capital_formation_mln_php": 3129566,
+      "exports_mln_php": 4524306,
+      "imports_mln_php": 5918045,
+      "compensation_of_employees_mln_php": 6243450,
+      "gross_operating_surplus_mln_php": 10522462,
+      "taxes_on_production_imports_mln_php": 1493853,
+      "subsidies_mln_php": 308192
+    },
+    {
+      "year": 2021,
+      "gdp_mln_php": 19410614,
+      "household_consumption_mln_php": 14608547,
+      "government_consumption_mln_php": 3024017,
+      "gross_capital_formation_mln_php": 4103547,
+      "exports_mln_php": 4998628,
+      "imports_mln_php": 7324125,
+      "compensation_of_employees_mln_php": 7119311,
+      "gross_operating_surplus_mln_php": 10790004,
+      "taxes_on_production_imports_mln_php": 1699405,
+      "subsidies_mln_php": 198106
+    },
+    {
+      "year": 2022,
+      "gdp_mln_php": 22028276,
+      "household_consumption_mln_php": 16725045,
+      "government_consumption_mln_php": 3313862,
+      "gross_capital_formation_mln_php": 5437870,
+      "exports_mln_php": 6253255,
+      "imports_mln_php": 9701756,
+      "compensation_of_employees_mln_php": 8021849,
+      "gross_operating_surplus_mln_php": 12319952,
+      "taxes_on_production_imports_mln_php": 1892751,
+      "subsidies_mln_php": 206276
+    },
+    {
+      "year": 2023,
+      "gdp_mln_php": 24313563,
+      "household_consumption_mln_php": 18604458,
+      "government_consumption_mln_php": 3457699,
+      "gross_capital_formation_mln_php": 5690869,
+      "exports_mln_php": 6476367,
+      "imports_mln_php": 9915830,
+      "compensation_of_employees_mln_php": 8626643,
+      "gross_operating_surplus_mln_php": 13955665,
+      "taxes_on_production_imports_mln_php": 1917687,
+      "subsidies_mln_php": 186430
+    },
+    {
+      "year": 2024,
+      "gdp_mln_php": 26449443,
+      "household_consumption_mln_php": 20140904,
+      "government_consumption_mln_php": 3851816,
+      "gross_capital_formation_mln_php": 6262752,
+      "exports_mln_php": 6807288,
+      "imports_mln_php": 10613317,
+      "compensation_of_employees_mln_php": 9259750,
+      "gross_operating_surplus_mln_php": 15206850,
+      "taxes_on_production_imports_mln_php": 2150624,
+      "subsidies_mln_php": 167782
+    },
+    {
+      "year": 2025,
+      "gdp_mln_php": 28009935,
+      "household_consumption_mln_php": 21402164,
+      "government_consumption_mln_php": 4241487,
+      "gross_capital_formation_mln_php": 6201665,
+      "exports_mln_php": 7436732,
+      "imports_mln_php": 11272114,
+      "compensation_of_employees_mln_php": 9922149,
+      "gross_operating_surplus_mln_php": 15891613,
+      "taxes_on_production_imports_mln_php": 2325457,
+      "subsidies_mln_php": 129285
+    }
+  ],
+  "meta": {
+    "title": "Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025) - Free Download",
+    "description": "Taunang GDP ng Pilipinas sa kasalukuyang presyo (milyong piso) at mga bahagi nito — gastos ng sambahayan at pamahalaan, pagbuo ng kapital, eksport at import, kompensasyon ng mga empleyado, operating surplus, buwis at subsidiya. Mula sa PSA OpenSTAT (Consolidated Accounts I). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025) | ListBase",
+    "seo_description": "Download Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2B__CA/0012B5BCA01.px/"
+    ]
+  }
+}

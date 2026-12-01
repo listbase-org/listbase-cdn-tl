@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-11-30T02:28:55.085Z",
-  "total_datasets": 565,
-  "total_records": 451870,
+  "generated": "2026-12-01T02:19:43.532Z",
+  "total_datasets": 566,
+  "total_records": 451896,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "education",
@@ -1919,6 +1919,38 @@
         "xlsx": {
           "name": "tl-antas-ng-implasyon-ayon-sa-rehiyon-at-lalawigan_TL.xlsx",
           "size": 12235
+        }
+      }
+    },
+    {
+      "id": "tl-gdp-ayon-sa-gastos-at-kita-2000-2025",
+      "name": "Gross Domestic Product ng Pilipinas ayon sa Gastos at Kita (2000–2025)",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "gdp_mln_php",
+        "household_consumption_mln_php",
+        "government_consumption_mln_php",
+        "gross_capital_formation_mln_php",
+        "exports_mln_php",
+        "imports_mln_php",
+        "compensation_of_employees_mln_php",
+        "gross_operating_surplus_mln_php",
+        "taxes_on_production_imports_mln_php",
+        "subsidies_mln_php"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2B__CA/0012B5BCA01.px/",
+      "updated": "2026-12",
+      "size": 15245,
+      "files": {
+        "csv": {
+          "name": "tl-gdp-ayon-sa-gastos-at-kita-2000-2025_TL.csv",
+          "size": 3031
+        },
+        "xlsx": {
+          "name": "tl-gdp-ayon-sa-gastos-at-kita-2000-2025_TL.xlsx",
+          "size": 9095
         }
       }
     },
