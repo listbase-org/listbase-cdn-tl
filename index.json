@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-01T02:19:43.532Z",
-  "total_datasets": 566,
-  "total_records": 451896,
+  "generated": "2026-12-01T02:19:55.307Z",
+  "total_datasets": 567,
+  "total_records": 451905,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "sports",
@@ -15396,6 +15396,38 @@
         "xlsx": {
           "name": "tl-mga-kalihim-ng-paggawa-at-empleo_TL.xlsx",
           "size": 8733
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kasal-ayon-sa-uri-ng-seremonya",
+      "name": "Mga Rehistradong Kasal ayon sa Uri ng Seremonya (2015–2023)",
+      "category": "society",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "total",
+        "roman_catholic",
+        "civil",
+        "muslim",
+        "tribal",
+        "other_religious",
+        "not_stated",
+        "roman_catholic_share_pct",
+        "civil_share_pct",
+        "muslim_share_pct"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__VS__MA/0321A1AVMB3.px/",
+      "updated": "2026-12",
+      "size": 5505,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kasal-ayon-sa-uri-ng-seremonya_TL.csv",
+          "size": 876
+        },
+        "xlsx": {
+          "name": "tl-mga-kasal-ayon-sa-uri-ng-seremonya_TL.xlsx",
+          "size": 7476
         }
       }
     },
