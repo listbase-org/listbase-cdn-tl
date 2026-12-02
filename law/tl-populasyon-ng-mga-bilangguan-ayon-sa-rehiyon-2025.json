@@ -1,0 +1,223 @@
+{
+  "id": "tl-populasyon-ng-mga-bilangguan-ayon-sa-rehiyon-2025",
+  "name": "Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025)",
+  "title": "Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025)",
+  "description": "Bilang ng mga bilangguan, mga detenido (lalaki at babae), mga nasentensiyahan at kabuuang populasyon ng mga piitan ng BJMP ayon sa rehiyon, noong 30 Hunyo 2025 (Philippine Statistical Yearbook, PSA).",
+  "category": "law",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "number_of_jails",
+      "label": "Number Of Jails",
+      "type": "number"
+    },
+    {
+      "key": "detainees_total",
+      "label": "Detainees Total",
+      "type": "number"
+    },
+    {
+      "key": "detainees_male",
+      "label": "Detainees Male",
+      "type": "number"
+    },
+    {
+      "key": "detainees_female",
+      "label": "Detainees Female",
+      "type": "number"
+    },
+    {
+      "key": "sentenced_total",
+      "label": "Sentenced Total",
+      "type": "number"
+    },
+    {
+      "key": "jail_population_total",
+      "label": "Jail Population Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Total",
+      "number_of_jails": 484,
+      "detainees_total": 100193,
+      "detainees_male": 91800,
+      "detainees_female": 8393,
+      "sentenced_total": 14696,
+      "jail_population_total": 114889
+    },
+    {
+      "region": "NCR",
+      "number_of_jails": 40,
+      "detainees_total": 20299,
+      "detainees_male": 18072,
+      "detainees_female": 2227,
+      "sentenced_total": 3018,
+      "jail_population_total": 23317
+    },
+    {
+      "region": "CAR",
+      "number_of_jails": 20,
+      "detainees_total": 739,
+      "detainees_male": 660,
+      "detainees_female": 79,
+      "sentenced_total": 69,
+      "jail_population_total": 808
+    },
+    {
+      "region": "I - Ilocos Region",
+      "number_of_jails": 21,
+      "detainees_total": 2334,
+      "detainees_male": 2118,
+      "detainees_female": 216,
+      "sentenced_total": 55,
+      "jail_population_total": 2389
+    },
+    {
+      "region": "II - Cagayan Valley",
+      "number_of_jails": 20,
+      "detainees_total": 1772,
+      "detainees_male": 1651,
+      "detainees_female": 121,
+      "sentenced_total": 195,
+      "jail_population_total": 1967
+    },
+    {
+      "region": "III - Central Luzon",
+      "number_of_jails": 41,
+      "detainees_total": 7494,
+      "detainees_male": 6852,
+      "detainees_female": 642,
+      "sentenced_total": 1252,
+      "jail_population_total": 8746
+    },
+    {
+      "region": "IV-A CALABARZON",
+      "number_of_jails": 66,
+      "detainees_total": 15322,
+      "detainees_male": 13933,
+      "detainees_female": 1389,
+      "sentenced_total": 3957,
+      "jail_population_total": 19279
+    },
+    {
+      "region": "MIMAROPA",
+      "number_of_jails": 19,
+      "detainees_total": 2059,
+      "detainees_male": 1956,
+      "detainees_female": 103,
+      "sentenced_total": 60,
+      "jail_population_total": 2119
+    },
+    {
+      "region": "V - Bicol Region",
+      "number_of_jails": 36,
+      "detainees_total": 3524,
+      "detainees_male": 3273,
+      "detainees_female": 251,
+      "sentenced_total": 227,
+      "jail_population_total": 3751
+    },
+    {
+      "region": "VI - Western Visayas",
+      "number_of_jails": 40,
+      "detainees_total": 9713,
+      "detainees_male": 8844,
+      "detainees_female": 869,
+      "sentenced_total": 1195,
+      "jail_population_total": 10908
+    },
+    {
+      "region": "VII - Central Visayas",
+      "number_of_jails": 43,
+      "detainees_total": 14842,
+      "detainees_male": 13780,
+      "detainees_female": 1062,
+      "sentenced_total": 2888,
+      "jail_population_total": 17730
+    },
+    {
+      "region": "VIII - Eastern Visayas",
+      "number_of_jails": 37,
+      "detainees_total": 1793,
+      "detainees_male": 1703,
+      "detainees_female": 90,
+      "sentenced_total": 125,
+      "jail_population_total": 1918
+    },
+    {
+      "region": "IX - Zamboanga Peninsula",
+      "number_of_jails": 21,
+      "detainees_total": 4376,
+      "detainees_male": 4135,
+      "detainees_female": 241,
+      "sentenced_total": 147,
+      "jail_population_total": 4523
+    },
+    {
+      "region": "X - Northern Mindanao",
+      "number_of_jails": 28,
+      "detainees_total": 5769,
+      "detainees_male": 5377,
+      "detainees_female": 392,
+      "sentenced_total": 600,
+      "jail_population_total": 6369
+    },
+    {
+      "region": "XI - Davao Region",
+      "number_of_jails": 13,
+      "detainees_total": 5054,
+      "detainees_male": 4604,
+      "detainees_female": 450,
+      "sentenced_total": 477,
+      "jail_population_total": 5531
+    },
+    {
+      "region": "XII - SOCCSKSARGEN",
+      "number_of_jails": 15,
+      "detainees_total": 2259,
+      "detainees_male": 2152,
+      "detainees_female": 107,
+      "sentenced_total": 203,
+      "jail_population_total": 2462
+    },
+    {
+      "region": "XIII - Caraga",
+      "number_of_jails": 12,
+      "detainees_total": 2080,
+      "detainees_male": 1976,
+      "detainees_female": 104,
+      "sentenced_total": 125,
+      "jail_population_total": 2205
+    },
+    {
+      "region": "BARMM",
+      "number_of_jails": 12,
+      "detainees_total": 764,
+      "detainees_male": 714,
+      "detainees_female": 50,
+      "sentenced_total": 103,
+      "jail_population_total": 867
+    }
+  ],
+  "meta": {
+    "title": "Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025) - Free Download",
+    "description": "Bilang ng mga bilangguan, mga detenido (lalaki at babae), mga nasentensiyahan at kabuuang populasyon ng mga piitan ng BJMP ayon sa rehiyon, noong 30 Hunyo 2025 (Philippine Statistical Yearbook, PSA). Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025) | ListBase",
+    "seo_description": "Download Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/"
+    ]
+  }
+}

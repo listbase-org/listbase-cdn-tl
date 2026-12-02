@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-02T02:28:50.519Z",
-  "total_datasets": 571,
-  "total_records": 452120,
+  "generated": "2026-12-02T02:29:01.523Z",
+  "total_datasets": 572,
+  "total_records": 452138,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -6585,6 +6585,34 @@
         "xlsx": {
           "name": "tl-naiulat-na-krimen-ayon-sa-uri_TL.xlsx",
           "size": 8306
+        }
+      }
+    },
+    {
+      "id": "tl-populasyon-ng-mga-bilangguan-ayon-sa-rehiyon-2025",
+      "name": "Populasyon ng mga Bilangguan ng BJMP ayon sa Rehiyon (Hunyo 2025)",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "region",
+        "number_of_jails",
+        "detainees_total",
+        "detainees_male",
+        "detainees_female",
+        "sentenced_total",
+        "jail_population_total"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/",
+      "updated": "2026-12",
+      "size": 6518,
+      "files": {
+        "csv": {
+          "name": "tl-populasyon-ng-mga-bilangguan-ayon-sa-rehiyon-2025_TL.csv",
+          "size": 1144
+        },
+        "xlsx": {
+          "name": "tl-populasyon-ng-mga-bilangguan-ayon-sa-rehiyon-2025_TL.xlsx",
+          "size": 7719
         }
       }
     },
