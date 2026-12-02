@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-02T02:28:27.584Z",
-  "total_datasets": 569,
-  "total_records": 452073,
+  "generated": "2026-12-02T02:28:39.098Z",
+  "total_datasets": 570,
+  "total_records": 452085,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "politics",
@@ -6622,6 +6622,34 @@
         "xlsx": {
           "name": "tl-mga-album-ni-ogie-alcasid_TL.xlsx",
           "size": 7457
+        }
+      }
+    },
+    {
+      "id": "tl-mga-album-ni-rachelle-ann-go",
+      "name": "Mga Album ni Rachelle Ann Go",
+      "category": "music",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "title",
+        "release_date",
+        "label",
+        "album_type",
+        "certification",
+        "sales"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Rachelle_Ann_Go",
+      "updated": "2026-12",
+      "size": 4582,
+      "files": {
+        "csv": {
+          "name": "tl-mga-album-ni-rachelle-ann-go_TL.csv",
+          "size": 1139
+        },
+        "xlsx": {
+          "name": "tl-mga-album-ni-rachelle-ann-go_TL.xlsx",
+          "size": 7482
         }
       }
     },
