@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-02T02:28:39.098Z",
-  "total_datasets": 570,
-  "total_records": 452085,
+  "generated": "2026-12-02T02:28:50.519Z",
+  "total_datasets": 571,
+  "total_records": 452120,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "law",
@@ -6327,6 +6327,41 @@
         "xlsx": {
           "name": "tl-mga-wika-sa-pilipinas-ayon-sa-mananalita_TL.xlsx",
           "size": 6931
+        }
+      }
+    },
+    {
+      "id": "tl-paghahambing-ng-salita-sa-mga-wikang-austronesyo",
+      "name": "Paghahambing ng mga Pangunahing Salita ng Tagalog sa Ibang mga Wikang Austronesyo",
+      "category": "language",
+      "record_count": 35,
+      "columns": [
+        "language",
+        "isa_one",
+        "dalawa_two",
+        "tatlo_three",
+        "apat_four",
+        "tao_person",
+        "bahay_house",
+        "aso_dog",
+        "niyog_coconut",
+        "araw_day",
+        "bago_new",
+        "tayo_we_inclusive",
+        "ano_what",
+        "apoy_fire"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Wikang_Tagalog",
+      "updated": "2026-12",
+      "size": 17354,
+      "files": {
+        "csv": {
+          "name": "tl-paghahambing-ng-salita-sa-mga-wikang-austronesyo_TL.csv",
+          "size": 4078
+        },
+        "xlsx": {
+          "name": "tl-paghahambing-ng-salita-sa-mga-wikang-austronesyo_TL.xlsx",
+          "size": 10384
         }
       }
     },
