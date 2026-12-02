@@ -1,0 +1,364 @@
+{
+  "id": "tl-bagong-kaso-at-napagpasyahang-kaso-ayon-sa-hukuman",
+  "name": "Mga Bagong Kasong Isinampa at mga Napagpasyahang Kaso ayon sa Uri ng Hukuman (2020–2024)",
+  "title": "Mga Bagong Kasong Isinampa at mga Napagpasyahang Kaso ayon sa Uri ng Hukuman (2020–2024)",
+  "description": "Bilang ng mga bagong kasong isinampa/na-raffle at ng mga kasong napagpasyahan/naresolba sa mga hukuman ng Pilipinas ayon sa uri ng hukuman at taon (Philippine Statistical Yearbook, PSA).",
+  "category": "law",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "court",
+      "label": "Court",
+      "type": "string"
+    },
+    {
+      "key": "new_cases_filed",
+      "label": "New Cases Filed",
+      "type": "number"
+    },
+    {
+      "key": "decided_resolved_cases",
+      "label": "Decided Resolved Cases",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2020,
+      "court": "Grand Total",
+      "new_cases_filed": 423049,
+      "decided_resolved_cases": 398409
+    },
+    {
+      "year": 2020,
+      "court": "Second Level Courts",
+      "new_cases_filed": 230130,
+      "decided_resolved_cases": 236688
+    },
+    {
+      "year": 2020,
+      "court": "Regional Trial Courts",
+      "new_cases_filed": 230064,
+      "decided_resolved_cases": 236627
+    },
+    {
+      "year": 2020,
+      "court": "Sharia District Courts",
+      "new_cases_filed": 66,
+      "decided_resolved_cases": 61
+    },
+    {
+      "year": 2020,
+      "court": "First Level Courts",
+      "new_cases_filed": 192919,
+      "decided_resolved_cases": 161721
+    },
+    {
+      "year": 2020,
+      "court": "Metropolitan Trial Courts",
+      "new_cases_filed": 47052,
+      "decided_resolved_cases": 39818
+    },
+    {
+      "year": 2020,
+      "court": "Municipal Trial Court in Cities",
+      "new_cases_filed": 77634,
+      "decided_resolved_cases": 63400
+    },
+    {
+      "year": 2020,
+      "court": "Municipal Trial Courts",
+      "new_cases_filed": 30426,
+      "decided_resolved_cases": 27456
+    },
+    {
+      "year": 2020,
+      "court": "Municipal Circuit Trial Courts",
+      "new_cases_filed": 37086,
+      "decided_resolved_cases": 30358
+    },
+    {
+      "year": 2020,
+      "court": "Sharia Circuit Courts",
+      "new_cases_filed": 721,
+      "decided_resolved_cases": 689
+    },
+    {
+      "year": 2021,
+      "court": "Grand Total",
+      "new_cases_filed": 464112,
+      "decided_resolved_cases": 414099
+    },
+    {
+      "year": 2021,
+      "court": "Second Level Courts",
+      "new_cases_filed": 252210,
+      "decided_resolved_cases": 227931
+    },
+    {
+      "year": 2021,
+      "court": "Regional Trial Courts",
+      "new_cases_filed": 252154,
+      "decided_resolved_cases": 227880
+    },
+    {
+      "year": 2021,
+      "court": "Sharia District Courts",
+      "new_cases_filed": 56,
+      "decided_resolved_cases": 51
+    },
+    {
+      "year": 2021,
+      "court": "First Level Courts",
+      "new_cases_filed": 211902,
+      "decided_resolved_cases": 186168
+    },
+    {
+      "year": 2021,
+      "court": "Metropolitan Trial Courts",
+      "new_cases_filed": 51699,
+      "decided_resolved_cases": 42597
+    },
+    {
+      "year": 2021,
+      "court": "Municipal Trial Court in Cities",
+      "new_cases_filed": 86165,
+      "decided_resolved_cases": 73705
+    },
+    {
+      "year": 2021,
+      "court": "Municipal Trial Courts",
+      "new_cases_filed": 32874,
+      "decided_resolved_cases": 29672
+    },
+    {
+      "year": 2021,
+      "court": "Municipal Circuit Trial Courts",
+      "new_cases_filed": 39935,
+      "decided_resolved_cases": 39079
+    },
+    {
+      "year": 2021,
+      "court": "Sharia Circuit Courts",
+      "new_cases_filed": 1229,
+      "decided_resolved_cases": 1115
+    },
+    {
+      "year": 2022,
+      "court": "Grand Total",
+      "new_cases_filed": 497913,
+      "decided_resolved_cases": 517562
+    },
+    {
+      "year": 2022,
+      "court": "Second Level Courts",
+      "new_cases_filed": 228047,
+      "decided_resolved_cases": 246732
+    },
+    {
+      "year": 2022,
+      "court": "Regional Trial Courts",
+      "new_cases_filed": 227972,
+      "decided_resolved_cases": 246671
+    },
+    {
+      "year": 2022,
+      "court": "Sharia District Courts",
+      "new_cases_filed": 75,
+      "decided_resolved_cases": 61
+    },
+    {
+      "year": 2022,
+      "court": "First Level Courts",
+      "new_cases_filed": 228147,
+      "decided_resolved_cases": 229006
+    },
+    {
+      "year": 2022,
+      "court": "Metropolitan Trial Courts",
+      "new_cases_filed": 65299,
+      "decided_resolved_cases": 66756
+    },
+    {
+      "year": 2022,
+      "court": "Municipal Trial Court in Cities",
+      "new_cases_filed": 92510,
+      "decided_resolved_cases": 88097
+    },
+    {
+      "year": 2022,
+      "court": "Municipal Trial Courts",
+      "new_cases_filed": 33062,
+      "decided_resolved_cases": 34527
+    },
+    {
+      "year": 2022,
+      "court": "Municipal Circuit Trial Courts",
+      "new_cases_filed": 35700,
+      "decided_resolved_cases": 38124
+    },
+    {
+      "year": 2022,
+      "court": "Sharia Circuit Courts",
+      "new_cases_filed": 1576,
+      "decided_resolved_cases": 1502
+    },
+    {
+      "year": 2022,
+      "court": "Family Courts",
+      "new_cases_filed": 41719,
+      "decided_resolved_cases": 41824
+    },
+    {
+      "year": 2023,
+      "court": "Grand Total",
+      "new_cases_filed": 496627,
+      "decided_resolved_cases": 536612
+    },
+    {
+      "year": 2023,
+      "court": "Second Level Courts",
+      "new_cases_filed": 220706,
+      "decided_resolved_cases": 251819
+    },
+    {
+      "year": 2023,
+      "court": "Regional Trial Courts",
+      "new_cases_filed": 220555,
+      "decided_resolved_cases": 251754
+    },
+    {
+      "year": 2023,
+      "court": "Sharia District Courts",
+      "new_cases_filed": 151,
+      "decided_resolved_cases": 65
+    },
+    {
+      "year": 2023,
+      "court": "First Level Courts",
+      "new_cases_filed": 235210,
+      "decided_resolved_cases": 241078
+    },
+    {
+      "year": 2023,
+      "court": "Metropolitan Trial Courts",
+      "new_cases_filed": 67772,
+      "decided_resolved_cases": 74346
+    },
+    {
+      "year": 2023,
+      "court": "Municipal Trial Court in Cities",
+      "new_cases_filed": 96005,
+      "decided_resolved_cases": 92394
+    },
+    {
+      "year": 2023,
+      "court": "Municipal Trial Courts",
+      "new_cases_filed": 33739,
+      "decided_resolved_cases": 36111
+    },
+    {
+      "year": 2023,
+      "court": "Municipal Circuit Trial Courts",
+      "new_cases_filed": 35777,
+      "decided_resolved_cases": 36588
+    },
+    {
+      "year": 2023,
+      "court": "Sharia Circuit Courts",
+      "new_cases_filed": 1917,
+      "decided_resolved_cases": 1639
+    },
+    {
+      "year": 2023,
+      "court": "Family Courts",
+      "new_cases_filed": 40711,
+      "decided_resolved_cases": 43715
+    },
+    {
+      "year": 2024,
+      "court": "Grand Total",
+      "new_cases_filed": 501299,
+      "decided_resolved_cases": 602039
+    },
+    {
+      "year": 2024,
+      "court": "Second Level Courts",
+      "new_cases_filed": 222731,
+      "decided_resolved_cases": 267350
+    },
+    {
+      "year": 2024,
+      "court": "Regional Trial Courts",
+      "new_cases_filed": 222611,
+      "decided_resolved_cases": 267244
+    },
+    {
+      "year": 2024,
+      "court": "Sharia District Courts",
+      "new_cases_filed": 120,
+      "decided_resolved_cases": 106
+    },
+    {
+      "year": 2024,
+      "court": "First Level Courts",
+      "new_cases_filed": 238707,
+      "decided_resolved_cases": 289647
+    },
+    {
+      "year": 2024,
+      "court": "Metropolitan Trial Courts",
+      "new_cases_filed": 69381,
+      "decided_resolved_cases": 82965
+    },
+    {
+      "year": 2024,
+      "court": "Municipal Trial Court in Cities",
+      "new_cases_filed": 98025,
+      "decided_resolved_cases": 116136
+    },
+    {
+      "year": 2024,
+      "court": "Municipal Trial Courts",
+      "new_cases_filed": 35379,
+      "decided_resolved_cases": 46190
+    },
+    {
+      "year": 2024,
+      "court": "Municipal Circuit Trial Courts",
+      "new_cases_filed": 34565,
+      "decided_resolved_cases": 43292
+    },
+    {
+      "year": 2024,
+      "court": "Sharia Circuit Courts",
+      "new_cases_filed": 1357,
+      "decided_resolved_cases": 1064
+    },
+    {
+      "year": 2024,
+      "court": "Family Courts",
+      "new_cases_filed": 39861,
+      "decided_resolved_cases": 45042
+    }
+  ],
+  "meta": {
+    "title": "Mga Bagong Kasong Isinampa at mga Napagpasyahang Kaso ayon sa Uri ng Hukuman (2020–2024) - Free Download",
+    "description": "Bilang ng mga bagong kasong isinampa/na-raffle at ng mga kasong napagpasyahan/naresolba sa mga hukuman ng Pilipinas ayon sa uri ng hukuman at taon (Philippine Statistical Yearbook, PSA). Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Bagong Kasong Isinampa at mga Napagpasyahang Kaso ayon sa Uri ng Hukuman (2020–2024) | ListBase",
+    "seo_description": "Download Mga Bagong Kasong Isinampa at mga Napagpasyahang Kaso ayon sa Uri ng Hukuman (2020–2024) — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3S__C17/"
+    ]
+  }
+}
