@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-02T02:29:01.523Z",
-  "total_datasets": 572,
-  "total_records": 452138,
+  "generated": "2026-12-03T02:24:48.942Z",
+  "total_datasets": 573,
+  "total_records": 452204,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tech",
@@ -15787,6 +15787,32 @@
         "xlsx": {
           "name": "tl-mga-mvp-ng-pba_TL.xlsx",
           "size": 8720
+        }
+      }
+    },
+    {
+      "id": "tl-mga-punong-abala-ng-palarong-pambansa",
+      "name": "Mga Punong-abala ng Palarong Pambansa (1948–2026)",
+      "category": "sports",
+      "record_count": 66,
+      "columns": [
+        "year",
+        "edition",
+        "host",
+        "region",
+        "island_group"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Palarong_Pambansa",
+      "updated": "2026-12",
+      "size": 12643,
+      "files": {
+        "csv": {
+          "name": "tl-mga-punong-abala-ng-palarong-pambansa_TL.csv",
+          "size": 4478
+        },
+        "xlsx": {
+          "name": "tl-mga-punong-abala-ng-palarong-pambansa_TL.xlsx",
+          "size": 9252
         }
       }
     },

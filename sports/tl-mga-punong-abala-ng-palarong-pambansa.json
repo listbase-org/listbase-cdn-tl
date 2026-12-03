@@ -1,0 +1,513 @@
+{
+  "id": "tl-mga-punong-abala-ng-palarong-pambansa",
+  "name": "Mga Punong-abala ng Palarong Pambansa (1948–2026)",
+  "title": "Mga Punong-abala ng Palarong Pambansa (1948–2026)",
+  "description": "Talaan ng bawat edisyon ng Palarong Pambansa – taon, edisyon, punong-abalang lungsod o lalawigan, rehiyon at pangkat ng mga pulo.",
+  "category": "sports",
+  "source": "https://tl.wikipedia.org/wiki/Palarong_Pambansa",
+  "source_url": "https://tl.wikipedia.org/wiki/Palarong_Pambansa",
+  "updated": "2026-12",
+  "record_count": 66,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "host",
+      "label": "Host",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "island_group",
+      "label": "Island Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1948,
+      "edition": "1st",
+      "host": "Lungsod ng Maynila",
+      "region": "Kalakhang Maynila",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1949,
+      "edition": "2nd",
+      "host": "Lungsod ng Tuguegarao, Cagayan",
+      "region": "Lambak ng Cagayan",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1950,
+      "edition": "3rd",
+      "host": "Lungsod ng Dabaw, Davao del Sur",
+      "region": "Rehiyon ng Davao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1951,
+      "edition": "4th",
+      "host": "Lungsod ng Cavite, Kabite",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1952,
+      "edition": "5th",
+      "host": "Legazpi, Albay",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1953,
+      "edition": "6th",
+      "host": "Vigan, Ilocos Sur",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1954,
+      "edition": "7th",
+      "host": "Lungsod ng Cebu, Cebu",
+      "region": "Gitnang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1955,
+      "edition": "8th",
+      "host": "Lungsod ng Iloilo, Ilolio",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1956,
+      "edition": "9th",
+      "host": "Lungsod ng Batangas, Batangas",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1958,
+      "edition": "10th",
+      "host": "Tagbilaran, Bohol",
+      "region": "Gitnang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1959,
+      "edition": "11th",
+      "host": "Lingayen, Pangasinan",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1960,
+      "edition": "12th",
+      "host": "Lungsod ng Maynila",
+      "region": "Kalakhang Maynila",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1961,
+      "edition": "13th",
+      "host": "Lungsod ng Cavite, Kabite",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1962,
+      "edition": "14th",
+      "host": "Ozamiz, Misamis Occidental",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1963,
+      "edition": "15th",
+      "host": "Roxas, Capiz",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1964,
+      "edition": "16th",
+      "host": "Lungsod ng Pasig",
+      "region": "Kalakhang Maynila",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1965,
+      "edition": "17th",
+      "host": "Tacloban, Leyte",
+      "region": "Silangang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1966,
+      "edition": "18th",
+      "host": "Lungsod ng Quezon",
+      "region": "Kalakhang Maynila",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1967,
+      "edition": "19th",
+      "host": "Lungsod ng Zamboanga, Zamboanga del Sur",
+      "region": "Tangway ng Zamboanga",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1968,
+      "edition": "20th",
+      "host": "Laoag, Ilocos Norte",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1969,
+      "edition": "21st",
+      "host": "Pili, Camarines Sur",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1970,
+      "edition": "22nd",
+      "host": "Lungsod ng Surigao, Surigao del Norte",
+      "region": "Caraga",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1971,
+      "edition": "23rd",
+      "host": "Bacolod, Negros Occidental",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1973,
+      "edition": "24th",
+      "host": "Vigan, Ilocos Sur",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1974,
+      "edition": "25th",
+      "host": "Bacolod, Negros Occidental",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1975,
+      "edition": "26th",
+      "host": "Cagayan de Oro, Misamis Oriental",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1976,
+      "edition": "27th",
+      "host": "Lucena, Quezon",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1977,
+      "edition": "28th",
+      "host": "Cagayan de Oro, Misamis Oriental",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1978,
+      "edition": "29th",
+      "host": "Cagayan de Oro, Misamis Oriental",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1979,
+      "edition": "30th",
+      "host": "Bacolod, Negros Occidental",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1981,
+      "edition": "31st",
+      "host": "Lungsod ng Tuguegarao, Cagayan",
+      "region": "Lambak ng Cagayan",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1982,
+      "edition": "32nd",
+      "host": "Dipolog, Zamboanga del Norte",
+      "region": "Tangway ng Zamboanga",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1983,
+      "edition": "33rd",
+      "host": "Tacloban, Leyte",
+      "region": "Silangang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1988,
+      "edition": "34th",
+      "host": "Cagayan de Oro, Misamis Oriental",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1989,
+      "edition": "35th",
+      "host": "Lucena, Quezon",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1990,
+      "edition": "36th",
+      "host": "San Fernando, Pampanga",
+      "region": "Gitnang Luzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1991,
+      "edition": "37th",
+      "host": "Lungsod ng Iloilo, Ilolio",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1992,
+      "edition": "38th",
+      "host": "Lungsod ng Zamboanga, Zamboanga del Sur",
+      "region": "Tangway ng Zamboanga",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1993,
+      "edition": "39th",
+      "host": "Ilagan, Isabela",
+      "region": "Lambak ng Cagayan",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1994,
+      "edition": "40th",
+      "host": "Lungsod ng Cebu, Cebu",
+      "region": "Gitnang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 1995,
+      "edition": "41st",
+      "host": "Lingayen, Pangasinan",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1996,
+      "edition": "42nd",
+      "host": "Koronadal at Heneral Santos, Timog Cotabato Lalawigan ng Sarangani",
+      "region": "Soccsksargen",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 1997,
+      "edition": "43rd",
+      "host": "Legazpi, Albay",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 1998,
+      "edition": "44th",
+      "host": "Bacolod, Negros Occidental",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2000,
+      "edition": "45th",
+      "host": "Bacolod, Negros Occidental",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2002,
+      "edition": "46th",
+      "host": "Naga, Camarines Sur",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2003,
+      "edition": "47th",
+      "host": "Tubod, Lanao del Norte",
+      "region": "Hilagang Mindanao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 2005,
+      "edition": "48th",
+      "host": "Lungsod ng Iloilo, Ilolio",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2006,
+      "edition": "49th",
+      "host": "Naga, Camarines Sur",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2007,
+      "edition": "50th",
+      "host": "Koronadal, Timog Cotabato",
+      "region": "Soccsksargen",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 2008,
+      "edition": "51st",
+      "host": "Puerto Princesa, Palawan",
+      "region": "MIMAROPA",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2009,
+      "edition": "52nd",
+      "host": "Tacloban, Leyte",
+      "region": "Silangang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2010,
+      "edition": "53rd",
+      "host": "San Jose, Tarlac",
+      "region": "Gitnang Luzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2011,
+      "edition": "54th",
+      "host": "Dapitan, Zamboanga del Norte",
+      "region": "Tangway ng Zamboanga",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 2012,
+      "edition": "55th",
+      "host": "Lingayen, Pangasinan",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2013,
+      "edition": "56th",
+      "host": "Dumaguete, Negros Oriental",
+      "region": "Gitnang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2014,
+      "edition": "57th",
+      "host": "Santa Cruz, Laguna",
+      "region": "Calabarzon",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2015,
+      "edition": "58th",
+      "host": "Tagum, Davao del Norte",
+      "region": "Rehiyon ng Davao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 2016,
+      "edition": "59th",
+      "host": "Legazpi, Albay",
+      "region": "Bicol",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2017,
+      "edition": "60th",
+      "host": "San Jose de Buenavista, Antique",
+      "region": "Kanlurang Kabisayaan",
+      "island_group": "Kabisayaan"
+    },
+    {
+      "year": 2018,
+      "edition": "61st",
+      "host": "Vigan, Ilocos Sur",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2019,
+      "edition": "62nd",
+      "host": "Lungsod ng Dabaw, Davao del Sur",
+      "region": "Rehiyon ng Davao",
+      "island_group": "Mindanao"
+    },
+    {
+      "year": 2023,
+      "edition": "63rd",
+      "host": "Marikina City",
+      "region": "Kalakhang Maynila",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2024,
+      "edition": "64th",
+      "host": "Lungsod ng Cebu",
+      "region": "Gitnang Kabisayaan",
+      "island_group": "Visayas"
+    },
+    {
+      "year": 2025,
+      "edition": "65th",
+      "host": "Ilocos Norte",
+      "region": "Ilocos",
+      "island_group": "Luzon"
+    },
+    {
+      "year": 2026,
+      "edition": "66th",
+      "host": "Prosperidad, Agusan del Sur",
+      "region": "Caraga",
+      "island_group": "Mindanao"
+    }
+  ],
+  "meta": {
+    "title": "Mga Punong-abala ng Palarong Pambansa (1948–2026) - Free Download",
+    "description": "Talaan ng bawat edisyon ng Palarong Pambansa – taon, edisyon, punong-abalang lungsod o lalawigan, rehiyon at pangkat ng mga pulo. Contains 66 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Punong-abala ng Palarong Pambansa (1948–2026) | ListBase",
+    "seo_description": "Download Mga Punong-abala ng Palarong Pambansa (1948–2026) — 66 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 66 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Palarong_Pambansa"
+    ]
+  }
+}
