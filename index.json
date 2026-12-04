@@ -1,12 +1,12 @@
 {
   "lang": "tl",
-  "generated": "2026-12-04T02:26:40.332Z",
-  "total_datasets": 574,
-  "total_records": 452223,
+  "generated": "2026-12-04T02:26:53.234Z",
+  "total_datasets": 575,
+  "total_records": 452239,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -232,6 +232,38 @@
         "xlsx": {
           "name": "tl-produksiyon-ng-isda-ayon-sa-uri_TL.xlsx",
           "size": 10589
+        }
+      }
+    },
+    {
+      "id": "tl-produksiyon-ng-mga-pananim-na-pang-industriya-2010-2025",
+      "name": "Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025)",
+      "category": "agriculture",
+      "record_count": 16,
+      "columns": [
+        "taon",
+        "abaka_t",
+        "cacao_t",
+        "niyog_may_bunot_t",
+        "goma_cuplump_t",
+        "tubo_t",
+        "tabako_t",
+        "oil_palm_t",
+        "kasoy_t",
+        "pili_t",
+        "bulak_t"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__CS/0072E4EVCP1.px/",
+      "updated": "2026-12",
+      "size": 7905,
+      "files": {
+        "csv": {
+          "name": "tl-produksiyon-ng-mga-pananim-na-pang-industriya-2010-2025_TL.csv",
+          "size": 2033
+        },
+        "xlsx": {
+          "name": "tl-produksiyon-ng-mga-pananim-na-pang-industriya-2010-2025_TL.xlsx",
+          "size": 8334
         }
       }
     },

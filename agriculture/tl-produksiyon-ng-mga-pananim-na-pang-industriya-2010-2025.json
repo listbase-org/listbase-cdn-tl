@@ -1,0 +1,289 @@
+{
+  "id": "tl-produksiyon-ng-mga-pananim-na-pang-industriya-2010-2025",
+  "name": "Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025)",
+  "title": "Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025)",
+  "description": "Taunang dami ng produksiyon (metriko tonelada) ng abaka, cacao, niyog (may bunot), goma, tubo, tabako, oil palm, kasoy, pili at bulak sa buong Pilipinas, ayon sa Philippine Statistics Authority (OpenSTAT).",
+  "category": "agriculture",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__CS/0072E4EVCP1.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__CS/0072E4EVCP1.px/",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "taon",
+      "label": "Taon",
+      "type": "number"
+    },
+    {
+      "key": "abaka_t",
+      "label": "Abaka T",
+      "type": "number"
+    },
+    {
+      "key": "cacao_t",
+      "label": "Cacao T",
+      "type": "number"
+    },
+    {
+      "key": "niyog_may_bunot_t",
+      "label": "Niyog May Bunot T",
+      "type": "number"
+    },
+    {
+      "key": "goma_cuplump_t",
+      "label": "Goma Cuplump T",
+      "type": "number"
+    },
+    {
+      "key": "tubo_t",
+      "label": "Tubo T",
+      "type": "number"
+    },
+    {
+      "key": "tabako_t",
+      "label": "Tabako T",
+      "type": "number"
+    },
+    {
+      "key": "oil_palm_t",
+      "label": "Oil Palm T",
+      "type": "number"
+    },
+    {
+      "key": "kasoy_t",
+      "label": "Kasoy T",
+      "type": "number"
+    },
+    {
+      "key": "pili_t",
+      "label": "Pili T",
+      "type": "number"
+    },
+    {
+      "key": "bulak_t",
+      "label": "Bulak T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "taon": 2010,
+      "abaka_t": 66511.75,
+      "cacao_t": 5019.43,
+      "niyog_may_bunot_t": 15510282.61,
+      "goma_cuplump_t": 395237.15,
+      "tubo_t": 17929269.47,
+      "tabako_t": 40529.77,
+      "oil_palm_t": 565459.48,
+      "kasoy_t": 134681.24,
+      "pili_t": 6637.2,
+      "bulak_t": 34.58
+    },
+    {
+      "taon": 2011,
+      "abaka_t": 68612.68,
+      "cacao_t": 4856.48,
+      "niyog_may_bunot_t": 15244609.3,
+      "goma_cuplump_t": 425704.83,
+      "tubo_t": 28376517.84,
+      "tabako_t": 44944.48,
+      "oil_palm_t": 540913.49,
+      "kasoy_t": 133388,
+      "pili_t": 7104.66,
+      "bulak_t": 51.2
+    },
+    {
+      "taon": 2012,
+      "abaka_t": 68510.46,
+      "cacao_t": 4831.34,
+      "niyog_may_bunot_t": 15863800.92,
+      "goma_cuplump_t": 442998.16,
+      "tubo_t": 26395914.59,
+      "tabako_t": 48074.92,
+      "oil_palm_t": 531294.07,
+      "kasoy_t": 132541.14,
+      "pili_t": 7932.71,
+      "bulak_t": 76.7
+    },
+    {
+      "taon": 2013,
+      "abaka_t": 64951.6,
+      "cacao_t": 4875.82,
+      "niyog_may_bunot_t": 15354334.19,
+      "goma_cuplump_t": 444817.7,
+      "tubo_t": 24584841.5,
+      "tabako_t": 53753,
+      "oil_palm_t": 473416.21,
+      "kasoy_t": 146288.67,
+      "pili_t": 8242.87,
+      "bulak_t": 55.34
+    },
+    {
+      "taon": 2014,
+      "abaka_t": 68052.98,
+      "cacao_t": 5427.66,
+      "niyog_may_bunot_t": 14696298.35,
+      "goma_cuplump_t": 453052.48,
+      "tubo_t": 25029880.01,
+      "tabako_t": 61417.53,
+      "oil_palm_t": 437439.16,
+      "kasoy_t": 170852.69,
+      "pili_t": 7315.97,
+      "bulak_t": 11.32
+    },
+    {
+      "taon": 2015,
+      "abaka_t": 70356.41,
+      "cacao_t": 6023.34,
+      "niyog_may_bunot_t": 14735188.98,
+      "goma_cuplump_t": 398136.64,
+      "tubo_t": 22926437.34,
+      "tabako_t": 56193.5,
+      "oil_palm_t": 432496.47,
+      "kasoy_t": 205531.14,
+      "pili_t": 7362.28,
+      "bulak_t": 5.84
+    },
+    {
+      "taon": 2016,
+      "abaka_t": 71839.75,
+      "cacao_t": 6262.77,
+      "niyog_may_bunot_t": 13825080.08,
+      "goma_cuplump_t": 362625.97,
+      "tubo_t": 22370546.22,
+      "tabako_t": 56456.73,
+      "oil_palm_t": 439528.62,
+      "kasoy_t": 216398.07,
+      "pili_t": 7290.88,
+      "bulak_t": 4.69
+    },
+    {
+      "taon": 2017,
+      "abaka_t": 68841.47,
+      "cacao_t": 7009.1,
+      "niyog_may_bunot_t": 14049131.06,
+      "goma_cuplump_t": 406984.45,
+      "tubo_t": 29286893.18,
+      "tabako_t": 51024.2,
+      "oil_palm_t": 474792.36,
+      "kasoy_t": 222540.7,
+      "pili_t": 7427.41,
+      "bulak_t": 9.59
+    },
+    {
+      "taon": 2018,
+      "abaka_t": 71515.96,
+      "cacao_t": 7983.2,
+      "niyog_may_bunot_t": 14726165.43,
+      "goma_cuplump_t": 423370.9,
+      "tubo_t": 24730819.95,
+      "tabako_t": 50381.07,
+      "oil_palm_t": 500465.92,
+      "kasoy_t": 228612.23,
+      "pili_t": 7648.9,
+      "bulak_t": 27.24
+    },
+    {
+      "taon": 2019,
+      "abaka_t": 72208.6,
+      "cacao_t": 8488.6,
+      "niyog_may_bunot_t": 14765057.06,
+      "goma_cuplump_t": 431674.76,
+      "tubo_t": 20719291.05,
+      "tabako_t": 51060.79,
+      "oil_palm_t": 499307.44,
+      "kasoy_t": 242329.32,
+      "pili_t": 7158.2,
+      "bulak_t": 23.09
+    },
+    {
+      "taon": 2020,
+      "abaka_t": 70952.44,
+      "cacao_t": 9340.74,
+      "niyog_may_bunot_t": 14490922.69,
+      "goma_cuplump_t": 422407.1,
+      "tubo_t": 24398941.25,
+      "tabako_t": 52434.82,
+      "oil_palm_t": 493061.79,
+      "kasoy_t": 255914.77,
+      "pili_t": 6331.48,
+      "bulak_t": 40.85
+    },
+    {
+      "taon": 2021,
+      "abaka_t": 62404.06,
+      "cacao_t": 10000.07,
+      "niyog_may_bunot_t": 14717293.91,
+      "goma_cuplump_t": 430635.74,
+      "tubo_t": 26277401.74,
+      "tabako_t": 50930.66,
+      "oil_palm_t": 522861.07,
+      "kasoy_t": 255931.01,
+      "pili_t": 5859.46,
+      "bulak_t": 27.46
+    },
+    {
+      "taon": 2022,
+      "abaka_t": 67822.17,
+      "cacao_t": 10446.07,
+      "niyog_may_bunot_t": 14931158.3,
+      "goma_cuplump_t": 415749.65,
+      "tubo_t": 23455403.5,
+      "tabako_t": 47730.39,
+      "oil_palm_t": 533398.52,
+      "kasoy_t": 123760.66,
+      "pili_t": 5735.08,
+      "bulak_t": 33.28
+    },
+    {
+      "taon": 2023,
+      "abaka_t": 67101.19,
+      "cacao_t": 10913.72,
+      "niyog_may_bunot_t": 14892628.4,
+      "goma_cuplump_t": 378818.13,
+      "tubo_t": 21650937.9,
+      "tabako_t": 53891,
+      "oil_palm_t": 540643.52,
+      "kasoy_t": 136263.57,
+      "pili_t": 5898.52,
+      "bulak_t": 25.29
+    },
+    {
+      "taon": 2024,
+      "abaka_t": 64736.64,
+      "cacao_t": 10843.53,
+      "niyog_may_bunot_t": 14500416.25,
+      "goma_cuplump_t": 364556.59,
+      "tubo_t": 18694653.05,
+      "tabako_t": 55345.86,
+      "oil_palm_t": 521800.53,
+      "kasoy_t": 137364.59,
+      "pili_t": 5323.85,
+      "bulak_t": 31.58
+    },
+    {
+      "taon": 2025,
+      "abaka_t": 55816.1,
+      "cacao_t": 11868.2,
+      "niyog_may_bunot_t": 14506607.09,
+      "goma_cuplump_t": 391953.17,
+      "tubo_t": 26269537.39,
+      "tabako_t": 68065.32,
+      "oil_palm_t": 607212.38,
+      "kasoy_t": 131259.57,
+      "pili_t": 4464.81,
+      "bulak_t": 71.11
+    }
+  ],
+  "meta": {
+    "title": "Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025) - Free Download",
+    "description": "Taunang dami ng produksiyon (metriko tonelada) ng abaka, cacao, niyog (may bunot), goma, tubo, tabako, oil palm, kasoy, pili at bulak sa buong Pilipinas, ayon sa Philippine Statistics Authority (OpenSTAT). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025) | ListBase",
+    "seo_description": "Download Produksiyon ng mga Pananim na Hindi Pagkain at Pang-industriya sa Pilipinas (2010–2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__CS/0072E4EVCP1.px/"
+    ]
+  }
+}
