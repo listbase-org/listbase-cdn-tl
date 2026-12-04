@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-03T02:24:48.942Z",
-  "total_datasets": 573,
-  "total_records": 452204,
+  "generated": "2026-12-04T02:26:40.332Z",
+  "total_datasets": 574,
+  "total_records": 452223,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "time",
@@ -16063,6 +16063,39 @@
         "xlsx": {
           "name": "tl-mga-websayt-na-nakaharang_TL.xlsx",
           "size": 10156
+        }
+      }
+    },
+    {
+      "id": "tl-paggamit-ng-ict-ng-mga-establisimyento-ayon-sa-sektor-2021",
+      "name": "Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021)",
+      "category": "tech",
+      "record_count": 19,
+      "columns": [
+        "sektor",
+        "bilang_ng_establisimyento",
+        "bilang_ng_empleyado",
+        "may_kompyuter_pct",
+        "may_internet_pct",
+        "empleyadong_gumagamit_ng_kompyuter_pct",
+        "may_websayt_pct",
+        "may_wireless_lan_pct",
+        "may_e_commerce_pct",
+        "transaksiyon_sa_mobile_pct",
+        "internet_banking_pct",
+        "may_social_media_pct"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3F/0033F4BSIA0.px/",
+      "updated": "2026-12",
+      "size": 12227,
+      "files": {
+        "csv": {
+          "name": "tl-paggamit-ng-ict-ng-mga-establisimyento-ayon-sa-sektor-2021_TL.csv",
+          "size": 2430
+        },
+        "xlsx": {
+          "name": "tl-paggamit-ng-ict-ng-mga-establisimyento-ayon-sa-sektor-2021_TL.xlsx",
+          "size": 8596
         }
       }
     },

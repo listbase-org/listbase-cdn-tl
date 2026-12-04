@@ -1,0 +1,352 @@
+{
+  "id": "tl-paggamit-ng-ict-ng-mga-establisimyento-ayon-sa-sektor-2021",
+  "name": "Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021)",
+  "title": "Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021)",
+  "description": "Mga pangunahing tagapagpahiwatig ng ICT ng mga establisimyento sa Pilipinas noong 2021 ayon sa sektor: bilang ng establisimyento at empleyado, at porsiyento ng may kompyuter, internet, websayt, wireless LAN, e-commerce, transaksiyon sa mobile, internet banking at social media (PSA, Survey on ICT).",
+  "category": "tech",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3F/0033F4BSIA0.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3F/0033F4BSIA0.px/",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "sektor",
+      "label": "Sektor",
+      "type": "string"
+    },
+    {
+      "key": "bilang_ng_establisimyento",
+      "label": "Bilang Ng Establisimyento",
+      "type": "number"
+    },
+    {
+      "key": "bilang_ng_empleyado",
+      "label": "Bilang Ng Empleyado",
+      "type": "number"
+    },
+    {
+      "key": "may_kompyuter_pct",
+      "label": "May Kompyuter Pct",
+      "type": "number"
+    },
+    {
+      "key": "may_internet_pct",
+      "label": "May Internet Pct",
+      "type": "number"
+    },
+    {
+      "key": "empleyadong_gumagamit_ng_kompyuter_pct",
+      "label": "Empleyadong Gumagamit Ng Kompyuter Pct",
+      "type": "number"
+    },
+    {
+      "key": "may_websayt_pct",
+      "label": "May Websayt Pct",
+      "type": "number"
+    },
+    {
+      "key": "may_wireless_lan_pct",
+      "label": "May Wireless Lan Pct",
+      "type": "number"
+    },
+    {
+      "key": "may_e_commerce_pct",
+      "label": "May E Commerce Pct",
+      "type": "number"
+    },
+    {
+      "key": "transaksiyon_sa_mobile_pct",
+      "label": "Transaksiyon Sa Mobile Pct",
+      "type": "number"
+    },
+    {
+      "key": "internet_banking_pct",
+      "label": "Internet Banking Pct",
+      "type": "number"
+    },
+    {
+      "key": "may_social_media_pct",
+      "label": "May Social Media Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sektor": "Philippines",
+      "bilang_ng_establisimyento": 281150,
+      "bilang_ng_empleyado": 6155894,
+      "may_kompyuter_pct": 90.8,
+      "may_internet_pct": 81,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 40,
+      "may_websayt_pct": 21.7,
+      "may_wireless_lan_pct": 28.6,
+      "may_e_commerce_pct": 31.2,
+      "transaksiyon_sa_mobile_pct": 45.9,
+      "internet_banking_pct": 44.6,
+      "may_social_media_pct": 41.7
+    },
+    {
+      "sektor": "Agriculture, forestry and fishing",
+      "bilang_ng_establisimyento": 2896,
+      "bilang_ng_empleyado": 144651,
+      "may_kompyuter_pct": 76.9,
+      "may_internet_pct": 57.8,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 8.7,
+      "may_websayt_pct": 3.6,
+      "may_wireless_lan_pct": 16.5,
+      "may_e_commerce_pct": 17.1,
+      "transaksiyon_sa_mobile_pct": 31.3,
+      "internet_banking_pct": 46.7,
+      "may_social_media_pct": 14.9
+    },
+    {
+      "sektor": "Mining and quarrying",
+      "bilang_ng_establisimyento": 313,
+      "bilang_ng_empleyado": 35071,
+      "may_kompyuter_pct": 96.5,
+      "may_internet_pct": 86.6,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 12.5,
+      "may_websayt_pct": 9.6,
+      "may_wireless_lan_pct": 41.9,
+      "may_e_commerce_pct": 40.6,
+      "transaksiyon_sa_mobile_pct": 62.9,
+      "internet_banking_pct": 59.8,
+      "may_social_media_pct": 27.6
+    },
+    {
+      "sektor": "Manufacturing",
+      "bilang_ng_establisimyento": 25279,
+      "bilang_ng_empleyado": 1172195,
+      "may_kompyuter_pct": 84,
+      "may_internet_pct": 67,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 24.2,
+      "may_websayt_pct": 10.7,
+      "may_wireless_lan_pct": 25.1,
+      "may_e_commerce_pct": 29.5,
+      "transaksiyon_sa_mobile_pct": 52.1,
+      "internet_banking_pct": 48.2,
+      "may_social_media_pct": 29.2
+    },
+    {
+      "sektor": "Electricity, gas, steam and air conditioning supply",
+      "bilang_ng_establisimyento": 418,
+      "bilang_ng_empleyado": 56349,
+      "may_kompyuter_pct": 98.8,
+      "may_internet_pct": 97.1,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 52.1,
+      "may_websayt_pct": 57.4,
+      "may_wireless_lan_pct": 70.6,
+      "may_e_commerce_pct": 51.4,
+      "transaksiyon_sa_mobile_pct": 34.7,
+      "internet_banking_pct": 68.3,
+      "may_social_media_pct": 54.8
+    },
+    {
+      "sektor": "Water supply; sewerage, waste management and remediation activities",
+      "bilang_ng_establisimyento": 1142,
+      "bilang_ng_empleyado": 40717,
+      "may_kompyuter_pct": 92.6,
+      "may_internet_pct": 79.9,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 32.4,
+      "may_websayt_pct": 22.8,
+      "may_wireless_lan_pct": 37.8,
+      "may_e_commerce_pct": 39.6,
+      "transaksiyon_sa_mobile_pct": 37.8,
+      "internet_banking_pct": 45.5,
+      "may_social_media_pct": 31.2
+    },
+    {
+      "sektor": "Construction",
+      "bilang_ng_establisimyento": 2293,
+      "bilang_ng_empleyado": 270311,
+      "may_kompyuter_pct": 98.8,
+      "may_internet_pct": 97.2,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 12.9,
+      "may_websayt_pct": 16.9,
+      "may_wireless_lan_pct": 53.6,
+      "may_e_commerce_pct": 56.3,
+      "transaksiyon_sa_mobile_pct": 60.6,
+      "internet_banking_pct": 51,
+      "may_social_media_pct": 36.2
+    },
+    {
+      "sektor": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+      "bilang_ng_establisimyento": 121880,
+      "bilang_ng_empleyado": 1142268,
+      "may_kompyuter_pct": 90.3,
+      "may_internet_pct": 77.4,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 36.4,
+      "may_websayt_pct": 15.7,
+      "may_wireless_lan_pct": 24.4,
+      "may_e_commerce_pct": 29.9,
+      "transaksiyon_sa_mobile_pct": 47.9,
+      "internet_banking_pct": 39.5,
+      "may_social_media_pct": 35.1
+    },
+    {
+      "sektor": "Transportation and storage",
+      "bilang_ng_establisimyento": 2993,
+      "bilang_ng_empleyado": 208548,
+      "may_kompyuter_pct": 98.3,
+      "may_internet_pct": 96.3,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 29.8,
+      "may_websayt_pct": 25.8,
+      "may_wireless_lan_pct": 39.7,
+      "may_e_commerce_pct": 48.2,
+      "transaksiyon_sa_mobile_pct": 53.1,
+      "internet_banking_pct": 69.5,
+      "may_social_media_pct": 48.1
+    },
+    {
+      "sektor": "Accommodation and food service activities",
+      "bilang_ng_establisimyento": 33215,
+      "bilang_ng_empleyado": 372623,
+      "may_kompyuter_pct": 82.7,
+      "may_internet_pct": 70.9,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 25.8,
+      "may_websayt_pct": 20.9,
+      "may_wireless_lan_pct": 24.2,
+      "may_e_commerce_pct": 36.9,
+      "transaksiyon_sa_mobile_pct": 54.9,
+      "internet_banking_pct": 42.2,
+      "may_social_media_pct": 47
+    },
+    {
+      "sektor": "Information and communication",
+      "bilang_ng_establisimyento": 2447,
+      "bilang_ng_empleyado": 169176,
+      "may_kompyuter_pct": 100,
+      "may_internet_pct": 99.7,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 86.4,
+      "may_websayt_pct": 48,
+      "may_wireless_lan_pct": 60.3,
+      "may_e_commerce_pct": 17.9,
+      "transaksiyon_sa_mobile_pct": 46.3,
+      "internet_banking_pct": 55.5,
+      "may_social_media_pct": 64.3
+    },
+    {
+      "sektor": "Financial and insurance activities",
+      "bilang_ng_establisimyento": 42667,
+      "bilang_ng_empleyado": 356474,
+      "may_kompyuter_pct": 99,
+      "may_internet_pct": 97.3,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 76,
+      "may_websayt_pct": 45.8,
+      "may_wireless_lan_pct": 38.2,
+      "may_e_commerce_pct": 32.6,
+      "transaksiyon_sa_mobile_pct": 36.5,
+      "internet_banking_pct": 48.5,
+      "may_social_media_pct": 55
+    },
+    {
+      "sektor": "Real estate activities",
+      "bilang_ng_establisimyento": 5455,
+      "bilang_ng_empleyado": 83548,
+      "may_kompyuter_pct": 92.8,
+      "may_internet_pct": 92.2,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 43.2,
+      "may_websayt_pct": 10.8,
+      "may_wireless_lan_pct": 31.5,
+      "may_e_commerce_pct": 27.9,
+      "transaksiyon_sa_mobile_pct": 32.2,
+      "internet_banking_pct": 56.8,
+      "may_social_media_pct": 30.2
+    },
+    {
+      "sektor": "Professional, scientific and technical activities",
+      "bilang_ng_establisimyento": 4816,
+      "bilang_ng_empleyado": 127993,
+      "may_kompyuter_pct": 98.9,
+      "may_internet_pct": 97.1,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 58,
+      "may_websayt_pct": 24.5,
+      "may_wireless_lan_pct": 40.9,
+      "may_e_commerce_pct": 32.1,
+      "transaksiyon_sa_mobile_pct": 44.4,
+      "internet_banking_pct": 58.3,
+      "may_social_media_pct": 44.1
+    },
+    {
+      "sektor": "Administrative and support service activities",
+      "bilang_ng_establisimyento": 6162,
+      "bilang_ng_empleyado": 1351571,
+      "may_kompyuter_pct": 99.4,
+      "may_internet_pct": 97.6,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 53,
+      "may_websayt_pct": 32.6,
+      "may_wireless_lan_pct": 45.9,
+      "may_e_commerce_pct": 39.1,
+      "transaksiyon_sa_mobile_pct": 40.5,
+      "internet_banking_pct": 54.1,
+      "may_social_media_pct": 54.7
+    },
+    {
+      "sektor": "Education",
+      "bilang_ng_establisimyento": 9506,
+      "bilang_ng_empleyado": 286225,
+      "may_kompyuter_pct": 100,
+      "may_internet_pct": 100,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 51.9,
+      "may_websayt_pct": 26.7,
+      "may_wireless_lan_pct": 36.6,
+      "may_e_commerce_pct": 25.2,
+      "transaksiyon_sa_mobile_pct": 38,
+      "internet_banking_pct": 49,
+      "may_social_media_pct": 67.3
+    },
+    {
+      "sektor": "Human health and social work activities",
+      "bilang_ng_establisimyento": 7262,
+      "bilang_ng_empleyado": 218620,
+      "may_kompyuter_pct": 96.9,
+      "may_internet_pct": 91.1,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 41.1,
+      "may_websayt_pct": 21.6,
+      "may_wireless_lan_pct": 32.8,
+      "may_e_commerce_pct": 33.2,
+      "transaksiyon_sa_mobile_pct": 54.7,
+      "internet_banking_pct": 51.2,
+      "may_social_media_pct": 58.5
+    },
+    {
+      "sektor": "Arts, entertainment and recreation",
+      "bilang_ng_establisimyento": 2845,
+      "bilang_ng_empleyado": 55181,
+      "may_kompyuter_pct": 93,
+      "may_internet_pct": 79.8,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 21.9,
+      "may_websayt_pct": 22.6,
+      "may_wireless_lan_pct": 23.4,
+      "may_e_commerce_pct": 36.7,
+      "transaksiyon_sa_mobile_pct": 42.4,
+      "internet_banking_pct": 35.2,
+      "may_social_media_pct": 40.5
+    },
+    {
+      "sektor": "Other service activities",
+      "bilang_ng_establisimyento": 9564,
+      "bilang_ng_empleyado": 64372,
+      "may_kompyuter_pct": 79.6,
+      "may_internet_pct": 66.8,
+      "empleyadong_gumagamit_ng_kompyuter_pct": 24.8,
+      "may_websayt_pct": 12.5,
+      "may_wireless_lan_pct": 16.8,
+      "may_e_commerce_pct": 18.4,
+      "transaksiyon_sa_mobile_pct": 27.6,
+      "internet_banking_pct": 35.8,
+      "may_social_media_pct": 42.6
+    }
+  ],
+  "meta": {
+    "title": "Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021) - Free Download",
+    "description": "Mga pangunahing tagapagpahiwatig ng ICT ng mga establisimyento sa Pilipinas noong 2021 ayon sa sektor: bilang ng establisimyento at empleyado, at porsiyento ng may kompyuter, internet, websayt, wireless LAN, e-commerce, transaksiyon sa mobile, internet banking at social media (PSA, Survey on ICT). Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021) | ListBase",
+    "seo_description": "Download Paggamit ng ICT ng mga Establisimyento ayon sa Sektor ng Industriya (2021) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3F/0033F4BSIA0.px/"
+    ]
+  }
+}
