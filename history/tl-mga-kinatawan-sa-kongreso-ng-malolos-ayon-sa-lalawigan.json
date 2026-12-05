@@ -1,0 +1,246 @@
+{
+  "id": "tl-mga-kinatawan-sa-kongreso-ng-malolos-ayon-sa-lalawigan",
+  "name": "Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899)",
+  "title": "Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899)",
+  "description": "Bilang ng mga inihalal at itinalagang kinatawan ng bawat lalawigan sa Kongreso ng Malolos (Asambleang Pambansa ng Unang Republika ng Pilipinas, 1898–1899), ayon sa Tagalog na Wikipedia.",
+  "category": "history",
+  "source": "https://tl.wikipedia.org/wiki/Kongreso_ng_Malolos",
+  "source_url": "https://tl.wikipedia.org/wiki/Kongreso_ng_Malolos",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "elected_delegates",
+      "label": "Elected Delegates",
+      "type": "number"
+    },
+    {
+      "key": "appointed_delegates",
+      "label": "Appointed Delegates",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "province": "Manila",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Batangas",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Bulacan",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Cavite",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Camarines",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Ilocos Sur",
+      "elected_delegates": 3,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Ilocos Norte",
+      "elected_delegates": 6,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Laguna",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Pampanga",
+      "elected_delegates": 4,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Pangasinan",
+      "elected_delegates": 2,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Iloilo",
+      "elected_delegates": 0,
+      "appointed_delegates": 4
+    },
+    {
+      "province": "Cebu",
+      "elected_delegates": 0,
+      "appointed_delegates": 4
+    },
+    {
+      "province": "Leyte",
+      "elected_delegates": 0,
+      "appointed_delegates": 4
+    },
+    {
+      "province": "Albay",
+      "elected_delegates": 4,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Cagayan",
+      "elected_delegates": 1,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Bataan",
+      "elected_delegates": 3,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Isabela",
+      "elected_delegates": 2,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Union",
+      "elected_delegates": 1,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Nueva Ecija",
+      "elected_delegates": 3,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Tarlac",
+      "elected_delegates": 3,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Zambales",
+      "elected_delegates": 2,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Sorsogon",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Negros Occidental",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Negros Oriental",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Samar",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Capiz",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Antigua",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Bohol",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Zamboanga",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Misamis",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Calamianes",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Masbate",
+      "elected_delegates": 0,
+      "appointed_delegates": 3
+    },
+    {
+      "province": "Mindoro",
+      "elected_delegates": 1,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Morong",
+      "elected_delegates": 2,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Lepanto",
+      "elected_delegates": 3,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Batanes Islands",
+      "elected_delegates": 1,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "elected_delegates": 1,
+      "appointed_delegates": 1
+    },
+    {
+      "province": "Abra",
+      "elected_delegates": 1,
+      "appointed_delegates": 0
+    },
+    {
+      "province": "Padre Burgos (Benguet)",
+      "elected_delegates": 1,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Catanduanes",
+      "elected_delegates": 0,
+      "appointed_delegates": 2
+    },
+    {
+      "province": "Paragua",
+      "elected_delegates": 0,
+      "appointed_delegates": 2
+    }
+  ],
+  "meta": {
+    "title": "Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899) - Free Download",
+    "description": "Bilang ng mga inihalal at itinalagang kinatawan ng bawat lalawigan sa Kongreso ng Malolos (Asambleang Pambansa ng Unang Republika ng Pilipinas, 1898–1899), ayon sa Tagalog na Wikipedia. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899) | ListBase",
+    "seo_description": "Download Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899) — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Kongreso_ng_Malolos"
+    ]
+  }
+}

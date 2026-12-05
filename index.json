@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-04T02:26:53.234Z",
-  "total_datasets": 575,
-  "total_records": 452239,
+  "generated": "2026-12-05T02:27:15.760Z",
+  "total_datasets": 576,
+  "total_records": 452280,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "language",
@@ -6136,6 +6136,30 @@
         "xlsx": {
           "name": "tl-mga-gobernador-heneral-ng-pilipinas_TL.xlsx",
           "size": 11697
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kinatawan-sa-kongreso-ng-malolos-ayon-sa-lalawigan",
+      "name": "Mga Kinatawan sa Kongreso ng Malolos ayon sa Lalawigan (1898–1899)",
+      "category": "history",
+      "record_count": 41,
+      "columns": [
+        "province",
+        "elected_delegates",
+        "appointed_delegates"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kongreso_ng_Malolos",
+      "updated": "2026-12",
+      "size": 6121,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kinatawan-sa-kongreso-ng-malolos-ayon-sa-lalawigan_TL.csv",
+          "size": 845
+        },
+        "xlsx": {
+          "name": "tl-mga-kinatawan-sa-kongreso-ng-malolos-ayon-sa-lalawigan_TL.xlsx",
+          "size": 7625
         }
       }
     },
