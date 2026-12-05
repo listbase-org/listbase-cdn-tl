@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-05T02:27:15.760Z",
-  "total_datasets": 576,
-  "total_records": 452280,
+  "generated": "2026-12-05T02:27:27.063Z",
+  "total_datasets": 577,
+  "total_records": 453191,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -3789,6 +3789,32 @@
         "xlsx": {
           "name": "tl-mga-minumultong-lugar_TL.xlsx",
           "size": 15940
+        }
+      }
+    },
+    {
+      "id": "tl-mga-pelikulang-pilipino-ng-dekada-2010",
+      "name": "Mga Pelikulang Pilipino ng Dekada 2010 (2010–2019)",
+      "category": "entertainment",
+      "record_count": 911,
+      "columns": [
+        "year",
+        "release_date",
+        "title",
+        "studio",
+        "genre"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_pelikulang_Pilipino_ng_dekada_2010",
+      "updated": "2026-12",
+      "size": 163301,
+      "files": {
+        "csv": {
+          "name": "tl-mga-pelikulang-pilipino-ng-dekada-2010_TL.csv",
+          "size": 73042
+        },
+        "xlsx": {
+          "name": "tl-mga-pelikulang-pilipino-ng-dekada-2010_TL.xlsx",
+          "size": 44667
         }
       }
     },
