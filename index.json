@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-06T02:36:51.490Z",
-  "total_datasets": 579,
-  "total_records": 453417,
+  "generated": "2026-12-06T02:37:03.007Z",
+  "total_datasets": 580,
+  "total_records": 453428,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -4320,6 +4320,36 @@
         "xlsx": {
           "name": "tl-planta-ng-kuryente_TL.xlsx",
           "size": 15610
+        }
+      }
+    },
+    {
+      "id": "tl-produksiyon-ng-troso-ayon-sa-produkto",
+      "name": "Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025)",
+      "category": "environment",
+      "record_count": 11,
+      "columns": [
+        "year",
+        "total_thousand_m3",
+        "logs_total_thousand_m3",
+        "sawlog_veneer_log_thousand_m3",
+        "pulpwood_thousand_m3",
+        "poles_and_piles_thousand_m3",
+        "fuelwood_total_thousand_m3",
+        "fuelwood_upland_thousand_m3",
+        "charcoal_thousand_m3"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3A/0163A5DRWP0.px/",
+      "updated": "2026-12",
+      "size": 6477,
+      "files": {
+        "csv": {
+          "name": "tl-produksiyon-ng-troso-ayon-sa-produkto_TL.csv",
+          "size": 775
+        },
+        "xlsx": {
+          "name": "tl-produksiyon-ng-troso-ayon-sa-produkto_TL.xlsx",
+          "size": 7380
         }
       }
     },

@@ -1,0 +1,192 @@
+{
+  "id": "tl-produksiyon-ng-troso-ayon-sa-produkto",
+  "name": "Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025)",
+  "title": "Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025)",
+  "description": "Taunang produksiyon ng roundwood sa Pilipinas sa libong metro kubiko ayon sa produkto — troso (sawlog/veneer log, pulpwood, poste at pile) at panggatong (upland at uling), mula sa Forest Management Bureau ng DENR sa pamamagitan ng PSA.",
+  "category": "environment",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3A/0163A5DRWP0.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3A/0163A5DRWP0.px/",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_thousand_m3",
+      "label": "Total Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "logs_total_thousand_m3",
+      "label": "Logs Total Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "sawlog_veneer_log_thousand_m3",
+      "label": "Sawlog Veneer Log Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "pulpwood_thousand_m3",
+      "label": "Pulpwood Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "poles_and_piles_thousand_m3",
+      "label": "Poles And Piles Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "fuelwood_total_thousand_m3",
+      "label": "Fuelwood Total Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "fuelwood_upland_thousand_m3",
+      "label": "Fuelwood Upland Thousand M3",
+      "type": "number"
+    },
+    {
+      "key": "charcoal_thousand_m3",
+      "label": "Charcoal Thousand M3",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2015,
+      "total_thousand_m3": 1317,
+      "logs_total_thousand_m3": 842,
+      "sawlog_veneer_log_thousand_m3": 443,
+      "pulpwood_thousand_m3": 395,
+      "poles_and_piles_thousand_m3": 4,
+      "fuelwood_total_thousand_m3": 475,
+      "fuelwood_upland_thousand_m3": 49,
+      "charcoal_thousand_m3": 426
+    },
+    {
+      "year": 2016,
+      "total_thousand_m3": 1134,
+      "logs_total_thousand_m3": 790,
+      "sawlog_veneer_log_thousand_m3": 440,
+      "pulpwood_thousand_m3": 347,
+      "poles_and_piles_thousand_m3": 3,
+      "fuelwood_total_thousand_m3": 344,
+      "fuelwood_upland_thousand_m3": 42,
+      "charcoal_thousand_m3": 302
+    },
+    {
+      "year": 2017,
+      "total_thousand_m3": 999,
+      "logs_total_thousand_m3": 733,
+      "sawlog_veneer_log_thousand_m3": 465,
+      "pulpwood_thousand_m3": 264,
+      "poles_and_piles_thousand_m3": 4,
+      "fuelwood_total_thousand_m3": 266,
+      "fuelwood_upland_thousand_m3": 27,
+      "charcoal_thousand_m3": 239
+    },
+    {
+      "year": 2018,
+      "total_thousand_m3": 1264,
+      "logs_total_thousand_m3": 884,
+      "sawlog_veneer_log_thousand_m3": 672,
+      "pulpwood_thousand_m3": 206,
+      "poles_and_piles_thousand_m3": 6,
+      "fuelwood_total_thousand_m3": 380,
+      "fuelwood_upland_thousand_m3": 32,
+      "charcoal_thousand_m3": 348
+    },
+    {
+      "year": 2019,
+      "total_thousand_m3": 1272,
+      "logs_total_thousand_m3": 948,
+      "sawlog_veneer_log_thousand_m3": 736,
+      "pulpwood_thousand_m3": 208,
+      "poles_and_piles_thousand_m3": 4,
+      "fuelwood_total_thousand_m3": 324,
+      "fuelwood_upland_thousand_m3": 35,
+      "charcoal_thousand_m3": 289
+    },
+    {
+      "year": 2020,
+      "total_thousand_m3": 1113,
+      "logs_total_thousand_m3": 832,
+      "sawlog_veneer_log_thousand_m3": 667,
+      "pulpwood_thousand_m3": 156,
+      "poles_and_piles_thousand_m3": 10,
+      "fuelwood_total_thousand_m3": 281,
+      "fuelwood_upland_thousand_m3": 34,
+      "charcoal_thousand_m3": 247
+    },
+    {
+      "year": 2021,
+      "total_thousand_m3": 1572,
+      "logs_total_thousand_m3": 827,
+      "sawlog_veneer_log_thousand_m3": "",
+      "pulpwood_thousand_m3": "",
+      "poles_and_piles_thousand_m3": "",
+      "fuelwood_total_thousand_m3": 745,
+      "fuelwood_upland_thousand_m3": 39,
+      "charcoal_thousand_m3": 706
+    },
+    {
+      "year": 2022,
+      "total_thousand_m3": 1397,
+      "logs_total_thousand_m3": 797,
+      "sawlog_veneer_log_thousand_m3": "",
+      "pulpwood_thousand_m3": "",
+      "poles_and_piles_thousand_m3": "",
+      "fuelwood_total_thousand_m3": 600,
+      "fuelwood_upland_thousand_m3": 65,
+      "charcoal_thousand_m3": 535
+    },
+    {
+      "year": 2023,
+      "total_thousand_m3": 1980,
+      "logs_total_thousand_m3": 634,
+      "sawlog_veneer_log_thousand_m3": "",
+      "pulpwood_thousand_m3": "",
+      "poles_and_piles_thousand_m3": "",
+      "fuelwood_total_thousand_m3": 1346,
+      "fuelwood_upland_thousand_m3": 1304,
+      "charcoal_thousand_m3": 42
+    },
+    {
+      "year": 2024,
+      "total_thousand_m3": 2045,
+      "logs_total_thousand_m3": 825,
+      "sawlog_veneer_log_thousand_m3": "",
+      "pulpwood_thousand_m3": "",
+      "poles_and_piles_thousand_m3": "",
+      "fuelwood_total_thousand_m3": 1220,
+      "fuelwood_upland_thousand_m3": 109,
+      "charcoal_thousand_m3": 1111
+    },
+    {
+      "year": 2025,
+      "total_thousand_m3": 1467,
+      "logs_total_thousand_m3": 823,
+      "sawlog_veneer_log_thousand_m3": "",
+      "pulpwood_thousand_m3": "",
+      "poles_and_piles_thousand_m3": "",
+      "fuelwood_total_thousand_m3": 644,
+      "fuelwood_upland_thousand_m3": 107,
+      "charcoal_thousand_m3": 537
+    }
+  ],
+  "meta": {
+    "title": "Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025) - Free Download",
+    "description": "Taunang produksiyon ng roundwood sa Pilipinas sa libong metro kubiko ayon sa produkto — troso (sawlog/veneer log, pulpwood, poste at pile) at panggatong (upland at uling), mula sa Forest Management Bureau ng DENR sa pamamagitan ng PSA. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025) | ListBase",
+    "seo_description": "Download Produksiyon ng Troso (Roundwood) sa Pilipinas ayon sa Produkto (2015–2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3A/0163A5DRWP0.px/"
+    ]
+  }
+}
