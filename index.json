@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-05T02:27:27.063Z",
-  "total_datasets": 577,
-  "total_records": 453191,
+  "generated": "2026-12-06T02:36:39.096Z",
+  "total_datasets": 578,
+  "total_records": 453326,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -1983,6 +1983,38 @@
         "xlsx": {
           "name": "tl-gdp-ayon-sa-gastos-at-kita-2000-2025_TL.xlsx",
           "size": 9095
+        }
+      }
+    },
+    {
+      "id": "tl-gdp-bawat-tao-ayon-sa-lalawigan-at-huc",
+      "name": "GDP bawat Tao ayon sa Lalawigan at Highly Urbanized City (2018–2025)",
+      "category": "economy",
+      "record_count": 135,
+      "columns": [
+        "area",
+        "level",
+        "region",
+        "y2018",
+        "y2019",
+        "y2020",
+        "y2021",
+        "y2022",
+        "y2023",
+        "y2024",
+        "y2025"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2A__PPA/0092A5FPPA8.px/",
+      "updated": "2026-12",
+      "size": 43755,
+      "files": {
+        "csv": {
+          "name": "tl-gdp-bawat-tao-ayon-sa-lalawigan-at-huc_TL.csv",
+          "size": 18088
+        },
+        "xlsx": {
+          "name": "tl-gdp-bawat-tao-ayon-sa-lalawigan-at-huc_TL.xlsx",
+          "size": 16823
         }
       }
     },
