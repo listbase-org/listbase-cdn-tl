@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-06T02:36:39.096Z",
-  "total_datasets": 578,
-  "total_records": 453326,
+  "generated": "2026-12-06T02:36:51.490Z",
+  "total_datasets": 579,
+  "total_records": 453417,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -4075,6 +4075,36 @@
         "xlsx": {
           "name": "tl-pinakamataas-na-kita-viva-films_TL.xlsx",
           "size": 7249
+        }
+      }
+    },
+    {
+      "id": "tl-klasipikasyon-ng-lupa-ayon-sa-rehiyon-at-lalawigan-2021",
+      "name": "Katayuan ng Klasipikasyon ng Lupa ayon sa Rehiyon at Lalawigan (2021)",
+      "category": "environment",
+      "record_count": 91,
+      "columns": [
+        "area",
+        "level",
+        "region",
+        "total_land_area_ha",
+        "alienable_disposable_land_ha",
+        "total_forestland_ha",
+        "classified_forestland_ha",
+        "forest_reserves_ha",
+        "timberland_ha"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3A/2003A2BSLC0.px/",
+      "updated": "2026-12",
+      "size": 32451,
+      "files": {
+        "csv": {
+          "name": "tl-klasipikasyon-ng-lupa-ayon-sa-rehiyon-at-lalawigan-2021_TL.csv",
+          "size": 8692
+        },
+        "xlsx": {
+          "name": "tl-klasipikasyon-ng-lupa-ayon-sa-rehiyon-at-lalawigan-2021_TL.xlsx",
+          "size": 12558
         }
       }
     },
