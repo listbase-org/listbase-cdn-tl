@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-07T02:23:20.482Z",
-  "total_datasets": 581,
-  "total_records": 453459,
+  "generated": "2026-12-07T02:23:31.694Z",
+  "total_datasets": 582,
+  "total_records": 453716,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -4695,6 +4695,32 @@
         "xlsx": {
           "name": "tl-presyong-tingi-ng-bigas-ayon-sa-rehiyon_TL.xlsx",
           "size": 11866
+        }
+      }
+    },
+    {
+      "id": "tl-presyong-tingi-ng-gulay-ayon-sa-rehiyon",
+      "name": "Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025)",
+      "category": "food",
+      "record_count": 257,
+      "columns": [
+        "area",
+        "commodity",
+        "group",
+        "avg_retail_price_2024_php",
+        "avg_retail_price_2025_php"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN06.px/",
+      "updated": "2026-12",
+      "size": 61161,
+      "files": {
+        "csv": {
+          "name": "tl-presyong-tingi-ng-gulay-ayon-sa-rehiyon_TL.csv",
+          "size": 25359
+        },
+        "xlsx": {
+          "name": "tl-presyong-tingi-ng-gulay-ayon-sa-rehiyon_TL.xlsx",
+          "size": 14092
         }
       }
     },

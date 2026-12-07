@@ -1,0 +1,1850 @@
+{
+  "id": "tl-presyong-tingi-ng-gulay-ayon-sa-rehiyon",
+  "name": "Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025)",
+  "title": "Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025)",
+  "description": "Taunang karaniwang presyong tingi (piso bawat kilo) ng mga madahong gulay (repolyo, kangkong, pechay, alugbati…) at gulay na bunga (talong, ampalaya, kamatis, sitaw…) sa buong Pilipinas at bawat rehiyon, 2024 at 2025, mula sa PSA OpenSTAT.",
+  "category": "food",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN06.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN06.px/",
+  "updated": "2026-12",
+  "record_count": 257,
+  "columns": [
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "commodity",
+      "label": "Commodity",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "avg_retail_price_2024_php",
+      "label": "Avg Retail Price 2024 Php",
+      "type": "number"
+    },
+    {
+      "key": "avg_retail_price_2025_php",
+      "label": "Avg Retail Price 2025 Php",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "area": "Pilipinas",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 86.37,
+      "avg_retail_price_2025_php": 97.54
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 175.04,
+      "avg_retail_price_2025_php": 194.25
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "BANANA BLOSSOM (PUSO NG SAGING), 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 34.58,
+      "avg_retail_price_2025_php": 37.59
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 63.99,
+      "avg_retail_price_2025_php": 72.76
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 49.75,
+      "avg_retail_price_2025_php": 52.17
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "CHAYOTE LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 47.31,
+      "avg_retail_price_2025_php": 49.02
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "GABI LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 91.65,
+      "avg_retail_price_2025_php": 98.16
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 53.12,
+      "avg_retail_price_2025_php": 59.86
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "MALUNGGAY, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 57.32,
+      "avg_retail_price_2025_php": 58.45
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 77.77,
+      "avg_retail_price_2025_php": 81.76
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 93.3,
+      "avg_retail_price_2025_php": 99.07
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 140.87,
+      "avg_retail_price_2025_php": 142.92
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 79.36,
+      "avg_retail_price_2025_php": 98.05
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 77.11,
+      "avg_retail_price_2025_php": 85.61
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "GABI LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 272.6,
+      "avg_retail_price_2025_php": 294.87
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 65.21,
+      "avg_retail_price_2025_php": 88.34
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 100.58,
+      "avg_retail_price_2025_php": 110.74
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 52.83,
+      "avg_retail_price_2025_php": 72.79
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "CHAYOTE LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 47.31,
+      "avg_retail_price_2025_php": 49.02
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 62.42,
+      "avg_retail_price_2025_php": 64.64
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 43.96,
+      "avg_retail_price_2025_php": 39.64
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 56.73,
+      "avg_retail_price_2025_php": 75.27
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 140.01,
+      "avg_retail_price_2025_php": 158.12
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "GABI LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 60.94,
+      "avg_retail_price_2025_php": 68.75
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 76.3,
+      "avg_retail_price_2025_php": 80.47
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 52.66,
+      "avg_retail_price_2025_php": 70.96
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 73.43,
+      "avg_retail_price_2025_php": 89.62
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 147.4,
+      "avg_retail_price_2025_php": 191.56
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 29.01,
+      "avg_retail_price_2025_php": 33.49
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 78.65,
+      "avg_retail_price_2025_php": 73.54
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 77.18,
+      "avg_retail_price_2025_php": 90.94
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 191.44,
+      "avg_retail_price_2025_php": 207.76
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "BANANA BLOSSOM (PUSO NG SAGING), 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 52.52,
+      "avg_retail_price_2025_php": 61.59
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 58.73,
+      "avg_retail_price_2025_php": 58.72
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 95.31,
+      "avg_retail_price_2025_php": 97.89
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 213.52,
+      "avg_retail_price_2025_php": 218.49
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 80.72,
+      "avg_retail_price_2025_php": 99.36
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 99.14,
+      "avg_retail_price_2025_php": 106.43
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 107.31,
+      "avg_retail_price_2025_php": 129.15
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 107.85,
+      "avg_retail_price_2025_php": 124.78
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "BANANA BLOSSOM (PUSO NG SAGING), 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 53.88,
+      "avg_retail_price_2025_php": 55.71
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 38.75,
+      "avg_retail_price_2025_php": 45.58
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 120.82,
+      "avg_retail_price_2025_php": 129.86
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 110.23,
+      "avg_retail_price_2025_php": 128.72
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 44.17,
+      "avg_retail_price_2025_php": 42.36
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "GABI LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 49.48,
+      "avg_retail_price_2025_php": 51.7
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 43.89,
+      "avg_retail_price_2025_php": 42.22
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 90.14,
+      "avg_retail_price_2025_php": 86.53
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 291.04,
+      "avg_retail_price_2025_php": 285.89
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 100.13,
+      "avg_retail_price_2025_php": 105.42
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 83.18,
+      "avg_retail_price_2025_php": 86.1
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 86.62,
+      "avg_retail_price_2025_php": 92.82
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 66.64,
+      "avg_retail_price_2025_php": 82.88
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 59.16,
+      "avg_retail_price_2025_php": 61.22
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 76.7,
+      "avg_retail_price_2025_php": 89.07
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 98.38,
+      "avg_retail_price_2025_php": 108.66
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 171.46,
+      "avg_retail_price_2025_php": 154.58
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 103.24,
+      "avg_retail_price_2025_php": 120.32
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 61.35,
+      "avg_retail_price_2025_php": 64.19
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "GABI LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 37.63,
+      "avg_retail_price_2025_php": 37.73
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 23.16,
+      "avg_retail_price_2025_php": 24.93
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 106.77,
+      "avg_retail_price_2025_php": 115.42
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 98.38,
+      "avg_retail_price_2025_php": 111.77
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 137.5,
+      "avg_retail_price_2025_php": 156.25
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 94.7,
+      "avg_retail_price_2025_php": 100.62
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 58.99,
+      "avg_retail_price_2025_php": 64.32
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 47.52,
+      "avg_retail_price_2025_php": 49.79
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 47.15,
+      "avg_retail_price_2025_php": 48.45
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "MALUNGGAY, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 49.67,
+      "avg_retail_price_2025_php": 50.59
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 88.74,
+      "avg_retail_price_2025_php": 96.06
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 124.11,
+      "avg_retail_price_2025_php": 128.74
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 87.73,
+      "avg_retail_price_2025_php": 86.5
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 41.12,
+      "avg_retail_price_2025_php": 44.69
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 67.13,
+      "avg_retail_price_2025_php": 71.83
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "MALUNGGAY, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 80.27,
+      "avg_retail_price_2025_php": 82.01
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 87.52,
+      "avg_retail_price_2025_php": 92.21
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 84.29,
+      "avg_retail_price_2025_php": 91.11
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 79.34,
+      "avg_retail_price_2025_php": 77.77
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "BANANA BLOSSOM (PUSO NG SAGING), 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 19.39,
+      "avg_retail_price_2025_php": 19.31
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 59.58,
+      "avg_retail_price_2025_php": 64.74
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "PECHAY, CHINESE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 84.31,
+      "avg_retail_price_2025_php": 89.07
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 96.77,
+      "avg_retail_price_2025_php": 99.4
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 90.63,
+      "avg_retail_price_2025_php": 87.5
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 74.83,
+      "avg_retail_price_2025_php": 77.75
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 195.36,
+      "avg_retail_price_2025_php": 181.13
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 54.32,
+      "avg_retail_price_2025_php": 62.4
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "CAMOTE TOPS, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 44.48,
+      "avg_retail_price_2025_php": 53.44
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "KANGKONG, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 34.03,
+      "avg_retail_price_2025_php": 38.61
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 73.45,
+      "avg_retail_price_2025_php": 75.15
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 151.15,
+      "avg_retail_price_2025_php": 152.52
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 95.01,
+      "avg_retail_price_2025_php": 95.53
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "ALUGBATI, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 74.69,
+      "avg_retail_price_2025_php": 80.24
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 113.6,
+      "avg_retail_price_2025_php": 119.14
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 111.25,
+      "avg_retail_price_2025_php": 118.07
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "CABBAGE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 99.73,
+      "avg_retail_price_2025_php": 111.02
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "CAULIFLOWER, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 203.21,
+      "avg_retail_price_2025_php": 241.81
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "BANANA BLOSSOM (PUSO NG SAGING), 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 12.52,
+      "avg_retail_price_2025_php": 13.75
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "PECHAY, NATIVE, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 72.04,
+      "avg_retail_price_2025_php": 71.91
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "ONION LEAVES, 1 KG",
+      "group": "madahong gulay (leafy vegetables)",
+      "avg_retail_price_2024_php": 76.23,
+      "avg_retail_price_2025_php": 73.24
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 75.26,
+      "avg_retail_price_2025_php": 75.52
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 83.73,
+      "avg_retail_price_2025_php": 94.74
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 95.77,
+      "avg_retail_price_2025_php": 91.99
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 101.65,
+      "avg_retail_price_2025_php": 112
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 49.16,
+      "avg_retail_price_2025_php": 51.07
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 45.5,
+      "avg_retail_price_2025_php": 48.14
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 69.16,
+      "avg_retail_price_2025_php": 72.68
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 44.81,
+      "avg_retail_price_2025_php": 48.85
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 87.26,
+      "avg_retail_price_2025_php": 93.94
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 104.08,
+      "avg_retail_price_2025_php": 99.57
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 109.5,
+      "avg_retail_price_2025_php": 123.04
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 112.58,
+      "avg_retail_price_2025_php": 98.32
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 126.91,
+      "avg_retail_price_2025_php": 138.22
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 58.35,
+      "avg_retail_price_2025_php": 63.16
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 46.52,
+      "avg_retail_price_2025_php": 50.8
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 85.94,
+      "avg_retail_price_2025_php": 99.13
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 53.95,
+      "avg_retail_price_2025_php": 60.69
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 78.08,
+      "avg_retail_price_2025_php": 83.79
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 77.24,
+      "avg_retail_price_2025_php": 90.73
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 75.91,
+      "avg_retail_price_2025_php": 74.91
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 102.51,
+      "avg_retail_price_2025_php": 107.29
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 39.97,
+      "avg_retail_price_2025_php": 44.09
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 52.49,
+      "avg_retail_price_2025_php": 54.5
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 49.01,
+      "avg_retail_price_2025_php": 57.57
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 83.65,
+      "avg_retail_price_2025_php": 78.34
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 74.3,
+      "avg_retail_price_2025_php": 94.08
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 77.73,
+      "avg_retail_price_2025_php": 72.32
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 92.66,
+      "avg_retail_price_2025_php": 114.25
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 44.69,
+      "avg_retail_price_2025_php": 55.99
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 65.64,
+      "avg_retail_price_2025_php": 68.92
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 45.89,
+      "avg_retail_price_2025_php": 50.99
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 83.18,
+      "avg_retail_price_2025_php": 90.63
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 75.51,
+      "avg_retail_price_2025_php": 76.73
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 83.18,
+      "avg_retail_price_2025_php": 102.04
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 102.94,
+      "avg_retail_price_2025_php": 98.84
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 119.1,
+      "avg_retail_price_2025_php": 133.58
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 49.82,
+      "avg_retail_price_2025_php": 55.83
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 52.93,
+      "avg_retail_price_2025_php": 58.22
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 74.77,
+      "avg_retail_price_2025_php": 81.72
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 52.28,
+      "avg_retail_price_2025_php": 59.66
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 101.14,
+      "avg_retail_price_2025_php": 105.76
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 89.95,
+      "avg_retail_price_2025_php": 85.41
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 97.27,
+      "avg_retail_price_2025_php": 114.4
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 94.41,
+      "avg_retail_price_2025_php": 90.44
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 120.19,
+      "avg_retail_price_2025_php": 131.33
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 59.63,
+      "avg_retail_price_2025_php": 63.13
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 40.92,
+      "avg_retail_price_2025_php": 45.2
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 68.36,
+      "avg_retail_price_2025_php": 78.04
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 59.69,
+      "avg_retail_price_2025_php": 64.09
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 115.69,
+      "avg_retail_price_2025_php": 117.19
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 93.56,
+      "avg_retail_price_2025_php": 89.37
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 104.42,
+      "avg_retail_price_2025_php": 116.28
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 103.37,
+      "avg_retail_price_2025_php": 97.67
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 120.94,
+      "avg_retail_price_2025_php": 133.96
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 58.35,
+      "avg_retail_price_2025_php": 63.97
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 43.36,
+      "avg_retail_price_2025_php": 48.61
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 45.96,
+      "avg_retail_price_2025_php": 50.36
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 60.44,
+      "avg_retail_price_2025_php": 68.61
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 89.08,
+      "avg_retail_price_2025_php": 90.46
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 101.11,
+      "avg_retail_price_2025_php": 115.68
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 124.77,
+      "avg_retail_price_2025_php": 109.41
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 114.57,
+      "avg_retail_price_2025_php": 121.67
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 71.45,
+      "avg_retail_price_2025_php": 76.34
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 51.43,
+      "avg_retail_price_2025_php": 56.11
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 73.9,
+      "avg_retail_price_2025_php": 78.09
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 58.19,
+      "avg_retail_price_2025_php": 60.41
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 119.27,
+      "avg_retail_price_2025_php": 131.56
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 81.97,
+      "avg_retail_price_2025_php": 83.33
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 104.57,
+      "avg_retail_price_2025_php": 127.23
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 116.87,
+      "avg_retail_price_2025_php": 117.52
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 118.71,
+      "avg_retail_price_2025_php": 138.72
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 69.97,
+      "avg_retail_price_2025_php": 75.16
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 39.82,
+      "avg_retail_price_2025_php": 45.32
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 49.9,
+      "avg_retail_price_2025_php": 56.96
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 110.56,
+      "avg_retail_price_2025_php": 137.08
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 82.04,
+      "avg_retail_price_2025_php": 83.17
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 101.97,
+      "avg_retail_price_2025_php": 113.48
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 107.11,
+      "avg_retail_price_2025_php": 99.15
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 105.34,
+      "avg_retail_price_2025_php": 117.21
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 64.44,
+      "avg_retail_price_2025_php": 66.5
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 54.31,
+      "avg_retail_price_2025_php": 54.1
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 84.79,
+      "avg_retail_price_2025_php": 79.7
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 47.02,
+      "avg_retail_price_2025_php": 49.12
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 88.54,
+      "avg_retail_price_2025_php": 95.28
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 103.28,
+      "avg_retail_price_2025_php": 101.83
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 84.93,
+      "avg_retail_price_2025_php": 88.83
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 108.32,
+      "avg_retail_price_2025_php": 102.91
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 106.18,
+      "avg_retail_price_2025_php": 121.7
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 48.59,
+      "avg_retail_price_2025_php": 48.74
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 87.74,
+      "avg_retail_price_2025_php": 96.81
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 42.68,
+      "avg_retail_price_2025_php": 43.91
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 61.76,
+      "avg_retail_price_2025_php": 70.3
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 78.2,
+      "avg_retail_price_2025_php": 95.51
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 98.7,
+      "avg_retail_price_2025_php": 90.85
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 94.86,
+      "avg_retail_price_2025_php": 121.89
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 54.72,
+      "avg_retail_price_2025_php": 53.92
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 37.44,
+      "avg_retail_price_2025_php": 44.07
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 96.25,
+      "avg_retail_price_2025_php": 111.57
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 75.81,
+      "avg_retail_price_2025_php": 83.11
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 92.35,
+      "avg_retail_price_2025_php": 106.85
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 100.15,
+      "avg_retail_price_2025_php": 110.21
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 105.03,
+      "avg_retail_price_2025_php": 126.47
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 47.98,
+      "avg_retail_price_2025_php": 49.71
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 53.69,
+      "avg_retail_price_2025_php": 55.06
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 43.91,
+      "avg_retail_price_2025_php": 49.37
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 108.2,
+      "avg_retail_price_2025_php": 119.73
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 56.27,
+      "avg_retail_price_2025_php": 56.82
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 70.81,
+      "avg_retail_price_2025_php": 72.52
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 94.27,
+      "avg_retail_price_2025_php": 86.7
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 86.13,
+      "avg_retail_price_2025_php": 89.27
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 31.45,
+      "avg_retail_price_2025_php": 30.4
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 40.21,
+      "avg_retail_price_2025_php": 48.06
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 40.96,
+      "avg_retail_price_2025_php": 41.19
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 65.69,
+      "avg_retail_price_2025_php": 68.79
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 53.74,
+      "avg_retail_price_2025_php": 52.95
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 67.36,
+      "avg_retail_price_2025_php": 73.05
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 94.2,
+      "avg_retail_price_2025_php": 90.74
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 85.22,
+      "avg_retail_price_2025_php": 91.91
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 33.67,
+      "avg_retail_price_2025_php": 29.78
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 43.46,
+      "avg_retail_price_2025_php": 47.9
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 38.85,
+      "avg_retail_price_2025_php": 40.53
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 60.64,
+      "avg_retail_price_2025_php": 75.07
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 61.28,
+      "avg_retail_price_2025_php": 58.73
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 71.79,
+      "avg_retail_price_2025_php": 73.63
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 80.73,
+      "avg_retail_price_2025_php": 72.64
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 85.58,
+      "avg_retail_price_2025_php": 85.41
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 27.89,
+      "avg_retail_price_2025_php": 17.86
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 47.95,
+      "avg_retail_price_2025_php": 46.15
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 82.95,
+      "avg_retail_price_2025_php": 81.89
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 38.03,
+      "avg_retail_price_2025_php": 38.79
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 83.45,
+      "avg_retail_price_2025_php": 82.33
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 53.05,
+      "avg_retail_price_2025_php": 51.28
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 60.79,
+      "avg_retail_price_2025_php": 61.57
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 68.05,
+      "avg_retail_price_2025_php": 63.11
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 77.21,
+      "avg_retail_price_2025_php": 80.49
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 30.8,
+      "avg_retail_price_2025_php": 30.12
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 35.35,
+      "avg_retail_price_2025_php": 36.19
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 47.66,
+      "avg_retail_price_2025_php": 45.66
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 30.17,
+      "avg_retail_price_2025_php": 31.09
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 60.9,
+      "avg_retail_price_2025_php": 57.9
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 64.12,
+      "avg_retail_price_2025_php": 63.16
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 75.99,
+      "avg_retail_price_2025_php": 81.78
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 97.32,
+      "avg_retail_price_2025_php": 93.87
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 95.31,
+      "avg_retail_price_2025_php": 103.19
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 40.39,
+      "avg_retail_price_2025_php": 39.32
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 42.65,
+      "avg_retail_price_2025_php": 40.12
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 65.48,
+      "avg_retail_price_2025_php": 68.31
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 45,
+      "avg_retail_price_2025_php": 47.05
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 65.94,
+      "avg_retail_price_2025_php": 72.34
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "CUCUMBER (PIPINO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 45.4,
+      "avg_retail_price_2025_php": 50.12
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "EGGPLANT, LONG, PURPLE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 62.04,
+      "avg_retail_price_2025_php": 62.11
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "TOMATO, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 89.26,
+      "avg_retail_price_2025_php": 90.52
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "BITTER GOURD (AMPALAYA), FRUIT, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 88.1,
+      "avg_retail_price_2025_php": 91.61
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "CHAYOTE, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 32.22,
+      "avg_retail_price_2025_php": 33.18
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "COMMON GOURD (UPO), 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 35.96,
+      "avg_retail_price_2025_php": 39.46
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "PATOLA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 59.76,
+      "avg_retail_price_2025_php": 57.74
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "SQUASH, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 32.18,
+      "avg_retail_price_2025_php": 34.91
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "OKRA, 1 KG",
+      "group": "gulay na bunga (fruit vegetables)",
+      "avg_retail_price_2024_php": 58.51,
+      "avg_retail_price_2025_php": 61.19
+    }
+  ],
+  "meta": {
+    "title": "Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025) - Free Download",
+    "description": "Taunang karaniwang presyong tingi (piso bawat kilo) ng mga madahong gulay (repolyo, kangkong, pechay, alugbati…) at gulay na bunga (talong, ampalaya, kamatis, sitaw…) sa buong Pilipinas at bawat rehiyon, 2024 at 2025, mula sa PSA OpenSTAT. Contains 257 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025) | ListBase",
+    "seo_description": "Download Karaniwang Presyong Tingi ng mga Gulay ayon sa Rehiyon (2024–2025) — 257 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 257 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN06.px/"
+    ]
+  }
+}
