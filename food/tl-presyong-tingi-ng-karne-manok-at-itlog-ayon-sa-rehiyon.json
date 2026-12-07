@@ -1,0 +1,2095 @@
+{
+  "id": "tl-presyong-tingi-ng-karne-manok-at-itlog-ayon-sa-rehiyon",
+  "name": "Karaniwang Presyong Tingi ng Karne, Manok at Itlog ayon sa Rehiyon (2024–2025)",
+  "title": "Karaniwang Presyong Tingi ng Karne, Manok at Itlog ayon sa Rehiyon (2024–2025)",
+  "description": "Taunang karaniwang presyong tingi (piso) ng sariwang karne ng baka, kalabaw at baboy, manok, laman-loob at itlog sa buong Pilipinas at bawat rehiyon, 2024 at 2025, mula sa PSA OpenSTAT (Retail Prices of Agricultural Commodities).",
+  "category": "food",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN09.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN09.px/",
+  "updated": "2026-12",
+  "record_count": 292,
+  "columns": [
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "commodity",
+      "label": "Commodity",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "avg_retail_price_2024_php",
+      "label": "Avg Retail Price 2024 Php",
+      "type": "number"
+    },
+    {
+      "key": "avg_retail_price_2025_php",
+      "label": "Avg Retail Price 2025 Php",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH BEEF, BRISKET WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 330.49,
+      "avg_retail_price_2025_php": 353.12
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 343.7,
+      "avg_retail_price_2025_php": 362.32
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 414.72,
+      "avg_retail_price_2025_php": 438.06
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 295.82,
+      "avg_retail_price_2025_php": 321.24
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 391.43,
+      "avg_retail_price_2025_php": 409.83
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 329.09,
+      "avg_retail_price_2025_php": 357.21
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 342.79,
+      "avg_retail_price_2025_php": 372.63
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 295.86,
+      "avg_retail_price_2025_php": 321.63
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, PATA, FORE (FRONT), 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 285.71,
+      "avg_retail_price_2025_php": 303.19
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 328.59,
+      "avg_retail_price_2025_php": 354.82
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 299.82,
+      "avg_retail_price_2025_php": 337.48
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 260.65,
+      "avg_retail_price_2025_php": 276.69
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 307.09,
+      "avg_retail_price_2025_php": 327.22
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 400.84,
+      "avg_retail_price_2025_php": 419.98
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 454.36,
+      "avg_retail_price_2025_php": 471.75
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 332.31,
+      "avg_retail_price_2025_php": 371.19
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 375.53,
+      "avg_retail_price_2025_php": 416.6
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 307.51,
+      "avg_retail_price_2025_php": 344.13
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 339.01,
+      "avg_retail_price_2025_php": 373.68
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 366.67,
+      "avg_retail_price_2025_php": 396.4
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 306.81,
+      "avg_retail_price_2025_php": 346.36
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 317.82,
+      "avg_retail_price_2025_php": 357.09
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 298.79,
+      "avg_retail_price_2025_php": 336.71
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 249.47,
+      "avg_retail_price_2025_php": 269.76
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 330.37,
+      "avg_retail_price_2025_php": 346.78
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 394.45,
+      "avg_retail_price_2025_php": 407.91
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 349.9,
+      "avg_retail_price_2025_php": 378.85
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 316.36,
+      "avg_retail_price_2025_php": 344.96
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 323.75,
+      "avg_retail_price_2025_php": 351.59
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 288.48,
+      "avg_retail_price_2025_php": 312.19
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 343.75,
+      "avg_retail_price_2025_php": 369.95
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 285.73,
+      "avg_retail_price_2025_php": 308.85
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 335.09,
+      "avg_retail_price_2025_php": 351.43
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 326.15,
+      "avg_retail_price_2025_php": 368.33
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 315.63,
+      "avg_retail_price_2025_php": 339.98
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 359.9,
+      "avg_retail_price_2025_php": 393
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 256.04,
+      "avg_retail_price_2025_php": 294.27
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 336.33,
+      "avg_retail_price_2025_php": 364.42
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 310.09,
+      "avg_retail_price_2025_php": 364.65
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 314.87,
+      "avg_retail_price_2025_php": 365.08
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 298.52,
+      "avg_retail_price_2025_php": 349.83
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 317.35,
+      "avg_retail_price_2025_php": 370.14
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 309.69,
+      "avg_retail_price_2025_php": 347.71
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 274.08,
+      "avg_retail_price_2025_php": 317.79
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 360.94,
+      "avg_retail_price_2025_php": 370.42
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH BEEF, BRISKET WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 316.46,
+      "avg_retail_price_2025_php": 316.15
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 372.04,
+      "avg_retail_price_2025_php": 393.19
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 442.01,
+      "avg_retail_price_2025_php": 464.94
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 296.04,
+      "avg_retail_price_2025_php": 315.42
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 388.61,
+      "avg_retail_price_2025_php": 405.83
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 335.63,
+      "avg_retail_price_2025_php": 367.33
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 366.31,
+      "avg_retail_price_2025_php": 402.96
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 306.33,
+      "avg_retail_price_2025_php": 336.56
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH PORK, PATA, FORE (FRONT), 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 290.5,
+      "avg_retail_price_2025_php": 323.44
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 337.02,
+      "avg_retail_price_2025_php": 364.77
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 288.13,
+      "avg_retail_price_2025_php": 313.46
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 361.96,
+      "avg_retail_price_2025_php": 374
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 438.31,
+      "avg_retail_price_2025_php": 450.4
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 332.16,
+      "avg_retail_price_2025_php": 375.08
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 356.42,
+      "avg_retail_price_2025_php": 404.79
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 308.62,
+      "avg_retail_price_2025_php": 355.19
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 327.56,
+      "avg_retail_price_2025_php": 354.92
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 305.18,
+      "avg_retail_price_2025_php": 359.81
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 305.48,
+      "avg_retail_price_2025_php": 330.47
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH BEEF, BRISKET WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 401.25,
+      "avg_retail_price_2025_php": 432.19
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 342.27,
+      "avg_retail_price_2025_php": 374.89
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 387.31,
+      "avg_retail_price_2025_php": 417.43
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 396.67,
+      "avg_retail_price_2025_php": 399.58
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 318.73,
+      "avg_retail_price_2025_php": 384.13
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 326.91,
+      "avg_retail_price_2025_php": 392.32
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 292.45,
+      "avg_retail_price_2025_php": 349
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 286.37,
+      "avg_retail_price_2025_php": 329.79
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "EDIBLE OFFAL, TRIPE (TUWALYA), BEEF, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 234.17,
+      "avg_retail_price_2025_php": 242.92
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 342.46,
+      "avg_retail_price_2025_php": 366.34
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 437.01,
+      "avg_retail_price_2025_php": 456.21
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 290.56,
+      "avg_retail_price_2025_php": 333.31
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 306.24,
+      "avg_retail_price_2025_php": 359.81
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 319.01,
+      "avg_retail_price_2025_php": 374.29
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 275.57,
+      "avg_retail_price_2025_php": 319.55
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 334.92,
+      "avg_retail_price_2025_php": 382.66
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 301.15,
+      "avg_retail_price_2025_php": 340.16
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 268.61,
+      "avg_retail_price_2025_php": 292.06
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 365.52,
+      "avg_retail_price_2025_php": 385.96
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 391.98,
+      "avg_retail_price_2025_php": 418.73
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 347.08,
+      "avg_retail_price_2025_php": 353.68
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 360.17,
+      "avg_retail_price_2025_php": 356.46
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 377.93,
+      "avg_retail_price_2025_php": 379
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 341.78,
+      "avg_retail_price_2025_php": 343.2
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH PORK, PATA, FORE (FRONT), 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 297.68,
+      "avg_retail_price_2025_php": 303.7
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 288.1,
+      "avg_retail_price_2025_php": 288.49
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH BEEF, BRISKET WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 273.13,
+      "avg_retail_price_2025_php": 290.21
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 346.53,
+      "avg_retail_price_2025_php": 349.55
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 387.98,
+      "avg_retail_price_2025_php": 404.99
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 330.12,
+      "avg_retail_price_2025_php": 353.6
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 340.6,
+      "avg_retail_price_2025_php": 364.1
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 325.56,
+      "avg_retail_price_2025_php": 344.37
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 211.28,
+      "avg_retail_price_2025_php": 218.81
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH BEEF, BRISKET WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 330.62,
+      "avg_retail_price_2025_php": 357.29
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 407.75,
+      "avg_retail_price_2025_php": 445.19
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 323.46,
+      "avg_retail_price_2025_php": 350.24
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 335.4,
+      "avg_retail_price_2025_php": 362.52
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 259.15,
+      "avg_retail_price_2025_php": 279.51
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 200.16,
+      "avg_retail_price_2025_php": 207.2
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 363.86,
+      "avg_retail_price_2025_php": 375.13
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 427.37,
+      "avg_retail_price_2025_php": 441.13
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 284.92,
+      "avg_retail_price_2025_php": 307.35
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 412.98,
+      "avg_retail_price_2025_php": 426.97
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 333.44,
+      "avg_retail_price_2025_php": 360.37
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 339.78,
+      "avg_retail_price_2025_php": 362.37
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 282.49,
+      "avg_retail_price_2025_php": 299.96
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH PORK, PATA, FORE (FRONT), 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 246.98,
+      "avg_retail_price_2025_php": 275.1
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 325.31,
+      "avg_retail_price_2025_php": 363.23
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 242.67,
+      "avg_retail_price_2025_php": 250.38
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 311.17,
+      "avg_retail_price_2025_php": 325.28
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 413.74,
+      "avg_retail_price_2025_php": 446.18
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 320.75,
+      "avg_retail_price_2025_php": 329.08
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 325.84,
+      "avg_retail_price_2025_php": 335.58
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 289.12,
+      "avg_retail_price_2025_php": 295.06
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 258.12,
+      "avg_retail_price_2025_php": 261.28
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 313.83,
+      "avg_retail_price_2025_php": 324.11
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 434.99,
+      "avg_retail_price_2025_php": 455.21
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 358.67,
+      "avg_retail_price_2025_php": 361.41
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 364.82,
+      "avg_retail_price_2025_php": 373.46
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 280.8,
+      "avg_retail_price_2025_php": 286.47
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH PORK, PATA, FORE (FRONT), 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 290.94,
+      "avg_retail_price_2025_php": 289.79
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 342.77,
+      "avg_retail_price_2025_php": 358.22
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 227.18,
+      "avg_retail_price_2025_php": 225.62
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 350.2,
+      "avg_retail_price_2025_php": 375.8
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 427.49,
+      "avg_retail_price_2025_php": 459.22
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 338.37,
+      "avg_retail_price_2025_php": 361.2
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 357.55,
+      "avg_retail_price_2025_php": 383.4
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 293.74,
+      "avg_retail_price_2025_php": 318.65
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH PORK, SPARE RIBS, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 291.98,
+      "avg_retail_price_2025_php": 308.54
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 225.18,
+      "avg_retail_price_2025_php": 231.76
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 313.48,
+      "avg_retail_price_2025_php": 325.66
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 352.19,
+      "avg_retail_price_2025_php": 368.31
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 320.88,
+      "avg_retail_price_2025_php": 329.64
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 331.9,
+      "avg_retail_price_2025_php": 341.62
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 310.72,
+      "avg_retail_price_2025_php": 299.15
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH PORK, PORK CHOP, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 316.28,
+      "avg_retail_price_2025_php": 324.79
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 238.91,
+      "avg_retail_price_2025_php": 245.16
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 365.96,
+      "avg_retail_price_2025_php": 386.18
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 455.39,
+      "avg_retail_price_2025_php": 486.15
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CARABEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 311.17,
+      "avg_retail_price_2025_php": 337.33
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 396.33,
+      "avg_retail_price_2025_php": 416.17
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 341.03,
+      "avg_retail_price_2025_php": 361.39
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 357.71,
+      "avg_retail_price_2025_php": 374.48
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 306.47,
+      "avg_retail_price_2025_php": 322.11
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 273.22,
+      "avg_retail_price_2025_php": 284.29
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH BEEF, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 312.43,
+      "avg_retail_price_2025_php": 311.63
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH BEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 366.54,
+      "avg_retail_price_2025_php": 372.07
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH CARABEEF, PURE MEAT, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 428.11,
+      "avg_retail_price_2025_php": 453.83
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH PORK, KASIM, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 321.91,
+      "avg_retail_price_2025_php": 324.34
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH PORK, LIEMPO, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 334.81,
+      "avg_retail_price_2025_php": 348.21
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH PORK, MEAT WITH BONES, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 265.04,
+      "avg_retail_price_2025_php": 262.87
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "EDIBLE OFFAL, LIVER, PORK, 1 KG",
+      "group": "karne (livestock)",
+      "avg_retail_price_2024_php": 244.68,
+      "avg_retail_price_2025_php": 269.72
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 213.54,
+      "avg_retail_price_2025_php": 225.98
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 200.42,
+      "avg_retail_price_2025_php": 214.85
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, LEGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 200.41,
+      "avg_retail_price_2025_php": 209.63
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 262.9,
+      "avg_retail_price_2025_php": 277.24
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 340.24,
+      "avg_retail_price_2025_php": 363.39
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 202.59,
+      "avg_retail_price_2025_php": 211.84
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 215.62,
+      "avg_retail_price_2025_php": 228.28
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, FEET, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 125.68,
+      "avg_retail_price_2025_php": 131.76
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 188.1,
+      "avg_retail_price_2025_php": 194.55
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, MAGNOLIA, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 181.57,
+      "avg_retail_price_2025_php": 182.36
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 211.06,
+      "avg_retail_price_2025_php": 223.28
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.82,
+      "avg_retail_price_2025_php": 9.31
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.93,
+      "avg_retail_price_2025_php": 10.2
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.72,
+      "avg_retail_price_2025_php": 11.14
+    },
+    {
+      "area": "Pilipinas",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 2.21,
+      "avg_retail_price_2025_php": 2.38
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 202.34,
+      "avg_retail_price_2025_php": 213.58
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 192.97,
+      "avg_retail_price_2025_php": 203.3
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "EDIBLE OFFAL, FEET, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 144.3,
+      "avg_retail_price_2025_php": 148.18
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 181.13,
+      "avg_retail_price_2025_php": 187.7
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 220.87,
+      "avg_retail_price_2025_php": 228.43
+    },
+    {
+      "area": "NCR - National Capital Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.17,
+      "avg_retail_price_2025_php": 8.5
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 208.63,
+      "avg_retail_price_2025_php": 227.36
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 215.35,
+      "avg_retail_price_2025_php": 224.95
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 219.17,
+      "avg_retail_price_2025_php": 233.17
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.22,
+      "avg_retail_price_2025_php": 9.34
+    },
+    {
+      "area": "CAR - Cordillera Administrative Region",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 11.82,
+      "avg_retail_price_2025_php": 12.39
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 193.05,
+      "avg_retail_price_2025_php": 207.27
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 210.83,
+      "avg_retail_price_2025_php": 228.99
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 215.4,
+      "avg_retail_price_2025_php": 229.9
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 183.66,
+      "avg_retail_price_2025_php": 196.06
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 202.39,
+      "avg_retail_price_2025_php": 220.78
+    },
+    {
+      "area": "I - Ilocos Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.45,
+      "avg_retail_price_2025_php": 8.63
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 207.28,
+      "avg_retail_price_2025_php": 225.12
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH CHICKEN, LEGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 211.9,
+      "avg_retail_price_2025_php": 227.73
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 219.55,
+      "avg_retail_price_2025_php": 230.92
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "EDIBLE OFFAL, GIZZARD, MAGNOLIA, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 195,
+      "avg_retail_price_2025_php": 196.39
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 227.5,
+      "avg_retail_price_2025_php": 248.23
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.33,
+      "avg_retail_price_2025_php": 9.72
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 11.13,
+      "avg_retail_price_2025_php": 11.71
+    },
+    {
+      "area": "II - Cagayan Valley",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 2.4,
+      "avg_retail_price_2025_php": 2.46
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 217.77,
+      "avg_retail_price_2025_php": 223.3
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 187.46,
+      "avg_retail_price_2025_php": 202.33
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CHICKEN, LEGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 195.65,
+      "avg_retail_price_2025_php": 212.28
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 194.2,
+      "avg_retail_price_2025_php": 209.36
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "EDIBLE OFFAL, FEET, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 107.22,
+      "avg_retail_price_2025_php": 113.47
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 184.22,
+      "avg_retail_price_2025_php": 197.51
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 214.29,
+      "avg_retail_price_2025_php": 222.82
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.29,
+      "avg_retail_price_2025_php": 8.66
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.3,
+      "avg_retail_price_2025_php": 10.71
+    },
+    {
+      "area": "III - Central Luzon",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 1.89,
+      "avg_retail_price_2025_php": 2.09
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 194.91,
+      "avg_retail_price_2025_php": 217.39
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 201.84,
+      "avg_retail_price_2025_php": 219.16
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "EDIBLE OFFAL, FEET, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 133.68,
+      "avg_retail_price_2025_php": 138.26
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 158.02,
+      "avg_retail_price_2025_php": 152.7
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 208.32,
+      "avg_retail_price_2025_php": 227.01
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 7.97,
+      "avg_retail_price_2025_php": 8.35
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.84,
+      "avg_retail_price_2025_php": 10.82
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.56,
+      "avg_retail_price_2025_php": 12.74
+    },
+    {
+      "area": "IV-A - CALABARZON",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 1.78,
+      "avg_retail_price_2025_php": 1.94
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 216.63,
+      "avg_retail_price_2025_php": 228.81
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 218.19,
+      "avg_retail_price_2025_php": 232.37
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CHICKEN, LEGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 223.44,
+      "avg_retail_price_2025_php": 221.77
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 247.08,
+      "avg_retail_price_2025_php": 245.94
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 230.52,
+      "avg_retail_price_2025_php": 235.21
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 231.21,
+      "avg_retail_price_2025_php": 239.67
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.36,
+      "avg_retail_price_2025_php": 9.57
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.11,
+      "avg_retail_price_2025_php": 9.62
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.06,
+      "avg_retail_price_2025_php": 10.12
+    },
+    {
+      "area": "MIMAROPA Region",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 2.47,
+      "avg_retail_price_2025_php": 2.75
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 220.49,
+      "avg_retail_price_2025_php": 242.03
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 206.54,
+      "avg_retail_price_2025_php": 223.11
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 194.12,
+      "avg_retail_price_2025_php": 213.6
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 225.48,
+      "avg_retail_price_2025_php": 239.05
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 212.41,
+      "avg_retail_price_2025_php": 221.79
+    },
+    {
+      "area": "V - Bicol Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.95,
+      "avg_retail_price_2025_php": 9.01
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 216.82,
+      "avg_retail_price_2025_php": 228.02
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 194.27,
+      "avg_retail_price_2025_php": 204.24
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 329.69,
+      "avg_retail_price_2025_php": 342.29
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "EDIBLE OFFAL, FEET, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 109.53,
+      "avg_retail_price_2025_php": 120.63
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 180.54,
+      "avg_retail_price_2025_php": 180.14
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 230.63,
+      "avg_retail_price_2025_php": 236.25
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.8,
+      "avg_retail_price_2025_php": 9.1
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.3,
+      "avg_retail_price_2025_php": 11.34
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 11.63,
+      "avg_retail_price_2025_php": 12.19
+    },
+    {
+      "area": "VI - Western Visayas",
+      "commodity": "FRESH EGG, QUAIL, LOOSE, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 2.83,
+      "avg_retail_price_2025_php": 2.95
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 199.62,
+      "avg_retail_price_2025_php": 209.16
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 184.69,
+      "avg_retail_price_2025_php": 256.2
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 225.42,
+      "avg_retail_price_2025_php": 228.75
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.53,
+      "avg_retail_price_2025_php": 9.92
+    },
+    {
+      "area": "Negros Island Region (NIR)",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.5,
+      "avg_retail_price_2025_php": 11.62
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 186.36,
+      "avg_retail_price_2025_php": 206.39
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 153.49,
+      "avg_retail_price_2025_php": 158.28
+    },
+    {
+      "area": "VII - Central Visayas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, MAGNOLIA, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 178.22,
+      "avg_retail_price_2025_php": 178.85
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 191.77,
+      "avg_retail_price_2025_php": 208.12
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 209.53,
+      "avg_retail_price_2025_php": 226.15
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 159.52,
+      "avg_retail_price_2025_php": 167.49
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 177.45,
+      "avg_retail_price_2025_php": 197.92
+    },
+    {
+      "area": "VIII - Eastern Visayas",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.69,
+      "avg_retail_price_2025_php": 10.25
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 193.87,
+      "avg_retail_price_2025_php": 207.94
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 216.95,
+      "avg_retail_price_2025_php": 232.45
+    },
+    {
+      "area": "IX - Zamboanga Peninsula",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.39,
+      "avg_retail_price_2025_php": 9.1
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 209.02,
+      "avg_retail_price_2025_php": 219.73
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 307.08,
+      "avg_retail_price_2025_php": 304.65
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 195.61,
+      "avg_retail_price_2025_php": 204.44
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 215.14,
+      "avg_retail_price_2025_php": 232.27
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 207.97,
+      "avg_retail_price_2025_php": 215.48
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 197.93,
+      "avg_retail_price_2025_php": 216.76
+    },
+    {
+      "area": "X - Northern Mindanao",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.5,
+      "avg_retail_price_2025_php": 9.31
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 229.18,
+      "avg_retail_price_2025_php": 229.38
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 198.09,
+      "avg_retail_price_2025_php": 202.29
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 297.45,
+      "avg_retail_price_2025_php": 307.07
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 199.45,
+      "avg_retail_price_2025_php": 206.24
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 209.51,
+      "avg_retail_price_2025_php": 198.7
+    },
+    {
+      "area": "XI - Davao Region",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.5,
+      "avg_retail_price_2025_php": 9.11
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 196.59,
+      "avg_retail_price_2025_php": 206.37
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 281.15,
+      "avg_retail_price_2025_php": 285.97
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 333.78,
+      "avg_retail_price_2025_php": 352.18
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH CHICKEN, WHOLE, DRESSED, BOUNTY FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 195.2,
+      "avg_retail_price_2025_php": 200.58
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 200.83,
+      "avg_retail_price_2025_php": 208.21
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 202.79,
+      "avg_retail_price_2025_php": 211.55
+    },
+    {
+      "area": "XII - SOCCSKSARGEN",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.08,
+      "avg_retail_price_2025_php": 8.77
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CHICKEN, BREAST, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 220.59,
+      "avg_retail_price_2025_php": 233.59
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 197.11,
+      "avg_retail_price_2025_php": 217.2
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CHICKEN, LEGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 175.42,
+      "avg_retail_price_2025_php": 174.1
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH CHICKEN, WINGS, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 224.46,
+      "avg_retail_price_2025_php": 235.92
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 198.04,
+      "avg_retail_price_2025_php": 207.49
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 219.58,
+      "avg_retail_price_2025_php": 229.29
+    },
+    {
+      "area": "XIII - Caraga",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 8.7,
+      "avg_retail_price_2025_php": 9.55
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 207.16,
+      "avg_retail_price_2025_php": 217.86
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH CHICKEN, NATIVE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 202.82,
+      "avg_retail_price_2025_php": 196.13
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH CHICKEN, NATIVE, DRESSED, WHOLE, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 379.86,
+      "avg_retail_price_2025_php": 433.34
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 207.16,
+      "avg_retail_price_2025_php": 218.52
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 227.24,
+      "avg_retail_price_2025_php": 226.49
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH EGG, CHICKEN, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 9.94,
+      "avg_retail_price_2025_php": 11.09
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH EGG, CHICKEN, NATIVE, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 7.42,
+      "avg_retail_price_2025_php": 7.41
+    },
+    {
+      "area": "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
+      "commodity": "FRESH EGG, DUCK, MEDIUM, 1 PC",
+      "group": "manok at itlog (poultry)",
+      "avg_retail_price_2024_php": 10.86,
+      "avg_retail_price_2025_php": 9.1
+    }
+  ],
+  "meta": {
+    "title": "Karaniwang Presyong Tingi ng Karne, Manok at Itlog ayon sa Rehiyon (2024–2025) - Free Download",
+    "description": "Taunang karaniwang presyong tingi (piso) ng sariwang karne ng baka, kalabaw at baboy, manok, laman-loob at itlog sa buong Pilipinas at bawat rehiyon, 2024 at 2025, mula sa PSA OpenSTAT (Retail Prices of Agricultural Commodities). Contains 292 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Karaniwang Presyong Tingi ng Karne, Manok at Itlog ayon sa Rehiyon (2024–2025) | ListBase",
+    "seo_description": "Download Karaniwang Presyong Tingi ng Karne, Manok at Itlog ayon sa Rehiyon (2024–2025) — 292 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 292 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__2018NEW/0042M4ARN09.px/"
+    ]
+  }
+}
