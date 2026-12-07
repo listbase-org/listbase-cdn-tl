@@ -1,0 +1,232 @@
+{
+  "id": "tl-kabuuang-antas-ng-pertilidad-ayon-sa-katangian",
+  "name": "Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022)",
+  "title": "Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022)",
+  "description": "Total Fertility Rate (karaniwang bilang ng anak bawat babae) sa Pilipinas ayon sa rehiyon, urban/rural, antas ng edukasyon at wealth quintile, mula sa National Demographic and Health Survey 2017 at 2022 sa PSA OpenSTAT.",
+  "category": "health",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1D/1001D3BFER0.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1D/1001D3BFER0.px/",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "characteristic",
+      "label": "Characteristic",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "tfr_2017",
+      "label": "Tfr 2017",
+      "type": "number"
+    },
+    {
+      "key": "tfr_2022",
+      "label": "Tfr 2022",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "characteristic": "Pilipinas",
+      "group": "Bansa",
+      "tfr_2017": 2.7,
+      "tfr_2022": 1.9
+    },
+    {
+      "characteristic": "National Capital Region",
+      "group": "Rehiyon",
+      "tfr_2017": 1.9,
+      "tfr_2022": 1.2
+    },
+    {
+      "characteristic": "Cordillera Administrative Region",
+      "group": "Rehiyon",
+      "tfr_2017": 2.5,
+      "tfr_2022": 2.1
+    },
+    {
+      "characteristic": "I- Ilocos Region",
+      "group": "Rehiyon",
+      "tfr_2017": 2.6,
+      "tfr_2022": 1.9
+    },
+    {
+      "characteristic": "II- Cagayan Valley",
+      "group": "Rehiyon",
+      "tfr_2017": 3.1,
+      "tfr_2022": 2.1
+    },
+    {
+      "characteristic": "III- Central Luzon",
+      "group": "Rehiyon",
+      "tfr_2017": 2.4,
+      "tfr_2022": 1.9
+    },
+    {
+      "characteristic": "IVA- CALABARZON",
+      "group": "Rehiyon",
+      "tfr_2017": 2.6,
+      "tfr_2022": 1.8
+    },
+    {
+      "characteristic": "MIMAROPA Region",
+      "group": "Rehiyon",
+      "tfr_2017": 2.9,
+      "tfr_2022": 2.4
+    },
+    {
+      "characteristic": "V-Bicol",
+      "group": "Rehiyon",
+      "tfr_2017": 3.2,
+      "tfr_2022": 2.2
+    },
+    {
+      "characteristic": "VI- Western Visayas",
+      "group": "Rehiyon",
+      "tfr_2017": 3,
+      "tfr_2022": 2.2
+    },
+    {
+      "characteristic": "VII- Central Visayas",
+      "group": "Rehiyon",
+      "tfr_2017": 2.5,
+      "tfr_2022": 2
+    },
+    {
+      "characteristic": "VIII- Eastern Visayas",
+      "group": "Rehiyon",
+      "tfr_2017": 3.1,
+      "tfr_2022": 2
+    },
+    {
+      "characteristic": "IX- Zamboanga Peninsula",
+      "group": "Rehiyon",
+      "tfr_2017": 3.6,
+      "tfr_2022": 2.6
+    },
+    {
+      "characteristic": "X- Northern Mindanao",
+      "group": "Rehiyon",
+      "tfr_2017": 3.1,
+      "tfr_2022": 2.1
+    },
+    {
+      "characteristic": "XI- Davao",
+      "group": "Rehiyon",
+      "tfr_2017": 2.7,
+      "tfr_2022": 1.8
+    },
+    {
+      "characteristic": "XII-SOCCSKSARGEN",
+      "group": "Rehiyon",
+      "tfr_2017": 3.4,
+      "tfr_2022": 2.5
+    },
+    {
+      "characteristic": "XIII-Caraga",
+      "group": "Rehiyon",
+      "tfr_2017": 3,
+      "tfr_2022": 2.3
+    },
+    {
+      "characteristic": "ARMM",
+      "group": "Rehiyon",
+      "tfr_2017": 3.1,
+      "tfr_2022": 3.1
+    },
+    {
+      "characteristic": "Urban",
+      "group": "Tirahan (residence)",
+      "tfr_2017": 2.4,
+      "tfr_2022": 1.7
+    },
+    {
+      "characteristic": "Rural",
+      "group": "Tirahan (residence)",
+      "tfr_2017": 2.9,
+      "tfr_2022": 2.2
+    },
+    {
+      "characteristic": "No education",
+      "group": "Edukasyon",
+      "tfr_2017": 4.6,
+      "tfr_2022": 2.5
+    },
+    {
+      "characteristic": "Grades 1-6",
+      "group": "Edukasyon",
+      "tfr_2017": 4.1,
+      "tfr_2022": 3
+    },
+    {
+      "characteristic": "Grades 7-10",
+      "group": "Edukasyon",
+      "tfr_2017": 3,
+      "tfr_2022": 2.4
+    },
+    {
+      "characteristic": "Grades 11",
+      "group": "Edukasyon",
+      "tfr_2017": 0,
+      "tfr_2022": 2.7
+    },
+    {
+      "characteristic": "Post-secondary",
+      "group": "Edukasyon",
+      "tfr_2017": 2.7,
+      "tfr_2022": 1.6
+    },
+    {
+      "characteristic": "College",
+      "group": "Edukasyon",
+      "tfr_2017": 2,
+      "tfr_2022": 1.5
+    },
+    {
+      "characteristic": "Lowest",
+      "group": "Wealth quintile",
+      "tfr_2017": 4.3,
+      "tfr_2022": 3.1
+    },
+    {
+      "characteristic": "Second",
+      "group": "Wealth quintile",
+      "tfr_2017": 3.2,
+      "tfr_2022": 2.2
+    },
+    {
+      "characteristic": "Middle",
+      "group": "Wealth quintile",
+      "tfr_2017": 2.6,
+      "tfr_2022": 2
+    },
+    {
+      "characteristic": "Fourth",
+      "group": "Wealth quintile",
+      "tfr_2017": 2.1,
+      "tfr_2022": 1.5
+    },
+    {
+      "characteristic": "Highest",
+      "group": "Wealth quintile",
+      "tfr_2017": 1.7,
+      "tfr_2022": 1.4
+    }
+  ],
+  "meta": {
+    "title": "Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022) - Free Download",
+    "description": "Total Fertility Rate (karaniwang bilang ng anak bawat babae) sa Pilipinas ayon sa rehiyon, urban/rural, antas ng edukasyon at wealth quintile, mula sa National Demographic and Health Survey 2017 at 2022 sa PSA OpenSTAT. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022) | ListBase",
+    "seo_description": "Download Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1D/1001D3BFER0.px/"
+    ]
+  }
+}

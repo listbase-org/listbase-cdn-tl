@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-06T02:37:03.007Z",
-  "total_datasets": 580,
-  "total_records": 453428,
+  "generated": "2026-12-07T02:23:20.482Z",
+  "total_datasets": 581,
+  "total_records": 453459,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -5917,6 +5917,31 @@
         "xlsx": {
           "name": "tl-bilang-ng-manggagamot-ng-gobyerno-ayon-sa-rehiyon_TL.xlsx",
           "size": 9428
+        }
+      }
+    },
+    {
+      "id": "tl-kabuuang-antas-ng-pertilidad-ayon-sa-katangian",
+      "name": "Kabuuang Antas ng Pertilidad (TFR) ayon sa Rehiyon, Tirahan, Edukasyon at Yaman (2017 at 2022)",
+      "category": "health",
+      "record_count": 31,
+      "columns": [
+        "characteristic",
+        "group",
+        "tfr_2017",
+        "tfr_2022"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1D/1001D3BFER0.px/",
+      "updated": "2026-12",
+      "size": 6070,
+      "files": {
+        "csv": {
+          "name": "tl-kabuuang-antas-ng-pertilidad-ayon-sa-katangian_TL.csv",
+          "size": 1280
+        },
+        "xlsx": {
+          "name": "tl-kabuuang-antas-ng-pertilidad-ayon-sa-katangian_TL.xlsx",
+          "size": 7714
         }
       }
     },
