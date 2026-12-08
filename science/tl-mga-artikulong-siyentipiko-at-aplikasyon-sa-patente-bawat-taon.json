@@ -1,0 +1,214 @@
+{
+  "id": "tl-mga-artikulong-siyentipiko-at-aplikasyon-sa-patente-bawat-taon",
+  "name": "Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023)",
+  "title": "Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023)",
+  "description": "Taunang bilang ng mga artikulong siyentipiko at teknikal na nailathala ng mga mananaliksik sa Pilipinas (fractional count, NSF/Scopus) at bilang ng mga aplikasyon sa patente ng mga residente at hindi residente — mula sa World Bank Open Data (WIPO, NSF).",
+  "category": "science",
+  "source": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=PH",
+  "source_url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=PH",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "scientific_journal_articles",
+      "label": "Scientific Journal Articles",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_residents",
+      "label": "Patent Applications Residents",
+      "type": "number"
+    },
+    {
+      "key": "patent_applications_nonresidents",
+      "label": "Patent Applications Nonresidents",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1996,
+      "scientific_journal_articles": 264.2,
+      "patent_applications_residents": 163,
+      "patent_applications_nonresidents": 2634
+    },
+    {
+      "year": 1997,
+      "scientific_journal_articles": 298.2,
+      "patent_applications_residents": 125,
+      "patent_applications_nonresidents": 3440
+    },
+    {
+      "year": 1998,
+      "scientific_journal_articles": 302.1,
+      "patent_applications_residents": 163,
+      "patent_applications_nonresidents": 3280
+    },
+    {
+      "year": 1999,
+      "scientific_journal_articles": 281.4,
+      "patent_applications_residents": 144,
+      "patent_applications_nonresidents": 3217
+    },
+    {
+      "year": 2000,
+      "scientific_journal_articles": 345.7,
+      "patent_applications_residents": 154,
+      "patent_applications_nonresidents": 3482
+    },
+    {
+      "year": 2001,
+      "scientific_journal_articles": 304,
+      "patent_applications_residents": 135,
+      "patent_applications_nonresidents": 2470
+    },
+    {
+      "year": 2002,
+      "scientific_journal_articles": 412.2,
+      "patent_applications_residents": 149,
+      "patent_applications_nonresidents": 705
+    },
+    {
+      "year": 2003,
+      "scientific_journal_articles": 374.9,
+      "patent_applications_residents": 141,
+      "patent_applications_nonresidents": 1732
+    },
+    {
+      "year": 2004,
+      "scientific_journal_articles": 392.5,
+      "patent_applications_residents": 158,
+      "patent_applications_nonresidents": 2538
+    },
+    {
+      "year": 2005,
+      "scientific_journal_articles": 455.4,
+      "patent_applications_residents": 210,
+      "patent_applications_nonresidents": 2762
+    },
+    {
+      "year": 2006,
+      "scientific_journal_articles": 443.3,
+      "patent_applications_residents": 223,
+      "patent_applications_nonresidents": 3034
+    },
+    {
+      "year": 2007,
+      "scientific_journal_articles": 487.3,
+      "patent_applications_residents": 225,
+      "patent_applications_nonresidents": 3248
+    },
+    {
+      "year": 2008,
+      "scientific_journal_articles": 540.7,
+      "patent_applications_residents": 216,
+      "patent_applications_nonresidents": 3097
+    },
+    {
+      "year": 2009,
+      "scientific_journal_articles": 585.5,
+      "patent_applications_residents": 172,
+      "patent_applications_nonresidents": 2825
+    },
+    {
+      "year": 2010,
+      "scientific_journal_articles": 667.1,
+      "patent_applications_residents": 170,
+      "patent_applications_nonresidents": 3223
+    },
+    {
+      "year": 2011,
+      "scientific_journal_articles": 860.7,
+      "patent_applications_residents": 186,
+      "patent_applications_nonresidents": 3010
+    },
+    {
+      "year": 2012,
+      "scientific_journal_articles": 792.3,
+      "patent_applications_residents": 162,
+      "patent_applications_nonresidents": 2832
+    },
+    {
+      "year": 2013,
+      "scientific_journal_articles": 939.9,
+      "patent_applications_residents": 220,
+      "patent_applications_nonresidents": 3065
+    },
+    {
+      "year": 2014,
+      "scientific_journal_articles": 1037.8,
+      "patent_applications_residents": 334,
+      "patent_applications_nonresidents": 3255
+    },
+    {
+      "year": 2015,
+      "scientific_journal_articles": 1339.3,
+      "patent_applications_residents": 375,
+      "patent_applications_nonresidents": 3359
+    },
+    {
+      "year": 2016,
+      "scientific_journal_articles": 1626.2,
+      "patent_applications_residents": 327,
+      "patent_applications_nonresidents": 3092
+    },
+    {
+      "year": 2017,
+      "scientific_journal_articles": 1973.9,
+      "patent_applications_residents": 323,
+      "patent_applications_nonresidents": 3072
+    },
+    {
+      "year": 2018,
+      "scientific_journal_articles": 2327.3,
+      "patent_applications_residents": 529,
+      "patent_applications_nonresidents": 3771
+    },
+    {
+      "year": 2019,
+      "scientific_journal_articles": 2884.7,
+      "patent_applications_residents": 501,
+      "patent_applications_nonresidents": 3879
+    },
+    {
+      "year": 2020,
+      "scientific_journal_articles": 3137.3,
+      "patent_applications_residents": 476,
+      "patent_applications_nonresidents": 3517
+    },
+    {
+      "year": 2021,
+      "scientific_journal_articles": 3948.1,
+      "patent_applications_residents": 490,
+      "patent_applications_nonresidents": 3903
+    },
+    {
+      "year": 2022,
+      "scientific_journal_articles": 4283.9,
+      "patent_applications_residents": 533,
+      "patent_applications_nonresidents": 4232
+    },
+    {
+      "year": 2023,
+      "scientific_journal_articles": 4752.2,
+      "patent_applications_residents": 786,
+      "patent_applications_nonresidents": 4103
+    }
+  ],
+  "meta": {
+    "title": "Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023) - Free Download",
+    "description": "Taunang bilang ng mga artikulong siyentipiko at teknikal na nailathala ng mga mananaliksik sa Pilipinas (fractional count, NSF/Scopus) at bilang ng mga aplikasyon sa patente ng mga residente at hindi residente — mula sa World Bank Open Data (WIPO, NSF). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023) | ListBase",
+    "seo_description": "Download Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=PH"
+    ]
+  }
+}

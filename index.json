@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-07T02:23:44.145Z",
-  "total_datasets": 583,
-  "total_records": 454008,
+  "generated": "2026-12-08T02:25:21.965Z",
+  "total_datasets": 584,
+  "total_records": 454036,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -15562,6 +15562,31 @@
         "xlsx": {
           "name": "tl-malalakas-na-lindol-sa-pilipinas-mula-2001_TL.xlsx",
           "size": 8076
+        }
+      }
+    },
+    {
+      "id": "tl-mga-artikulong-siyentipiko-at-aplikasyon-sa-patente-bawat-taon",
+      "name": "Mga Artikulong Siyentipiko at Aplikasyon sa Patente sa Pilipinas Bawat Taon (1996–2023)",
+      "category": "science",
+      "record_count": 28,
+      "columns": [
+        "year",
+        "scientific_journal_articles",
+        "patent_applications_residents",
+        "patent_applications_nonresidents"
+      ],
+      "source": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC?locations=PH",
+      "updated": "2026-12",
+      "size": 7019,
+      "files": {
+        "csv": {
+          "name": "tl-mga-artikulong-siyentipiko-at-aplikasyon-sa-patente-bawat-taon_TL.csv",
+          "size": 897
+        },
+        "xlsx": {
+          "name": "tl-mga-artikulong-siyentipiko-at-aplikasyon-sa-patente-bawat-taon_TL.xlsx",
+          "size": 7470
         }
       }
     },
