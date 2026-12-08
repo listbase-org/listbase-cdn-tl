@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-08T02:25:21.965Z",
-  "total_datasets": 584,
-  "total_records": 454036,
+  "generated": "2026-12-08T02:25:33.789Z",
+  "total_datasets": 585,
+  "total_records": 454101,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -15908,6 +15908,36 @@
         "xlsx": {
           "name": "tl-mga-pahayagan-sa-pilipinas_TL.xlsx",
           "size": 9340
+        }
+      }
+    },
+    {
+      "id": "tl-mga-panukat-demograpiko-ng-pilipinas-bawat-taon",
+      "name": "Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024)",
+      "category": "society",
+      "record_count": 65,
+      "columns": [
+        "year",
+        "population",
+        "urban_population_pct",
+        "fertility_rate_births_per_woman",
+        "life_expectancy_years",
+        "infant_mortality_per_1000",
+        "birth_rate_per_1000",
+        "death_rate_per_1000",
+        "population_65plus_pct"
+      ],
+      "source": "https://data.worldbank.org/country/philippines",
+      "updated": "2026-12",
+      "size": 24298,
+      "files": {
+        "csv": {
+          "name": "tl-mga-panukat-demograpiko-ng-pilipinas-bawat-taon_TL.csv",
+          "size": 4701
+        },
+        "xlsx": {
+          "name": "tl-mga-panukat-demograpiko-ng-pilipinas-bawat-taon_TL.xlsx",
+          "size": 10476
         }
       }
     },

@@ -1,0 +1,786 @@
+{
+  "id": "tl-mga-panukat-demograpiko-ng-pilipinas-bawat-taon",
+  "name": "Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024)",
+  "title": "Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024)",
+  "description": "Taunang kabuuang populasyon ng Pilipinas, porsiyento ng populasyong urban, kabuuang antas ng pertilidad, inaasahang haba ng buhay, antas ng pagkamatay ng sanggol, antas ng kapanganakan at pagkamatay (bawat 1,000) at porsiyento ng populasyong 65 taong gulang pataas — mula sa World Bank Open Data.",
+  "category": "society",
+  "source": "https://data.worldbank.org/country/philippines",
+  "source_url": "https://data.worldbank.org/country/philippines",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "number"
+    },
+    {
+      "key": "urban_population_pct",
+      "label": "Urban Population Pct",
+      "type": "number"
+    },
+    {
+      "key": "fertility_rate_births_per_woman",
+      "label": "Fertility Rate Births Per Woman",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_years",
+      "label": "Life Expectancy Years",
+      "type": "number"
+    },
+    {
+      "key": "infant_mortality_per_1000",
+      "label": "Infant Mortality Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "birth_rate_per_1000",
+      "label": "Birth Rate Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "death_rate_per_1000",
+      "label": "Death Rate Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "population_65plus_pct",
+      "label": "Population 65plus Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1960,
+      "population": 27891897,
+      "urban_population_pct": 30.01,
+      "fertility_rate_births_per_woman": 7,
+      "life_expectancy_years": 59.17,
+      "infant_mortality_per_1000": 62.3,
+      "birth_rate_per_1000": 47.16,
+      "death_rate_per_1000": 10.01,
+      "population_65plus_pct": 2.23
+    },
+    {
+      "year": 1961,
+      "population": 28792621,
+      "urban_population_pct": 30.25,
+      "fertility_rate_births_per_woman": 6.99,
+      "life_expectancy_years": 59.47,
+      "infant_mortality_per_1000": 60.7,
+      "birth_rate_per_1000": 46.7,
+      "death_rate_per_1000": 9.73,
+      "population_65plus_pct": 2.19
+    },
+    {
+      "year": 1962,
+      "population": 29723536,
+      "urban_population_pct": 30.46,
+      "fertility_rate_births_per_woman": 6.98,
+      "life_expectancy_years": 59.76,
+      "infant_mortality_per_1000": 59.4,
+      "birth_rate_per_1000": 46.2,
+      "death_rate_per_1000": 9.46,
+      "population_65plus_pct": 2.17
+    },
+    {
+      "year": 1963,
+      "population": 30674731,
+      "urban_population_pct": 30.65,
+      "fertility_rate_births_per_woman": 6.95,
+      "life_expectancy_years": 60.02,
+      "infant_mortality_per_1000": 58.3,
+      "birth_rate_per_1000": 45.6,
+      "death_rate_per_1000": 9.2,
+      "population_65plus_pct": 2.15
+    },
+    {
+      "year": 1964,
+      "population": 31643032,
+      "urban_population_pct": 30.82,
+      "fertility_rate_births_per_woman": 6.89,
+      "life_expectancy_years": 60.13,
+      "infant_mortality_per_1000": 57.4,
+      "birth_rate_per_1000": 44.79,
+      "death_rate_per_1000": 9.03,
+      "population_65plus_pct": 2.14
+    },
+    {
+      "year": 1965,
+      "population": 32625316,
+      "urban_population_pct": 30.98,
+      "fertility_rate_births_per_woman": 6.8,
+      "life_expectancy_years": 60.41,
+      "infant_mortality_per_1000": 56.5,
+      "birth_rate_per_1000": 43.91,
+      "death_rate_per_1000": 8.78,
+      "population_65plus_pct": 2.14
+    },
+    {
+      "year": 1966,
+      "population": 33617170,
+      "urban_population_pct": 31.14,
+      "fertility_rate_births_per_woman": 6.69,
+      "life_expectancy_years": 60.62,
+      "infant_mortality_per_1000": 55.7,
+      "birth_rate_per_1000": 42.97,
+      "death_rate_per_1000": 8.57,
+      "population_65plus_pct": 2.14
+    },
+    {
+      "year": 1967,
+      "population": 34621320,
+      "urban_population_pct": 31.3,
+      "fertility_rate_births_per_woman": 6.57,
+      "life_expectancy_years": 60.8,
+      "infant_mortality_per_1000": 54.9,
+      "birth_rate_per_1000": 42.09,
+      "death_rate_per_1000": 8.39,
+      "population_65plus_pct": 2.15
+    },
+    {
+      "year": 1968,
+      "population": 35638342,
+      "urban_population_pct": 31.47,
+      "fertility_rate_births_per_woman": 6.45,
+      "life_expectancy_years": 60.92,
+      "infant_mortality_per_1000": 54.2,
+      "birth_rate_per_1000": 41.14,
+      "death_rate_per_1000": 8.25,
+      "population_65plus_pct": 2.17
+    },
+    {
+      "year": 1969,
+      "population": 36660799,
+      "urban_population_pct": 31.66,
+      "fertility_rate_births_per_woman": 6.33,
+      "life_expectancy_years": 60.98,
+      "infant_mortality_per_1000": 53.6,
+      "birth_rate_per_1000": 40.51,
+      "death_rate_per_1000": 8.15,
+      "population_65plus_pct": 2.19
+    },
+    {
+      "year": 1970,
+      "population": 37622204,
+      "urban_population_pct": 31.86,
+      "fertility_rate_births_per_woman": 6.22,
+      "life_expectancy_years": 60.83,
+      "infant_mortality_per_1000": 53.2,
+      "birth_rate_per_1000": 40.07,
+      "death_rate_per_1000": 8.2,
+      "population_65plus_pct": 2.21
+    },
+    {
+      "year": 1971,
+      "population": 38518659,
+      "urban_population_pct": 32.08,
+      "fertility_rate_births_per_woman": 6.08,
+      "life_expectancy_years": 61.06,
+      "infant_mortality_per_1000": 52.9,
+      "birth_rate_per_1000": 39.47,
+      "death_rate_per_1000": 8.05,
+      "population_65plus_pct": 2.24
+    },
+    {
+      "year": 1972,
+      "population": 39408560,
+      "urban_population_pct": 32.29,
+      "fertility_rate_births_per_woman": 5.94,
+      "life_expectancy_years": 60.91,
+      "infant_mortality_per_1000": 52.9,
+      "birth_rate_per_1000": 38.7,
+      "death_rate_per_1000": 8.09,
+      "population_65plus_pct": 2.28
+    },
+    {
+      "year": 1973,
+      "population": 40294130,
+      "urban_population_pct": 32.49,
+      "fertility_rate_births_per_woman": 5.79,
+      "life_expectancy_years": 60.74,
+      "infant_mortality_per_1000": 53,
+      "birth_rate_per_1000": 38.08,
+      "death_rate_per_1000": 8.14,
+      "population_65plus_pct": 2.32
+    },
+    {
+      "year": 1974,
+      "population": 41174341,
+      "urban_population_pct": 32.69,
+      "fertility_rate_births_per_woman": 5.69,
+      "life_expectancy_years": 60.82,
+      "infant_mortality_per_1000": 53.1,
+      "birth_rate_per_1000": 37.71,
+      "death_rate_per_1000": 8.1,
+      "population_65plus_pct": 2.37
+    },
+    {
+      "year": 1975,
+      "population": 42120826,
+      "urban_population_pct": 32.89,
+      "fertility_rate_births_per_woman": 5.6,
+      "life_expectancy_years": 60.9,
+      "infant_mortality_per_1000": 53.3,
+      "birth_rate_per_1000": 37.48,
+      "death_rate_per_1000": 8.06,
+      "population_65plus_pct": 2.42
+    },
+    {
+      "year": 1976,
+      "population": 43201488,
+      "urban_population_pct": 33.08,
+      "fertility_rate_births_per_woman": 5.5,
+      "life_expectancy_years": 60.87,
+      "infant_mortality_per_1000": 53.4,
+      "birth_rate_per_1000": 37.21,
+      "death_rate_per_1000": 8.08,
+      "population_65plus_pct": 2.47
+    },
+    {
+      "year": 1977,
+      "population": 44367962,
+      "urban_population_pct": 33.27,
+      "fertility_rate_births_per_woman": 5.44,
+      "life_expectancy_years": 61.43,
+      "infant_mortality_per_1000": 53.4,
+      "birth_rate_per_1000": 37.47,
+      "death_rate_per_1000": 7.86,
+      "population_65plus_pct": 2.51
+    },
+    {
+      "year": 1978,
+      "population": 45575281,
+      "urban_population_pct": 33.46,
+      "fertility_rate_births_per_woman": 5.39,
+      "life_expectancy_years": 61.53,
+      "infant_mortality_per_1000": 53.3,
+      "birth_rate_per_1000": 37.8,
+      "death_rate_per_1000": 7.86,
+      "population_65plus_pct": 2.55
+    },
+    {
+      "year": 1979,
+      "population": 46807103,
+      "urban_population_pct": 33.66,
+      "fertility_rate_births_per_woman": 5.25,
+      "life_expectancy_years": 61.73,
+      "infant_mortality_per_1000": 52.9,
+      "birth_rate_per_1000": 37.58,
+      "death_rate_per_1000": 7.8,
+      "population_65plus_pct": 2.59
+    },
+    {
+      "year": 1980,
+      "population": 48043740,
+      "urban_population_pct": 33.85,
+      "fertility_rate_births_per_woman": 5.11,
+      "life_expectancy_years": 61.88,
+      "infant_mortality_per_1000": 52.6,
+      "birth_rate_per_1000": 37.17,
+      "death_rate_per_1000": 7.74,
+      "population_65plus_pct": 2.62
+    },
+    {
+      "year": 1981,
+      "population": 49311727,
+      "urban_population_pct": 34.04,
+      "fertility_rate_births_per_woman": 4.97,
+      "life_expectancy_years": 61.94,
+      "infant_mortality_per_1000": 52.1,
+      "birth_rate_per_1000": 36.86,
+      "death_rate_per_1000": 7.72,
+      "population_65plus_pct": 2.66
+    },
+    {
+      "year": 1982,
+      "population": 50695707,
+      "urban_population_pct": 34.24,
+      "fertility_rate_births_per_woman": 4.92,
+      "life_expectancy_years": 62.17,
+      "infant_mortality_per_1000": 51.5,
+      "birth_rate_per_1000": 36.94,
+      "death_rate_per_1000": 7.63,
+      "population_65plus_pct": 2.69
+    },
+    {
+      "year": 1983,
+      "population": 52194620,
+      "urban_population_pct": 34.44,
+      "fertility_rate_births_per_woman": 4.87,
+      "life_expectancy_years": 62.35,
+      "infant_mortality_per_1000": 50.7,
+      "birth_rate_per_1000": 37.13,
+      "death_rate_per_1000": 7.58,
+      "population_65plus_pct": 2.71
+    },
+    {
+      "year": 1984,
+      "population": 53726181,
+      "urban_population_pct": 34.64,
+      "fertility_rate_births_per_woman": 4.77,
+      "life_expectancy_years": 62.43,
+      "infant_mortality_per_1000": 49.9,
+      "birth_rate_per_1000": 36.97,
+      "death_rate_per_1000": 7.56,
+      "population_65plus_pct": 2.73
+    },
+    {
+      "year": 1985,
+      "population": 55213006,
+      "urban_population_pct": 34.85,
+      "fertility_rate_births_per_woman": 4.66,
+      "life_expectancy_years": 62.73,
+      "infant_mortality_per_1000": 48.7,
+      "birth_rate_per_1000": 36.66,
+      "death_rate_per_1000": 7.43,
+      "population_65plus_pct": 2.75
+    },
+    {
+      "year": 1986,
+      "population": 56645077,
+      "urban_population_pct": 35.07,
+      "fertility_rate_births_per_woman": 4.56,
+      "life_expectancy_years": 62.88,
+      "infant_mortality_per_1000": 47.2,
+      "birth_rate_per_1000": 36.17,
+      "death_rate_per_1000": 7.36,
+      "population_65plus_pct": 2.77
+    },
+    {
+      "year": 1987,
+      "population": 58157496,
+      "urban_population_pct": 35.29,
+      "fertility_rate_births_per_woman": 4.51,
+      "life_expectancy_years": 63.3,
+      "infant_mortality_per_1000": 45.4,
+      "birth_rate_per_1000": 35.91,
+      "death_rate_per_1000": 7.17,
+      "population_65plus_pct": 2.78
+    },
+    {
+      "year": 1988,
+      "population": 59739052,
+      "urban_population_pct": 35.52,
+      "fertility_rate_births_per_woman": 4.45,
+      "life_expectancy_years": 63.71,
+      "infant_mortality_per_1000": 43.3,
+      "birth_rate_per_1000": 35.57,
+      "death_rate_per_1000": 6.99,
+      "population_65plus_pct": 2.79
+    },
+    {
+      "year": 1989,
+      "population": 61265260,
+      "urban_population_pct": 35.75,
+      "fertility_rate_births_per_woman": 4.37,
+      "life_expectancy_years": 64.11,
+      "infant_mortality_per_1000": 41,
+      "birth_rate_per_1000": 35.02,
+      "death_rate_per_1000": 6.81,
+      "population_65plus_pct": 2.8
+    },
+    {
+      "year": 1990,
+      "population": 62854666,
+      "urban_population_pct": 36,
+      "fertility_rate_births_per_woman": 4.32,
+      "life_expectancy_years": 64.38,
+      "infant_mortality_per_1000": 38.8,
+      "birth_rate_per_1000": 34.52,
+      "death_rate_per_1000": 6.68,
+      "population_65plus_pct": 2.82
+    },
+    {
+      "year": 1991,
+      "population": 64382249,
+      "urban_population_pct": 36.26,
+      "fertility_rate_births_per_woman": 4.27,
+      "life_expectancy_years": 64.62,
+      "infant_mortality_per_1000": 36.7,
+      "birth_rate_per_1000": 34.26,
+      "death_rate_per_1000": 6.58,
+      "population_65plus_pct": 2.83
+    },
+    {
+      "year": 1992,
+      "population": 65926125,
+      "urban_population_pct": 36.52,
+      "fertility_rate_births_per_woman": 4.16,
+      "life_expectancy_years": 65.35,
+      "infant_mortality_per_1000": 34.9,
+      "birth_rate_per_1000": 33.07,
+      "death_rate_per_1000": 6.24,
+      "population_65plus_pct": 2.84
+    },
+    {
+      "year": 1993,
+      "population": 67530621,
+      "urban_population_pct": 36.8,
+      "fertility_rate_births_per_woman": 4.1,
+      "life_expectancy_years": 65.66,
+      "infant_mortality_per_1000": 33.3,
+      "birth_rate_per_1000": 32.6,
+      "death_rate_per_1000": 6.12,
+      "population_65plus_pct": 2.84
+    },
+    {
+      "year": 1994,
+      "population": 69019291,
+      "urban_population_pct": 37.09,
+      "fertility_rate_births_per_woman": 4.08,
+      "life_expectancy_years": 66,
+      "infant_mortality_per_1000": 32,
+      "birth_rate_per_1000": 32.27,
+      "death_rate_per_1000": 5.99,
+      "population_65plus_pct": 2.86
+    },
+    {
+      "year": 1995,
+      "population": 70546246,
+      "urban_population_pct": 37.4,
+      "fertility_rate_births_per_woman": 4.07,
+      "life_expectancy_years": 66.31,
+      "infant_mortality_per_1000": 30.8,
+      "birth_rate_per_1000": 32.07,
+      "death_rate_per_1000": 5.89,
+      "population_65plus_pct": 2.87
+    },
+    {
+      "year": 1996,
+      "population": 72190242,
+      "urban_population_pct": 37.71,
+      "fertility_rate_births_per_woman": 4,
+      "life_expectancy_years": 66.69,
+      "infant_mortality_per_1000": 29.8,
+      "birth_rate_per_1000": 31.36,
+      "death_rate_per_1000": 5.74,
+      "population_65plus_pct": 2.89
+    },
+    {
+      "year": 1997,
+      "population": 73908810,
+      "urban_population_pct": 38.05,
+      "fertility_rate_births_per_woman": 3.94,
+      "life_expectancy_years": 66.99,
+      "infant_mortality_per_1000": 29,
+      "birth_rate_per_1000": 30.82,
+      "death_rate_per_1000": 5.64,
+      "population_65plus_pct": 2.91
+    },
+    {
+      "year": 1998,
+      "population": 75791024,
+      "urban_population_pct": 38.39,
+      "fertility_rate_births_per_woman": 3.88,
+      "life_expectancy_years": 67.21,
+      "infant_mortality_per_1000": 28.3,
+      "birth_rate_per_1000": 30.24,
+      "death_rate_per_1000": 5.56,
+      "population_65plus_pct": 2.93
+    },
+    {
+      "year": 1999,
+      "population": 77753257,
+      "urban_population_pct": 38.76,
+      "fertility_rate_births_per_woman": 3.83,
+      "life_expectancy_years": 67.5,
+      "infant_mortality_per_1000": 27.7,
+      "birth_rate_per_1000": 29.84,
+      "death_rate_per_1000": 5.47,
+      "population_65plus_pct": 2.96
+    },
+    {
+      "year": 2000,
+      "population": 79625397,
+      "urban_population_pct": 39.14,
+      "fertility_rate_births_per_woman": 3.75,
+      "life_expectancy_years": 67.79,
+      "infant_mortality_per_1000": 27.3,
+      "birth_rate_per_1000": 29.29,
+      "death_rate_per_1000": 5.39,
+      "population_65plus_pct": 2.99
+    },
+    {
+      "year": 2001,
+      "population": 81401488,
+      "urban_population_pct": 39.54,
+      "fertility_rate_births_per_woman": 3.72,
+      "life_expectancy_years": 67.83,
+      "infant_mortality_per_1000": 26.8,
+      "birth_rate_per_1000": 29.14,
+      "death_rate_per_1000": 5.42,
+      "population_65plus_pct": 3.02
+    },
+    {
+      "year": 2002,
+      "population": 83068889,
+      "urban_population_pct": 39.96,
+      "fertility_rate_births_per_woman": 3.65,
+      "life_expectancy_years": 67.89,
+      "infant_mortality_per_1000": 26.4,
+      "birth_rate_per_1000": 28.53,
+      "death_rate_per_1000": 5.43,
+      "population_65plus_pct": 3.06
+    },
+    {
+      "year": 2003,
+      "population": 84731835,
+      "urban_population_pct": 40.39,
+      "fertility_rate_births_per_woman": 3.59,
+      "life_expectancy_years": 68.05,
+      "infant_mortality_per_1000": 25.9,
+      "birth_rate_per_1000": 28.1,
+      "death_rate_per_1000": 5.41,
+      "population_65plus_pct": 3.1
+    },
+    {
+      "year": 2004,
+      "population": 86394504,
+      "urban_population_pct": 40.85,
+      "fertility_rate_births_per_woman": 3.52,
+      "life_expectancy_years": 68.3,
+      "infant_mortality_per_1000": 25.4,
+      "birth_rate_per_1000": 27.63,
+      "death_rate_per_1000": 5.36,
+      "population_65plus_pct": 3.14
+    },
+    {
+      "year": 2005,
+      "population": 88015962,
+      "urban_population_pct": 41.33,
+      "fertility_rate_births_per_woman": 3.45,
+      "life_expectancy_years": 68.42,
+      "infant_mortality_per_1000": 25,
+      "birth_rate_per_1000": 27.15,
+      "death_rate_per_1000": 5.36,
+      "population_65plus_pct": 3.18
+    },
+    {
+      "year": 2006,
+      "population": 89508986,
+      "urban_population_pct": 41.83,
+      "fertility_rate_births_per_woman": 3.47,
+      "life_expectancy_years": 68.17,
+      "infant_mortality_per_1000": 24.5,
+      "birth_rate_per_1000": 27.42,
+      "death_rate_per_1000": 5.52,
+      "population_65plus_pct": 3.22
+    },
+    {
+      "year": 2007,
+      "population": 91075184,
+      "urban_population_pct": 42.35,
+      "fertility_rate_births_per_woman": 3.4,
+      "life_expectancy_years": 68.55,
+      "infant_mortality_per_1000": 24.1,
+      "birth_rate_per_1000": 27,
+      "death_rate_per_1000": 5.43,
+      "population_65plus_pct": 3.25
+    },
+    {
+      "year": 2008,
+      "population": 92699095,
+      "urban_population_pct": 43.15,
+      "fertility_rate_births_per_woman": 3.4,
+      "life_expectancy_years": 68.64,
+      "infant_mortality_per_1000": 23.7,
+      "birth_rate_per_1000": 27.12,
+      "death_rate_per_1000": 5.46,
+      "population_65plus_pct": 3.28
+    },
+    {
+      "year": 2009,
+      "population": 94384250,
+      "urban_population_pct": 44.34,
+      "fertility_rate_births_per_woman": 3.38,
+      "life_expectancy_years": 68.63,
+      "infant_mortality_per_1000": 23.3,
+      "birth_rate_per_1000": 26.99,
+      "death_rate_per_1000": 5.53,
+      "population_65plus_pct": 3.31
+    },
+    {
+      "year": 2010,
+      "population": 96337125,
+      "urban_population_pct": 45.52,
+      "fertility_rate_births_per_woman": 3.31,
+      "life_expectancy_years": 68.88,
+      "infant_mortality_per_1000": 23,
+      "birth_rate_per_1000": 26.56,
+      "death_rate_per_1000": 5.48,
+      "population_65plus_pct": 3.34
+    },
+    {
+      "year": 2011,
+      "population": 98248614,
+      "urban_population_pct": 46.68,
+      "fertility_rate_births_per_woman": 3.24,
+      "life_expectancy_years": 69.1,
+      "infant_mortality_per_1000": 22.7,
+      "birth_rate_per_1000": 26.01,
+      "death_rate_per_1000": 5.46,
+      "population_65plus_pct": 3.38
+    },
+    {
+      "year": 2012,
+      "population": 100175512,
+      "urban_population_pct": 47.92,
+      "fertility_rate_births_per_woman": 3.14,
+      "life_expectancy_years": 69.24,
+      "infant_mortality_per_1000": 22.4,
+      "birth_rate_per_1000": 25.22,
+      "death_rate_per_1000": 5.46,
+      "population_65plus_pct": 3.43
+    },
+    {
+      "year": 2013,
+      "population": 102076336,
+      "urban_population_pct": 49.13,
+      "fertility_rate_births_per_woman": 3.04,
+      "life_expectancy_years": 69.28,
+      "infant_mortality_per_1000": 22.2,
+      "birth_rate_per_1000": 24.56,
+      "death_rate_per_1000": 5.51,
+      "population_65plus_pct": 3.51
+    },
+    {
+      "year": 2014,
+      "population": 103767130,
+      "urban_population_pct": 50.24,
+      "fertility_rate_births_per_woman": 2.89,
+      "life_expectancy_years": 69.31,
+      "infant_mortality_per_1000": 22.1,
+      "birth_rate_per_1000": 23.4,
+      "death_rate_per_1000": 5.56,
+      "population_65plus_pct": 3.62
+    },
+    {
+      "year": 2015,
+      "population": 105312992,
+      "urban_population_pct": 51.15,
+      "fertility_rate_births_per_woman": 2.83,
+      "life_expectancy_years": 69.45,
+      "infant_mortality_per_1000": 22.1,
+      "birth_rate_per_1000": 22.93,
+      "death_rate_per_1000": 5.58,
+      "population_65plus_pct": 3.77
+    },
+    {
+      "year": 2016,
+      "population": 106735719,
+      "urban_population_pct": 51.91,
+      "fertility_rate_births_per_woman": 2.68,
+      "life_expectancy_years": 69.49,
+      "infant_mortality_per_1000": 22.2,
+      "birth_rate_per_1000": 21.76,
+      "death_rate_per_1000": 5.66,
+      "population_65plus_pct": 3.94
+    },
+    {
+      "year": 2017,
+      "population": 108119693,
+      "urban_population_pct": 52.6,
+      "fertility_rate_births_per_woman": 2.52,
+      "life_expectancy_years": 69.97,
+      "infant_mortality_per_1000": 22.3,
+      "birth_rate_per_1000": 20.57,
+      "death_rate_per_1000": 5.57,
+      "population_65plus_pct": 4.12
+    },
+    {
+      "year": 2018,
+      "population": 109465287,
+      "urban_population_pct": 53.21,
+      "fertility_rate_births_per_woman": 2.38,
+      "life_expectancy_years": 69.76,
+      "infant_mortality_per_1000": 22.5,
+      "birth_rate_per_1000": 19.42,
+      "death_rate_per_1000": 5.75,
+      "population_65plus_pct": 4.31
+    },
+    {
+      "year": 2019,
+      "population": 110804683,
+      "urban_population_pct": 53.72,
+      "fertility_rate_births_per_woman": 2.21,
+      "life_expectancy_years": 69.68,
+      "infant_mortality_per_1000": 22.6,
+      "birth_rate_per_1000": 18.1,
+      "death_rate_per_1000": 5.9,
+      "population_65plus_pct": 4.52
+    },
+    {
+      "year": 2020,
+      "population": 112081264,
+      "urban_population_pct": 54.11,
+      "fertility_rate_births_per_woman": 2.08,
+      "life_expectancy_years": 70.1,
+      "infant_mortality_per_1000": 22.7,
+      "birth_rate_per_1000": 17.02,
+      "death_rate_per_1000": 5.83,
+      "population_65plus_pct": 4.73
+    },
+    {
+      "year": 2021,
+      "population": 113100950,
+      "urban_population_pct": 54.45,
+      "fertility_rate_births_per_woman": 1.95,
+      "life_expectancy_years": 66.67,
+      "infant_mortality_per_1000": 22.6,
+      "birth_rate_per_1000": 16.11,
+      "death_rate_per_1000": 7.99,
+      "population_65plus_pct": 4.88
+    },
+    {
+      "year": 2022,
+      "population": 113964338,
+      "urban_population_pct": 54.79,
+      "fertility_rate_births_per_woman": 1.93,
+      "life_expectancy_years": 69.47,
+      "infant_mortality_per_1000": 22.4,
+      "birth_rate_per_1000": 16.06,
+      "death_rate_per_1000": 6.27,
+      "population_65plus_pct": 5.04
+    },
+    {
+      "year": 2023,
+      "population": 114891199,
+      "urban_population_pct": 55.12,
+      "fertility_rate_births_per_woman": 1.92,
+      "life_expectancy_years": 69.83,
+      "infant_mortality_per_1000": 22,
+      "birth_rate_per_1000": 16.02,
+      "death_rate_per_1000": 6.24,
+      "population_65plus_pct": 5.26
+    },
+    {
+      "year": 2024,
+      "population": 115843670,
+      "urban_population_pct": 55.45,
+      "fertility_rate_births_per_woman": 1.89,
+      "life_expectancy_years": 69.95,
+      "infant_mortality_per_1000": 21.7,
+      "birth_rate_per_1000": 15.89,
+      "death_rate_per_1000": 6.35,
+      "population_65plus_pct": 5.49
+    }
+  ],
+  "meta": {
+    "title": "Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024) - Free Download",
+    "description": "Taunang kabuuang populasyon ng Pilipinas, porsiyento ng populasyong urban, kabuuang antas ng pertilidad, inaasahang haba ng buhay, antas ng pagkamatay ng sanggol, antas ng kapanganakan at pagkamatay (bawat 1,000) at porsiyento ng populasyong 65 taong gulang pataas — mula sa World Bank Open Data. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024) | ListBase",
+    "seo_description": "Download Mga Panukat Demograpiko ng Pilipinas Bawat Taon (1960–2024) — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/country/philippines"
+    ]
+  }
+}
