@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-08T02:25:33.789Z",
-  "total_datasets": 585,
-  "total_records": 454101,
+  "generated": "2026-12-08T02:25:45.174Z",
+  "total_datasets": 586,
+  "total_records": 454147,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -4548,6 +4548,33 @@
         "xlsx": {
           "name": "tl-padala-ng-ofw-ayon-sa-bansang-pinagmulan_TL.xlsx",
           "size": 11112
+        }
+      }
+    },
+    {
+      "id": "tl-palitan-ng-piso-implasyon-at-remittance-bawat-taon",
+      "name": "Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025)",
+      "category": "finance",
+      "record_count": 46,
+      "columns": [
+        "year",
+        "php_per_usd_avg",
+        "inflation_cpi_pct",
+        "personal_remittances_received_usd",
+        "personal_remittances_pct_gdp",
+        "total_reserves_usd"
+      ],
+      "source": "https://data.worldbank.org/country/philippines",
+      "updated": "2026-12",
+      "size": 13359,
+      "files": {
+        "csv": {
+          "name": "tl-palitan-ng-piso-implasyon-at-remittance-bawat-taon_TL.csv",
+          "size": 2715
+        },
+        "xlsx": {
+          "name": "tl-palitan-ng-piso-implasyon-at-remittance-bawat-taon_TL.xlsx",
+          "size": 8830
         }
       }
     },

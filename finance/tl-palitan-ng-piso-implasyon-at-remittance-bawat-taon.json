@@ -1,0 +1,424 @@
+{
+  "id": "tl-palitan-ng-piso-implasyon-at-remittance-bawat-taon",
+  "name": "Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025)",
+  "title": "Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025)",
+  "description": "Taunang karaniwang palitan ng piso sa dolyar ng Estados Unidos (opisyal na palitan), antas ng implasyon (consumer price index, %), personal na remittance na natanggap ng Pilipinas (USD at % ng GDP) at kabuuang reserbang panlabas (USD) — mula sa World Bank Open Data.",
+  "category": "finance",
+  "source": "https://data.worldbank.org/country/philippines",
+  "source_url": "https://data.worldbank.org/country/philippines",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "php_per_usd_avg",
+      "label": "Php Per Usd Avg",
+      "type": "number"
+    },
+    {
+      "key": "inflation_cpi_pct",
+      "label": "Inflation Cpi Pct",
+      "type": "number"
+    },
+    {
+      "key": "personal_remittances_received_usd",
+      "label": "Personal Remittances Received Usd",
+      "type": "number"
+    },
+    {
+      "key": "personal_remittances_pct_gdp",
+      "label": "Personal Remittances Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "total_reserves_usd",
+      "label": "Total Reserves Usd",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1980,
+      "php_per_usd_avg": 7.51,
+      "inflation_cpi_pct": 18.2,
+      "personal_remittances_received_usd": 626000000,
+      "personal_remittances_pct_gdp": 1.7,
+      "total_reserves_usd": 3977980295
+    },
+    {
+      "year": 1981,
+      "php_per_usd_avg": 7.9,
+      "inflation_cpi_pct": 13.08,
+      "personal_remittances_received_usd": 800000000,
+      "personal_remittances_pct_gdp": 1.98,
+      "total_reserves_usd": 2858396304
+    },
+    {
+      "year": 1982,
+      "php_per_usd_avg": 8.54,
+      "inflation_cpi_pct": 10.22,
+      "personal_remittances_received_usd": 1049000000,
+      "personal_remittances_pct_gdp": 2.49,
+      "total_reserves_usd": 1740333169
+    },
+    {
+      "year": 1983,
+      "php_per_usd_avg": 11.11,
+      "inflation_cpi_pct": 10.03,
+      "personal_remittances_received_usd": 1124000000,
+      "personal_remittances_pct_gdp": 2.98,
+      "total_reserves_usd": 857185291
+    },
+    {
+      "year": 1984,
+      "php_per_usd_avg": 16.7,
+      "inflation_cpi_pct": 50.34,
+      "personal_remittances_received_usd": 718000000,
+      "personal_remittances_pct_gdp": 2.01,
+      "total_reserves_usd": 844406804
+    },
+    {
+      "year": 1985,
+      "php_per_usd_avg": 18.61,
+      "inflation_cpi_pct": 23.1,
+      "personal_remittances_received_usd": 806000000,
+      "personal_remittances_pct_gdp": 2.31,
+      "total_reserves_usd": 1098200552
+    },
+    {
+      "year": 1986,
+      "php_per_usd_avg": 20.39,
+      "inflation_cpi_pct": 1.15,
+      "personal_remittances_received_usd": 861000000,
+      "personal_remittances_pct_gdp": 2.53,
+      "total_reserves_usd": 2611227693
+    },
+    {
+      "year": 1987,
+      "php_per_usd_avg": 20.57,
+      "inflation_cpi_pct": 4.07,
+      "personal_remittances_received_usd": 1020000000,
+      "personal_remittances_pct_gdp": 2.7,
+      "total_reserves_usd": 2312132635
+    },
+    {
+      "year": 1988,
+      "php_per_usd_avg": 21.09,
+      "inflation_cpi_pct": 13.86,
+      "personal_remittances_received_usd": 1262000000,
+      "personal_remittances_pct_gdp": 2.92,
+      "total_reserves_usd": 2168908187
+    },
+    {
+      "year": 1989,
+      "php_per_usd_avg": 21.74,
+      "inflation_cpi_pct": 12.24,
+      "personal_remittances_received_usd": 1362000000,
+      "personal_remittances_pct_gdp": 2.81,
+      "total_reserves_usd": 2398209047
+    },
+    {
+      "year": 1990,
+      "php_per_usd_avg": 24.31,
+      "inflation_cpi_pct": 12.18,
+      "personal_remittances_received_usd": 1465000000,
+      "personal_remittances_pct_gdp": 2.9,
+      "total_reserves_usd": 2036231453
+    },
+    {
+      "year": 1991,
+      "php_per_usd_avg": 27.48,
+      "inflation_cpi_pct": 19.26,
+      "personal_remittances_received_usd": 1850000000,
+      "personal_remittances_pct_gdp": 3.57,
+      "total_reserves_usd": 4436166963
+    },
+    {
+      "year": 1992,
+      "php_per_usd_avg": 25.51,
+      "inflation_cpi_pct": 8.65,
+      "personal_remittances_received_usd": 2538000000,
+      "personal_remittances_pct_gdp": 4.2,
+      "total_reserves_usd": 5335691451
+    },
+    {
+      "year": 1993,
+      "php_per_usd_avg": 27.12,
+      "inflation_cpi_pct": 6.72,
+      "personal_remittances_received_usd": 2587000000,
+      "personal_remittances_pct_gdp": 4.17,
+      "total_reserves_usd": 5933972261
+    },
+    {
+      "year": 1994,
+      "php_per_usd_avg": 26.42,
+      "inflation_cpi_pct": 10.39,
+      "personal_remittances_received_usd": 3452000000,
+      "personal_remittances_pct_gdp": 4.72,
+      "total_reserves_usd": 7146366452
+    },
+    {
+      "year": 1995,
+      "php_per_usd_avg": 25.71,
+      "inflation_cpi_pct": 6.83,
+      "personal_remittances_received_usd": 5360000000,
+      "personal_remittances_pct_gdp": 6.33,
+      "total_reserves_usd": 7780874730
+    },
+    {
+      "year": 1996,
+      "php_per_usd_avg": 26.22,
+      "inflation_cpi_pct": 7.48,
+      "personal_remittances_received_usd": 4875000000,
+      "personal_remittances_pct_gdp": 5.15,
+      "total_reserves_usd": 11775610818
+    },
+    {
+      "year": 1997,
+      "php_per_usd_avg": 29.47,
+      "inflation_cpi_pct": 5.59,
+      "personal_remittances_received_usd": 6799000000,
+      "personal_remittances_pct_gdp": 7.22,
+      "total_reserves_usd": 8744996385
+    },
+    {
+      "year": 1998,
+      "php_per_usd_avg": 40.89,
+      "inflation_cpi_pct": 9.23,
+      "personal_remittances_received_usd": 5130000000,
+      "personal_remittances_pct_gdp": 6.89,
+      "total_reserves_usd": 10837475986
+    },
+    {
+      "year": 1999,
+      "php_per_usd_avg": 39.09,
+      "inflation_cpi_pct": 5.94,
+      "personal_remittances_received_usd": 6693000000,
+      "personal_remittances_pct_gdp": 7.82,
+      "total_reserves_usd": 15068981177
+    },
+    {
+      "year": 2000,
+      "php_per_usd_avg": 44.19,
+      "inflation_cpi_pct": 3.98,
+      "personal_remittances_received_usd": 6924000000,
+      "personal_remittances_pct_gdp": 8.28,
+      "total_reserves_usd": 15074070181
+    },
+    {
+      "year": 2001,
+      "php_per_usd_avg": 50.99,
+      "inflation_cpi_pct": 5.35,
+      "personal_remittances_received_usd": 8760000000,
+      "personal_remittances_pct_gdp": 11.1,
+      "total_reserves_usd": 15682884965
+    },
+    {
+      "year": 2002,
+      "php_per_usd_avg": 51.6,
+      "inflation_cpi_pct": 2.72,
+      "personal_remittances_received_usd": 9735000000,
+      "personal_remittances_pct_gdp": 11.55,
+      "total_reserves_usd": 16321045088
+    },
+    {
+      "year": 2003,
+      "php_per_usd_avg": 54.2,
+      "inflation_cpi_pct": 2.29,
+      "personal_remittances_received_usd": 10239000000,
+      "personal_remittances_pct_gdp": 11.76,
+      "total_reserves_usd": 17083609600
+    },
+    {
+      "year": 2004,
+      "php_per_usd_avg": 56.04,
+      "inflation_cpi_pct": 4.83,
+      "personal_remittances_received_usd": 11468000000,
+      "personal_remittances_pct_gdp": 12.07,
+      "total_reserves_usd": 16234405946
+    },
+    {
+      "year": 2005,
+      "php_per_usd_avg": 55.09,
+      "inflation_cpi_pct": 6.52,
+      "personal_remittances_received_usd": 13732557722,
+      "personal_remittances_pct_gdp": 12.78,
+      "total_reserves_usd": 18474495450
+    },
+    {
+      "year": 2006,
+      "php_per_usd_avg": 51.31,
+      "inflation_cpi_pct": 5.49,
+      "personal_remittances_received_usd": 15496088457,
+      "personal_remittances_pct_gdp": 12.14,
+      "total_reserves_usd": 22963020102
+    },
+    {
+      "year": 2007,
+      "php_per_usd_avg": 46.15,
+      "inflation_cpi_pct": 2.9,
+      "personal_remittances_received_usd": 16437434092,
+      "personal_remittances_pct_gdp": 10.54,
+      "total_reserves_usd": 33740202689
+    },
+    {
+      "year": 2008,
+      "php_per_usd_avg": 44.32,
+      "inflation_cpi_pct": 8.26,
+      "personal_remittances_received_usd": 18850672419,
+      "personal_remittances_pct_gdp": 10.38,
+      "total_reserves_usd": 37497616849
+    },
+    {
+      "year": 2009,
+      "php_per_usd_avg": 47.68,
+      "inflation_cpi_pct": 4.22,
+      "personal_remittances_received_usd": 19959507639,
+      "personal_remittances_pct_gdp": 11.34,
+      "total_reserves_usd": 44205983462
+    },
+    {
+      "year": 2010,
+      "php_per_usd_avg": 45.11,
+      "inflation_cpi_pct": 3.79,
+      "personal_remittances_received_usd": 21556633836,
+      "personal_remittances_pct_gdp": 10.35,
+      "total_reserves_usd": 62326286865
+    },
+    {
+      "year": 2011,
+      "php_per_usd_avg": 43.31,
+      "inflation_cpi_pct": 4.72,
+      "personal_remittances_received_usd": 23053626019,
+      "personal_remittances_pct_gdp": 9.84,
+      "total_reserves_usd": 75123089217
+    },
+    {
+      "year": 2012,
+      "php_per_usd_avg": 42.23,
+      "inflation_cpi_pct": 3.03,
+      "personal_remittances_received_usd": 24609679613,
+      "personal_remittances_pct_gdp": 9.4,
+      "total_reserves_usd": 83788600501
+    },
+    {
+      "year": 2013,
+      "php_per_usd_avg": 42.45,
+      "inflation_cpi_pct": 2.58,
+      "personal_remittances_received_usd": 26716840269,
+      "personal_remittances_pct_gdp": 9.41,
+      "total_reserves_usd": 83182370907
+    },
+    {
+      "year": 2014,
+      "php_per_usd_avg": 44.4,
+      "inflation_cpi_pct": 3.6,
+      "personal_remittances_received_usd": 28690797896,
+      "personal_remittances_pct_gdp": 9.64,
+      "total_reserves_usd": 79629428309
+    },
+    {
+      "year": 2015,
+      "php_per_usd_avg": 45.5,
+      "inflation_cpi_pct": 0.67,
+      "personal_remittances_received_usd": 29799395700,
+      "personal_remittances_pct_gdp": 9.72,
+      "total_reserves_usd": 80640411491
+    },
+    {
+      "year": 2016,
+      "php_per_usd_avg": 47.49,
+      "inflation_cpi_pct": 1.25,
+      "personal_remittances_received_usd": 31141973475,
+      "personal_remittances_pct_gdp": 9.77,
+      "total_reserves_usd": 80666223157
+    },
+    {
+      "year": 2017,
+      "php_per_usd_avg": 50.4,
+      "inflation_cpi_pct": 2.85,
+      "personal_remittances_received_usd": 32809770434,
+      "personal_remittances_pct_gdp": 9.99,
+      "total_reserves_usd": 81413504334
+    },
+    {
+      "year": 2018,
+      "php_per_usd_avg": 52.66,
+      "inflation_cpi_pct": 5.31,
+      "personal_remittances_received_usd": 33808967986,
+      "personal_remittances_pct_gdp": 9.75,
+      "total_reserves_usd": 79195598850
+    },
+    {
+      "year": 2019,
+      "php_per_usd_avg": 51.8,
+      "inflation_cpi_pct": 2.39,
+      "personal_remittances_received_usd": 35167471832,
+      "personal_remittances_pct_gdp": 9.33,
+      "total_reserves_usd": 89515298356
+    },
+    {
+      "year": 2020,
+      "php_per_usd_avg": 49.62,
+      "inflation_cpi_pct": 2.39,
+      "personal_remittances_received_usd": 34882844550,
+      "personal_remittances_pct_gdp": 9.64,
+      "total_reserves_usd": 109990274219
+    },
+    {
+      "year": 2021,
+      "php_per_usd_avg": 49.25,
+      "inflation_cpi_pct": 3.93,
+      "personal_remittances_received_usd": 36685313168,
+      "personal_remittances_pct_gdp": 9.31,
+      "total_reserves_usd": 108754857244
+    },
+    {
+      "year": 2022,
+      "php_per_usd_avg": 54.48,
+      "inflation_cpi_pct": 5.82,
+      "personal_remittances_received_usd": 38048724464,
+      "personal_remittances_pct_gdp": 9.41,
+      "total_reserves_usd": 96040188241
+    },
+    {
+      "year": 2023,
+      "php_per_usd_avg": 55.63,
+      "inflation_cpi_pct": 5.98,
+      "personal_remittances_received_usd": 39096890142,
+      "personal_remittances_pct_gdp": 8.95,
+      "total_reserves_usd": 103742233309
+    },
+    {
+      "year": 2024,
+      "php_per_usd_avg": 57.29,
+      "inflation_cpi_pct": 3.21,
+      "personal_remittances_received_usd": 40279405932,
+      "personal_remittances_pct_gdp": 8.72,
+      "total_reserves_usd": 106195050244
+    },
+    {
+      "year": 2025,
+      "php_per_usd_avg": 57.51,
+      "inflation_cpi_pct": 1.66,
+      "personal_remittances_received_usd": 41559641222,
+      "personal_remittances_pct_gdp": 8.53,
+      "total_reserves_usd": 110928780532
+    }
+  ],
+  "meta": {
+    "title": "Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025) - Free Download",
+    "description": "Taunang karaniwang palitan ng piso sa dolyar ng Estados Unidos (opisyal na palitan), antas ng implasyon (consumer price index, %), personal na remittance na natanggap ng Pilipinas (USD at % ng GDP) at kabuuang reserbang panlabas (USD) — mula sa World Bank Open Data. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025) | ListBase",
+    "seo_description": "Download Palitan ng Piso sa Dolyar, Implasyon at Remittance ng Pilipinas Bawat Taon (1980–2025) — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/country/philippines"
+    ]
+  }
+}
