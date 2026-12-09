@@ -1,0 +1,223 @@
+{
+  "id": "tl-access-sa-mobile-network-ayon-sa-rehiyon-2024",
+  "name": "Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024)",
+  "title": "Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024)",
+  "description": "Bilang at porsiyento ng mga indibidwal na 10 taong gulang pataas na may gumaganang device na may aktibong SIM at ginagamit sa komunikasyon, at porsiyento nila ayon sa pinakamataas na uri ng network signal (2G, 3G, 4G, 5G) sa bawat rehiyon ng Pilipinas, mula sa 2024 survey ng PSA (Digital Connectivity).",
+  "category": "tech",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3M__MA/0053M3EEOD5.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3M__MA/0053M3EEOD5.px/",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "rehiyon",
+      "label": "Rehiyon",
+      "type": "string"
+    },
+    {
+      "key": "bilang_may_device",
+      "label": "Bilang May Device",
+      "type": "number"
+    },
+    {
+      "key": "porsiyento_may_device",
+      "label": "Porsiyento May Device",
+      "type": "number"
+    },
+    {
+      "key": "porsiyento_signal_2g",
+      "label": "Porsiyento Signal 2g",
+      "type": "number"
+    },
+    {
+      "key": "porsiyento_signal_3g",
+      "label": "Porsiyento Signal 3g",
+      "type": "number"
+    },
+    {
+      "key": "porsiyento_signal_4g",
+      "label": "Porsiyento Signal 4g",
+      "type": "number"
+    },
+    {
+      "key": "porsiyento_signal_5g",
+      "label": "Porsiyento Signal 5g",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rehiyon": "Pilipinas (kabuuan)",
+      "bilang_may_device": 72935183,
+      "porsiyento_may_device": 79.8,
+      "porsiyento_signal_2g": 5.9,
+      "porsiyento_signal_3g": 6.3,
+      "porsiyento_signal_4g": 73.7,
+      "porsiyento_signal_5g": 15.9
+    },
+    {
+      "rehiyon": "National Capital Region",
+      "bilang_may_device": 10962747,
+      "porsiyento_may_device": 92,
+      "porsiyento_signal_2g": 0.9,
+      "porsiyento_signal_3g": 2.3,
+      "porsiyento_signal_4g": 68,
+      "porsiyento_signal_5g": 30.8
+    },
+    {
+      "rehiyon": "Cordillera Administrative Region",
+      "bilang_may_device": 1273832,
+      "porsiyento_may_device": 85.1,
+      "porsiyento_signal_2g": 5.9,
+      "porsiyento_signal_3g": 8.6,
+      "porsiyento_signal_4g": 79.5,
+      "porsiyento_signal_5g": 8.8
+    },
+    {
+      "rehiyon": "Region I - Ilocos Region",
+      "bilang_may_device": 3678324,
+      "porsiyento_may_device": 83.8,
+      "porsiyento_signal_2g": 2.5,
+      "porsiyento_signal_3g": 9.4,
+      "porsiyento_signal_4g": 67.9,
+      "porsiyento_signal_5g": 20.7
+    },
+    {
+      "rehiyon": "Region II - Cagayan Valley",
+      "bilang_may_device": 2434114,
+      "porsiyento_may_device": 79.7,
+      "porsiyento_signal_2g": 6.2,
+      "porsiyento_signal_3g": 7.3,
+      "porsiyento_signal_4g": 84,
+      "porsiyento_signal_5g": 3.7
+    },
+    {
+      "rehiyon": "Region III - Central Luzon",
+      "bilang_may_device": 9030614,
+      "porsiyento_may_device": 84.3,
+      "porsiyento_signal_2g": 3.1,
+      "porsiyento_signal_3g": 4.6,
+      "porsiyento_signal_4g": 78,
+      "porsiyento_signal_5g": 15.6
+    },
+    {
+      "rehiyon": "Region IV-A - CALABARZON",
+      "bilang_may_device": 12080181,
+      "porsiyento_may_device": 86.4,
+      "porsiyento_signal_2g": 3.6,
+      "porsiyento_signal_3g": 5.4,
+      "porsiyento_signal_4g": 77.5,
+      "porsiyento_signal_5g": 15.2
+    },
+    {
+      "rehiyon": "MIMAROPA Region",
+      "bilang_may_device": 1896311,
+      "porsiyento_may_device": 74.7,
+      "porsiyento_signal_2g": 6,
+      "porsiyento_signal_3g": 4.9,
+      "porsiyento_signal_4g": 81.7,
+      "porsiyento_signal_5g": 9.5
+    },
+    {
+      "rehiyon": "Region V - Bicol Region",
+      "bilang_may_device": 3576035,
+      "porsiyento_may_device": 73.2,
+      "porsiyento_signal_2g": 7.8,
+      "porsiyento_signal_3g": 9.7,
+      "porsiyento_signal_4g": 74.3,
+      "porsiyento_signal_5g": 10.3
+    },
+    {
+      "rehiyon": "Region VI - Western Visayas",
+      "bilang_may_device": 4992329,
+      "porsiyento_may_device": 75.8,
+      "porsiyento_signal_2g": 6.1,
+      "porsiyento_signal_3g": 6.1,
+      "porsiyento_signal_4g": 74.3,
+      "porsiyento_signal_5g": 15.4
+    },
+    {
+      "rehiyon": "Region VII - Central Visayas",
+      "bilang_may_device": 5285418,
+      "porsiyento_may_device": 79.3,
+      "porsiyento_signal_2g": 6.8,
+      "porsiyento_signal_3g": 5.4,
+      "porsiyento_signal_4g": 70.7,
+      "porsiyento_signal_5g": 19.1
+    },
+    {
+      "rehiyon": "Region VIII - Eastern Visayas",
+      "bilang_may_device": 2700906,
+      "porsiyento_may_device": 69.9,
+      "porsiyento_signal_2g": 8.5,
+      "porsiyento_signal_3g": 5.5,
+      "porsiyento_signal_4g": 78.1,
+      "porsiyento_signal_5g": 9.6
+    },
+    {
+      "rehiyon": "Region IX - Zamboanga Peninsula",
+      "bilang_may_device": 2028807,
+      "porsiyento_may_device": 66.2,
+      "porsiyento_signal_2g": 10.6,
+      "porsiyento_signal_3g": 20.6,
+      "porsiyento_signal_4g": 57.7,
+      "porsiyento_signal_5g": 12.4
+    },
+    {
+      "rehiyon": "Region X - Northern Mindanao",
+      "bilang_may_device": 3203448,
+      "porsiyento_may_device": 76.7,
+      "porsiyento_signal_2g": 7.8,
+      "porsiyento_signal_3g": 6.2,
+      "porsiyento_signal_4g": 73,
+      "porsiyento_signal_5g": 15.7
+    },
+    {
+      "rehiyon": "Region XI - Davao Region",
+      "bilang_may_device": 3037073,
+      "porsiyento_may_device": 68.3,
+      "porsiyento_signal_2g": 9.4,
+      "porsiyento_signal_3g": 7.6,
+      "porsiyento_signal_4g": 76,
+      "porsiyento_signal_5g": 8.6
+    },
+    {
+      "rehiyon": "Region XII - SOCCSKSARGEN",
+      "bilang_may_device": 2444698,
+      "porsiyento_may_device": 67.2,
+      "porsiyento_signal_2g": 10.1,
+      "porsiyento_signal_3g": 5.5,
+      "porsiyento_signal_4g": 78.4,
+      "porsiyento_signal_5g": 8.9
+    },
+    {
+      "rehiyon": "Region XIII - Caraga",
+      "bilang_may_device": 1687377,
+      "porsiyento_may_device": 76,
+      "porsiyento_signal_2g": 8.3,
+      "porsiyento_signal_3g": 9,
+      "porsiyento_signal_4g": 81.3,
+      "porsiyento_signal_5g": 4
+    },
+    {
+      "rehiyon": "Bangsamoro Autonomous Region in Muslim Mindanao",
+      "bilang_may_device": 2622969,
+      "porsiyento_may_device": 70,
+      "porsiyento_signal_2g": 27.6,
+      "porsiyento_signal_3g": 12.7,
+      "porsiyento_signal_4g": 57.2,
+      "porsiyento_signal_5g": 4.7
+    }
+  ],
+  "meta": {
+    "title": "Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024) - Free Download",
+    "description": "Bilang at porsiyento ng mga indibidwal na 10 taong gulang pataas na may gumaganang device na may aktibong SIM at ginagamit sa komunikasyon, at porsiyento nila ayon sa pinakamataas na uri ng network signal (2G, 3G, 4G, 5G) sa bawat rehiyon ng Pilipinas, mula sa 2024 survey ng PSA (Digital Connectivity). Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024) | ListBase",
+    "seo_description": "Download Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3M__MA/0053M3EEOD5.px/"
+    ]
+  }
+}

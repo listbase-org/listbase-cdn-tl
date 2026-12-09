@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-08T02:25:45.174Z",
-  "total_datasets": 586,
-  "total_records": 454147,
+  "generated": "2026-12-09T02:38:15.965Z",
+  "total_datasets": 587,
+  "total_records": 454165,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -16202,6 +16202,34 @@
         "xlsx": {
           "name": "tl-pinakadakilang-manlalaro-ng-pba_TL.xlsx",
           "size": 9816
+        }
+      }
+    },
+    {
+      "id": "tl-access-sa-mobile-network-ayon-sa-rehiyon-2024",
+      "name": "Access sa Mobile Network ng mga Pilipino ayon sa Rehiyon at Uri ng Signal (2024)",
+      "category": "tech",
+      "record_count": 18,
+      "columns": [
+        "rehiyon",
+        "bilang_may_device",
+        "porsiyento_may_device",
+        "porsiyento_signal_2g",
+        "porsiyento_signal_3g",
+        "porsiyento_signal_4g",
+        "porsiyento_signal_5g"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3M__MA/0053M3EEOD5.px/",
+      "updated": "2026-12",
+      "size": 7546,
+      "files": {
+        "csv": {
+          "name": "tl-access-sa-mobile-network-ayon-sa-rehiyon-2024_TL.csv",
+          "size": 1425
+        },
+        "xlsx": {
+          "name": "tl-access-sa-mobile-network-ayon-sa-rehiyon-2024_TL.xlsx",
+          "size": 7798
         }
       }
     },
