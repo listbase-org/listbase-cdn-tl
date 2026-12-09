@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-09T02:38:15.965Z",
-  "total_datasets": 587,
-  "total_records": 454165,
+  "generated": "2026-12-09T02:38:27.370Z",
+  "total_datasets": 588,
+  "total_records": 454189,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 42
+      "dataset_count": 43
     },
     {
       "id": "entertainment",
@@ -2920,6 +2920,41 @@
         "xlsx": {
           "name": "tl-eastern-visayas-shs-paaralan_TL.xlsx",
           "size": 36478
+        }
+      }
+    },
+    {
+      "id": "tl-enrolment-sa-pampubliko-at-pribadong-paaralan-2000-2024",
+      "name": "Bilang ng mga Nag-enrol sa Pampubliko at Pribadong Paaralan ayon sa Antas (SY 2000-2001 hanggang 2023-2024)",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "taong_panuruan",
+        "preschool_kabuuan",
+        "preschool_pampubliko",
+        "preschool_pribado",
+        "elementarya_kabuuan",
+        "elementarya_pampubliko",
+        "elementarya_pribado",
+        "junior_high_kabuuan",
+        "junior_high_pampubliko",
+        "junior_high_pribado",
+        "senior_high_kabuuan",
+        "senior_high_pampubliko",
+        "senior_high_pribado",
+        "kabuuang_enrolment_basic_ed"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/1C/0011C2BEPS1.px/",
+      "updated": "2026-12",
+      "size": 16995,
+      "files": {
+        "csv": {
+          "name": "tl-enrolment-sa-pampubliko-at-pribadong-paaralan-2000-2024_TL.csv",
+          "size": 3412
+        },
+        "xlsx": {
+          "name": "tl-enrolment-sa-pampubliko-at-pribadong-paaralan-2000-2024_TL.xlsx",
+          "size": 9487
         }
       }
     },
