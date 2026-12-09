@@ -1,0 +1,296 @@
+{
+  "id": "tl-kabuuang-suplay-ng-enerhiya-ayon-sa-pinagmulan",
+  "name": "Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022)",
+  "title": "Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022)",
+  "description": "Taunang kabuuang pangunahing suplay ng enerhiya (total primary energy supply) ng Pilipinas sa libong tonelada ng katumbas na langis (kTOE), hinati sa lokal na pinagmulan (langis, natural gas, karbon, hydro, geothermal, biomass, hangin, solar, biodiesel, bioethanol) at inangkat na enerhiya (langis, karbon, bioethanol), pati ang antas ng sariling kasapatan sa enerhiya (%), mula sa Philippine Statistical Yearbook ng PSA (datos ng Kagawaran ng Enerhiya).",
+  "category": "environment",
+  "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3G__ELE__ES/0012F2BPES1.px/",
+  "source_url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3G__ELE__ES/0012F2BPES1.px/",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "taon",
+      "label": "Taon",
+      "type": "number"
+    },
+    {
+      "key": "kabuuang_enerhiya_ktoe",
+      "label": "Kabuuang Enerhiya Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "lokal_na_enerhiya_ktoe",
+      "label": "Lokal Na Enerhiya Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "lokal_na_langis_ktoe",
+      "label": "Lokal Na Langis Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas_ktoe",
+      "label": "Natural Gas Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "lokal_na_karbon_ktoe",
+      "label": "Lokal Na Karbon Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "hydro_ktoe",
+      "label": "Hydro Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "geothermal_ktoe",
+      "label": "Geothermal Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "biomass_ktoe",
+      "label": "Biomass Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "hangin_wind_ktoe",
+      "label": "Hangin Wind Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "solar_ktoe",
+      "label": "Solar Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "biodiesel_ktoe",
+      "label": "Biodiesel Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "lokal_na_bioethanol_ktoe",
+      "label": "Lokal Na Bioethanol Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "inangkat_na_enerhiya_ktoe",
+      "label": "Inangkat Na Enerhiya Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "inangkat_na_langis_ktoe",
+      "label": "Inangkat Na Langis Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "inangkat_na_karbon_ktoe",
+      "label": "Inangkat Na Karbon Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "inangkat_na_bioethanol_ktoe",
+      "label": "Inangkat Na Bioethanol Ktoe",
+      "type": "number"
+    },
+    {
+      "key": "antas_ng_sariling_kasapatan_sa_enerhiya_pct",
+      "label": "Antas Ng Sariling Kasapatan Sa Enerhiya Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "taon": 2014,
+      "kabuuang_enerhiya_ktoe": 46990,
+      "lokal_na_enerhiya_ktoe": 26606,
+      "lokal_na_langis_ktoe": 849,
+      "natural_gas_ktoe": 3036,
+      "lokal_na_karbon_ktoe": 4012,
+      "hydro_ktoe": 2275,
+      "geothermal_ktoe": 8863,
+      "biomass_ktoe": 7356,
+      "hangin_wind_ktoe": 13,
+      "solar_ktoe": 1,
+      "biodiesel_ktoe": 134,
+      "lokal_na_bioethanol_ktoe": 66,
+      "inangkat_na_enerhiya_ktoe": 20384,
+      "inangkat_na_langis_ktoe": 13571,
+      "inangkat_na_karbon_ktoe": 6630,
+      "inangkat_na_bioethanol_ktoe": 182,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 56.6
+    },
+    {
+      "taon": 2015,
+      "kabuuang_enerhiya_ktoe": 51274,
+      "lokal_na_enerhiya_ktoe": 26881,
+      "lokal_na_langis_ktoe": 715,
+      "natural_gas_ktoe": 2854,
+      "lokal_na_karbon_ktoe": 3894,
+      "hydro_ktoe": 2157,
+      "geothermal_ktoe": 9496,
+      "biomass_ktoe": 7431,
+      "hangin_wind_ktoe": 64,
+      "solar_ktoe": 12,
+      "biodiesel_ktoe": 164,
+      "lokal_na_bioethanol_ktoe": 94,
+      "inangkat_na_enerhiya_ktoe": 24393,
+      "inangkat_na_langis_ktoe": 16496,
+      "inangkat_na_karbon_ktoe": 7721,
+      "inangkat_na_bioethanol_ktoe": 176,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 52.4
+    },
+    {
+      "taon": 2016,
+      "kabuuang_enerhiya_ktoe": 54590,
+      "lokal_na_enerhiya_ktoe": 29405,
+      "lokal_na_langis_ktoe": 702,
+      "natural_gas_ktoe": 3270,
+      "lokal_na_karbon_ktoe": 5917,
+      "hydro_ktoe": 2019,
+      "geothermal_ktoe": 9519,
+      "biomass_ktoe": 7494,
+      "hangin_wind_ktoe": 84,
+      "solar_ktoe": 94,
+      "biodiesel_ktoe": 178,
+      "lokal_na_bioethanol_ktoe": 127,
+      "inangkat_na_enerhiya_ktoe": 25185,
+      "inangkat_na_langis_ktoe": 17844,
+      "inangkat_na_karbon_ktoe": 7169,
+      "inangkat_na_bioethanol_ktoe": 172,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 53.9
+    },
+    {
+      "taon": 2017,
+      "kabuuang_enerhiya_ktoe": 57958,
+      "lokal_na_enerhiya_ktoe": 29514,
+      "lokal_na_langis_ktoe": 622,
+      "natural_gas_ktoe": 3226,
+      "lokal_na_karbon_ktoe": 6298,
+      "hydro_ktoe": 2393,
+      "geothermal_ktoe": 8831,
+      "biomass_ktoe": 7651,
+      "hangin_wind_ktoe": 94,
+      "solar_ktoe": 103,
+      "biodiesel_ktoe": 167,
+      "lokal_na_bioethanol_ktoe": 131,
+      "inangkat_na_enerhiya_ktoe": 28443,
+      "inangkat_na_langis_ktoe": 19048,
+      "inangkat_na_karbon_ktoe": 9177,
+      "inangkat_na_bioethanol_ktoe": 219,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 50.9
+    },
+    {
+      "taon": 2018,
+      "kabuuang_enerhiya_ktoe": 59717,
+      "lokal_na_enerhiya_ktoe": 29977,
+      "lokal_na_langis_ktoe": 594,
+      "natural_gas_ktoe": 3601,
+      "lokal_na_karbon_ktoe": 6204,
+      "hydro_ktoe": 2336,
+      "geothermal_ktoe": 8973,
+      "biomass_ktoe": 7725,
+      "hangin_wind_ktoe": 99,
+      "solar_ktoe": 107,
+      "biodiesel_ktoe": 168,
+      "lokal_na_bioethanol_ktoe": 170,
+      "inangkat_na_enerhiya_ktoe": 29739,
+      "inangkat_na_langis_ktoe": 19400,
+      "inangkat_na_karbon_ktoe": 10145,
+      "inangkat_na_bioethanol_ktoe": 194,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 50.2
+    },
+    {
+      "taon": 2019,
+      "kabuuang_enerhiya_ktoe": 59852,
+      "lokal_na_enerhiya_ktoe": 30906,
+      "lokal_na_langis_ktoe": 523,
+      "natural_gas_ktoe": 3626,
+      "lokal_na_karbon_ktoe": 7258,
+      "hydro_ktoe": 1998,
+      "geothermal_ktoe": 9192,
+      "biomass_ktoe": 7736,
+      "hangin_wind_ktoe": 90,
+      "solar_ktoe": 107,
+      "biodiesel_ktoe": 178,
+      "lokal_na_bioethanol_ktoe": 199,
+      "inangkat_na_enerhiya_ktoe": 28946,
+      "inangkat_na_langis_ktoe": 18532,
+      "inangkat_na_karbon_ktoe": 10224,
+      "inangkat_na_bioethanol_ktoe": 190,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 51.6
+    },
+    {
+      "taon": 2020,
+      "kabuuang_enerhiya_ktoe": 56577,
+      "lokal_na_enerhiya_ktoe": 29675,
+      "lokal_na_langis_ktoe": 456,
+      "natural_gas_ktoe": 3288,
+      "lokal_na_karbon_ktoe": 6836,
+      "hydro_ktoe": 1790,
+      "geothermal_ktoe": 9249,
+      "biomass_ktoe": 7563,
+      "hangin_wind_ktoe": 88,
+      "solar_ktoe": 118,
+      "biodiesel_ktoe": 131,
+      "lokal_na_bioethanol_ktoe": 155,
+      "inangkat_na_enerhiya_ktoe": 26901,
+      "inangkat_na_langis_ktoe": 15997,
+      "inangkat_na_karbon_ktoe": 10710,
+      "inangkat_na_bioethanol_ktoe": 194,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 52.5
+    },
+    {
+      "taon": 2021,
+      "kabuuang_enerhiya_ktoe": 59243,
+      "lokal_na_enerhiya_ktoe": 30300,
+      "lokal_na_langis_ktoe": 392,
+      "natural_gas_ktoe": 2820,
+      "lokal_na_karbon_ktoe": 7414,
+      "hydro_ktoe": 2287,
+      "geothermal_ktoe": 9184,
+      "biomass_ktoe": 7611,
+      "hangin_wind_ktoe": 109,
+      "solar_ktoe": 126,
+      "biodiesel_ktoe": 157,
+      "lokal_na_bioethanol_ktoe": 200,
+      "inangkat_na_enerhiya_ktoe": 28943,
+      "inangkat_na_langis_ktoe": 17261,
+      "inangkat_na_karbon_ktoe": 11499,
+      "inangkat_na_bioethanol_ktoe": 183,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 51.1
+    },
+    {
+      "taon": 2022,
+      "kabuuang_enerhiya_ktoe": 61558,
+      "lokal_na_enerhiya_ktoe": 30422,
+      "lokal_na_langis_ktoe": 358,
+      "natural_gas_ktoe": 2612,
+      "lokal_na_karbon_ktoe": 7631,
+      "hydro_ktoe": 2510,
+      "geothermal_ktoe": 8963,
+      "biomass_ktoe": 7731,
+      "hangin_wind_ktoe": 89,
+      "solar_ktoe": 157,
+      "biodiesel_ktoe": 166,
+      "lokal_na_bioethanol_ktoe": 206,
+      "inangkat_na_enerhiya_ktoe": 31136,
+      "inangkat_na_langis_ktoe": 19475,
+      "inangkat_na_karbon_ktoe": 11445,
+      "inangkat_na_bioethanol_ktoe": 216,
+      "antas_ng_sariling_kasapatan_sa_enerhiya_pct": 49.4
+    }
+  ],
+  "meta": {
+    "title": "Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022) - Free Download",
+    "description": "Taunang kabuuang pangunahing suplay ng enerhiya (total primary energy supply) ng Pilipinas sa libong tonelada ng katumbas na langis (kTOE), hinati sa lokal na pinagmulan (langis, natural gas, karbon, hydro, geothermal, biomass, hangin, solar, biodiesel, bioethanol) at inangkat na enerhiya (langis, karbon, bioethanol), pati ang antas ng sariling kasapatan sa enerhiya (%), mula sa Philippine Statistical Yearbook ng PSA (datos ng Kagawaran ng Enerhiya). Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022) | ListBase",
+    "seo_description": "Download Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 18 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3G__ELE__ES/0012F2BPES1.px/"
+    ]
+  }
+}

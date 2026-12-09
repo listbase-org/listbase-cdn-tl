@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-09T02:38:27.370Z",
-  "total_datasets": 588,
-  "total_records": 454189,
+  "generated": "2026-12-09T02:38:39.341Z",
+  "total_datasets": 589,
+  "total_records": 454198,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -4110,6 +4110,45 @@
         "xlsx": {
           "name": "tl-pinakamataas-na-kita-viva-films_TL.xlsx",
           "size": 7249
+        }
+      }
+    },
+    {
+      "id": "tl-kabuuang-suplay-ng-enerhiya-ayon-sa-pinagmulan",
+      "name": "Kabuuang Pangunahing Suplay ng Enerhiya ng Pilipinas ayon sa Pinagmulan (2014–2022)",
+      "category": "environment",
+      "record_count": 9,
+      "columns": [
+        "taon",
+        "kabuuang_enerhiya_ktoe",
+        "lokal_na_enerhiya_ktoe",
+        "lokal_na_langis_ktoe",
+        "natural_gas_ktoe",
+        "lokal_na_karbon_ktoe",
+        "hydro_ktoe",
+        "geothermal_ktoe",
+        "biomass_ktoe",
+        "hangin_wind_ktoe",
+        "solar_ktoe",
+        "biodiesel_ktoe",
+        "lokal_na_bioethanol_ktoe",
+        "inangkat_na_enerhiya_ktoe",
+        "inangkat_na_langis_ktoe",
+        "inangkat_na_karbon_ktoe",
+        "inangkat_na_bioethanol_ktoe",
+        "antas_ng_sariling_kasapatan_sa_enerhiya_pct"
+      ],
+      "source": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/3G__ELE__ES/0012F2BPES1.px/",
+      "updated": "2026-12",
+      "size": 10001,
+      "files": {
+        "csv": {
+          "name": "tl-kabuuang-suplay-ng-enerhiya-ayon-sa-pinagmulan_TL.csv",
+          "size": 1509
+        },
+        "xlsx": {
+          "name": "tl-kabuuang-suplay-ng-enerhiya-ayon-sa-pinagmulan_TL.xlsx",
+          "size": 7958
         }
       }
     },
