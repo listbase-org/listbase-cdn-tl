@@ -1,0 +1,456 @@
+{
+  "id": "tl-mga-panukat-ng-pananalapi-at-pagbabangko-bawat-taon",
+  "name": "Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024)",
+  "title": "Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024)",
+  "description": "Taunang mga panukat ng sektor ng pananalapi ng Pilipinas: domestikong kredito sa pribadong sektor at malawak na salapi (broad money) bilang % ng GDP, mga antas ng interes sa pagpapautang at deposito, interest spread at tunay na antas ng interes (hanggang 2019), kita mula sa buwis bilang % ng GDP, at market capitalization ng mga nakalistang kompanya bilang % ng GDP. Ang mga blangkong halaga ay walang datos. Pinagmulan: World Bank, World Development Indicators (batay sa IMF at BSP).",
+  "category": "finance",
+  "source": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=PH",
+  "source_url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=PH",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "domestic_credit_private_pct_gdp",
+      "label": "Domestic Credit Private Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "broad_money_pct_gdp",
+      "label": "Broad Money Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "lending_rate_pct",
+      "label": "Lending Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "deposit_rate_pct",
+      "label": "Deposit Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "interest_spread_pct",
+      "label": "Interest Spread Pct",
+      "type": "number"
+    },
+    {
+      "key": "real_interest_rate_pct",
+      "label": "Real Interest Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "tax_revenue_pct_gdp",
+      "label": "Tax Revenue Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "market_cap_pct_gdp",
+      "label": "Market Cap Pct Gdp",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "domestic_credit_private_pct_gdp": 16.9,
+      "broad_money_pct_gdp": 30.04,
+      "lending_rate_pct": 24.12,
+      "deposit_rate_pct": 19.54,
+      "interest_spread_pct": 4.58,
+      "real_interest_rate_pct": 9.88,
+      "tax_revenue_pct_gdp": 12.35,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1991,
+      "domestic_credit_private_pct_gdp": 15.65,
+      "broad_money_pct_gdp": 30.52,
+      "lending_rate_pct": 23.07,
+      "deposit_rate_pct": 18.8,
+      "interest_spread_pct": 4.27,
+      "real_interest_rate_pct": 5.74,
+      "tax_revenue_pct_gdp": 12.81,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1992,
+      "domestic_credit_private_pct_gdp": 18.1,
+      "broad_money_pct_gdp": 31.87,
+      "lending_rate_pct": 19.48,
+      "deposit_rate_pct": 14.27,
+      "interest_spread_pct": 5.2,
+      "real_interest_rate_pct": 10.75,
+      "tax_revenue_pct_gdp": 13.54,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1993,
+      "domestic_credit_private_pct_gdp": 23.15,
+      "broad_money_pct_gdp": 37.41,
+      "lending_rate_pct": 14.68,
+      "deposit_rate_pct": 9.61,
+      "interest_spread_pct": 5.08,
+      "real_interest_rate_pct": 7.37,
+      "tax_revenue_pct_gdp": 13.68,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1994,
+      "domestic_credit_private_pct_gdp": 25.48,
+      "broad_money_pct_gdp": 41.28,
+      "lending_rate_pct": 15.06,
+      "deposit_rate_pct": 10.54,
+      "interest_spread_pct": 4.52,
+      "real_interest_rate_pct": 4.54,
+      "tax_revenue_pct_gdp": 14.04,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1995,
+      "domestic_credit_private_pct_gdp": 32.87,
+      "broad_money_pct_gdp": 45.4,
+      "lending_rate_pct": 14.68,
+      "deposit_rate_pct": 8.39,
+      "interest_spread_pct": 6.29,
+      "real_interest_rate_pct": 6.54,
+      "tax_revenue_pct_gdp": 14.27,
+      "market_cap_pct_gdp": ""
+    },
+    {
+      "year": 1996,
+      "domestic_credit_private_pct_gdp": 42.87,
+      "broad_money_pct_gdp": 49.28,
+      "lending_rate_pct": 14.84,
+      "deposit_rate_pct": 9.68,
+      "interest_spread_pct": 5.16,
+      "real_interest_rate_pct": 6.64,
+      "tax_revenue_pct_gdp": 14.83,
+      "market_cap_pct_gdp": 85.21
+    },
+    {
+      "year": 1997,
+      "domestic_credit_private_pct_gdp": 49.4,
+      "broad_money_pct_gdp": 54.28,
+      "lending_rate_pct": 16.28,
+      "deposit_rate_pct": 10.19,
+      "interest_spread_pct": 6.08,
+      "real_interest_rate_pct": 9.43,
+      "tax_revenue_pct_gdp": 14.86,
+      "market_cap_pct_gdp": 33.32
+    },
+    {
+      "year": 1998,
+      "domestic_credit_private_pct_gdp": 41.99,
+      "broad_money_pct_gdp": 53.65,
+      "lending_rate_pct": 16.78,
+      "deposit_rate_pct": 12.11,
+      "interest_spread_pct": 4.67,
+      "real_interest_rate_pct": 5.77,
+      "tax_revenue_pct_gdp": 13.68,
+      "market_cap_pct_gdp": 47.38
+    },
+    {
+      "year": 1999,
+      "domestic_credit_private_pct_gdp": 37.33,
+      "broad_money_pct_gdp": 57.06,
+      "lending_rate_pct": 11.78,
+      "deposit_rate_pct": 8.17,
+      "interest_spread_pct": 3.61,
+      "real_interest_rate_pct": 5.12,
+      "tax_revenue_pct_gdp": 12.9,
+      "market_cap_pct_gdp": 49.25
+    },
+    {
+      "year": 2000,
+      "domestic_credit_private_pct_gdp": 35.61,
+      "broad_money_pct_gdp": 55.85,
+      "lending_rate_pct": 10.91,
+      "deposit_rate_pct": 8.31,
+      "interest_spread_pct": 2.6,
+      "real_interest_rate_pct": 4.81,
+      "tax_revenue_pct_gdp": 12.44,
+      "market_cap_pct_gdp": 31.05
+    },
+    {
+      "year": 2001,
+      "domestic_credit_private_pct_gdp": 36.27,
+      "broad_money_pct_gdp": 56.44,
+      "lending_rate_pct": 12.4,
+      "deposit_rate_pct": 8.74,
+      "interest_spread_pct": 3.66,
+      "real_interest_rate_pct": 6.42,
+      "tax_revenue_pct_gdp": 12.27,
+      "market_cap_pct_gdp": 26.92
+    },
+    {
+      "year": 2002,
+      "domestic_credit_private_pct_gdp": 33.66,
+      "broad_money_pct_gdp": 57.41,
+      "lending_rate_pct": 9.14,
+      "deposit_rate_pct": 4.61,
+      "interest_spread_pct": 4.53,
+      "real_interest_rate_pct": 4.71,
+      "tax_revenue_pct_gdp": 11.67,
+      "market_cap_pct_gdp": 21.95
+    },
+    {
+      "year": 2003,
+      "domestic_credit_private_pct_gdp": 31.95,
+      "broad_money_pct_gdp": 55.22,
+      "lending_rate_pct": 9.47,
+      "deposit_rate_pct": 5.22,
+      "interest_spread_pct": 4.25,
+      "real_interest_rate_pct": 6.09,
+      "tax_revenue_pct_gdp": 11.67,
+      "market_cap_pct_gdp": 26.63
+    },
+    {
+      "year": 2004,
+      "domestic_credit_private_pct_gdp": 31.01,
+      "broad_money_pct_gdp": 54.18,
+      "lending_rate_pct": 10.08,
+      "deposit_rate_pct": 6.18,
+      "interest_spread_pct": 3.9,
+      "real_interest_rate_pct": 3.96,
+      "tax_revenue_pct_gdp": 11.36,
+      "market_cap_pct_gdp": 30.11
+    },
+    {
+      "year": 2005,
+      "domestic_credit_private_pct_gdp": 27.9,
+      "broad_money_pct_gdp": 52.08,
+      "lending_rate_pct": 10.18,
+      "deposit_rate_pct": 5.56,
+      "interest_spread_pct": 4.63,
+      "real_interest_rate_pct": 4.04,
+      "tax_revenue_pct_gdp": 11.92,
+      "market_cap_pct_gdp": 37.05
+    },
+    {
+      "year": 2006,
+      "domestic_credit_private_pct_gdp": 27.47,
+      "broad_money_pct_gdp": 58.08,
+      "lending_rate_pct": 9.78,
+      "deposit_rate_pct": 5.29,
+      "interest_spread_pct": 4.48,
+      "real_interest_rate_pct": 4.44,
+      "tax_revenue_pct_gdp": 13.13,
+      "market_cap_pct_gdp": 53.15
+    },
+    {
+      "year": 2007,
+      "domestic_credit_private_pct_gdp": 27.64,
+      "broad_money_pct_gdp": 57.93,
+      "lending_rate_pct": 8.69,
+      "deposit_rate_pct": 3.7,
+      "interest_spread_pct": 5,
+      "real_interest_rate_pct": 5.36,
+      "tax_revenue_pct_gdp": 12.96,
+      "market_cap_pct_gdp": 65.94
+    },
+    {
+      "year": 2008,
+      "domestic_credit_private_pct_gdp": 27.88,
+      "broad_money_pct_gdp": 57,
+      "lending_rate_pct": 8.75,
+      "deposit_rate_pct": 4.49,
+      "interest_spread_pct": 4.26,
+      "real_interest_rate_pct": 1.47,
+      "tax_revenue_pct_gdp": 13.03,
+      "market_cap_pct_gdp": 28.65
+    },
+    {
+      "year": 2009,
+      "domestic_credit_private_pct_gdp": 27.9,
+      "broad_money_pct_gdp": 59.41,
+      "lending_rate_pct": 8.57,
+      "deposit_rate_pct": 2.74,
+      "interest_spread_pct": 5.83,
+      "real_interest_rate_pct": 5.67,
+      "tax_revenue_pct_gdp": 11.7,
+      "market_cap_pct_gdp": 49.07
+    },
+    {
+      "year": 2010,
+      "domestic_credit_private_pct_gdp": 28.33,
+      "broad_money_pct_gdp": 58.81,
+      "lending_rate_pct": 7.67,
+      "deposit_rate_pct": 3.22,
+      "interest_spread_pct": 4.45,
+      "real_interest_rate_pct": 3.16,
+      "tax_revenue_pct_gdp": 11.64,
+      "market_cap_pct_gdp": 75.5
+    },
+    {
+      "year": 2011,
+      "domestic_credit_private_pct_gdp": 30.5,
+      "broad_money_pct_gdp": 57.38,
+      "lending_rate_pct": 6.66,
+      "deposit_rate_pct": 3.39,
+      "interest_spread_pct": 3.28,
+      "real_interest_rate_pct": 2.64,
+      "tax_revenue_pct_gdp": 11.85,
+      "market_cap_pct_gdp": 70.48
+    },
+    {
+      "year": 2012,
+      "domestic_credit_private_pct_gdp": 31.91,
+      "broad_money_pct_gdp": 56.3,
+      "lending_rate_pct": 5.68,
+      "deposit_rate_pct": 3.16,
+      "interest_spread_pct": 2.52,
+      "real_interest_rate_pct": 3.61,
+      "tax_revenue_pct_gdp": 12.31,
+      "market_cap_pct_gdp": 87.55
+    },
+    {
+      "year": 2013,
+      "domestic_credit_private_pct_gdp": 34.34,
+      "broad_money_pct_gdp": 66.84,
+      "lending_rate_pct": 5.77,
+      "deposit_rate_pct": 1.66,
+      "interest_spread_pct": 4.11,
+      "real_interest_rate_pct": 3.63,
+      "tax_revenue_pct_gdp": 12.74,
+      "market_cap_pct_gdp": 76.55
+    },
+    {
+      "year": 2014,
+      "domestic_credit_private_pct_gdp": 37.58,
+      "broad_money_pct_gdp": 68.57,
+      "lending_rate_pct": 5.53,
+      "deposit_rate_pct": 1.23,
+      "interest_spread_pct": 4.3,
+      "real_interest_rate_pct": 2.4,
+      "tax_revenue_pct_gdp": 13.02,
+      "market_cap_pct_gdp": 88.02
+    },
+    {
+      "year": 2015,
+      "domestic_credit_private_pct_gdp": 39.9,
+      "broad_money_pct_gdp": 70.92,
+      "lending_rate_pct": 5.58,
+      "deposit_rate_pct": 1.59,
+      "interest_spread_pct": 3.99,
+      "real_interest_rate_pct": 6.34,
+      "tax_revenue_pct_gdp": 13.02,
+      "market_cap_pct_gdp": 77.93
+    },
+    {
+      "year": 2016,
+      "domestic_credit_private_pct_gdp": 42.86,
+      "broad_money_pct_gdp": 74.06,
+      "lending_rate_pct": 5.64,
+      "deposit_rate_pct": 1.6,
+      "interest_spread_pct": 4.05,
+      "real_interest_rate_pct": 4.31,
+      "tax_revenue_pct_gdp": 13.09,
+      "market_cap_pct_gdp": 75.24
+    },
+    {
+      "year": 2017,
+      "domestic_credit_private_pct_gdp": 45.61,
+      "broad_money_pct_gdp": 75.42,
+      "lending_rate_pct": 5.63,
+      "deposit_rate_pct": 1.88,
+      "interest_spread_pct": 3.75,
+      "real_interest_rate_pct": 3.23,
+      "tax_revenue_pct_gdp": 13.59,
+      "market_cap_pct_gdp": 88.41
+    },
+    {
+      "year": 2018,
+      "domestic_credit_private_pct_gdp": 47.56,
+      "broad_money_pct_gdp": 74.52,
+      "lending_rate_pct": 6.12,
+      "deposit_rate_pct": 3.12,
+      "interest_spread_pct": 3,
+      "real_interest_rate_pct": 2.29,
+      "tax_revenue_pct_gdp": 14.05,
+      "market_cap_pct_gdp": 74.45
+    },
+    {
+      "year": 2019,
+      "domestic_credit_private_pct_gdp": 47.97,
+      "broad_money_pct_gdp": 76.6,
+      "lending_rate_pct": 7.1,
+      "deposit_rate_pct": 4.08,
+      "interest_spread_pct": 3.01,
+      "real_interest_rate_pct": 6.35,
+      "tax_revenue_pct_gdp": 14.49,
+      "market_cap_pct_gdp": 73.08
+    },
+    {
+      "year": 2020,
+      "domestic_credit_private_pct_gdp": 52.04,
+      "broad_money_pct_gdp": 90.49,
+      "lending_rate_pct": "",
+      "deposit_rate_pct": "",
+      "interest_spread_pct": "",
+      "real_interest_rate_pct": "",
+      "tax_revenue_pct_gdp": 13.95,
+      "market_cap_pct_gdp": 75.41
+    },
+    {
+      "year": 2021,
+      "domestic_credit_private_pct_gdp": 49.94,
+      "broad_money_pct_gdp": 90.37,
+      "lending_rate_pct": "",
+      "deposit_rate_pct": "",
+      "interest_spread_pct": "",
+      "real_interest_rate_pct": "",
+      "tax_revenue_pct_gdp": 14.13,
+      "market_cap_pct_gdp": 72.43
+    },
+    {
+      "year": 2022,
+      "domestic_credit_private_pct_gdp": 48.87,
+      "broad_money_pct_gdp": 85.86,
+      "lending_rate_pct": "",
+      "deposit_rate_pct": "",
+      "interest_spread_pct": "",
+      "real_interest_rate_pct": "",
+      "tax_revenue_pct_gdp": 14.62,
+      "market_cap_pct_gdp": 59
+    },
+    {
+      "year": 2023,
+      "domestic_credit_private_pct_gdp": 48.31,
+      "broad_money_pct_gdp": "",
+      "lending_rate_pct": "",
+      "deposit_rate_pct": "",
+      "interest_spread_pct": "",
+      "real_interest_rate_pct": "",
+      "tax_revenue_pct_gdp": 14.1,
+      "market_cap_pct_gdp": 54.1
+    },
+    {
+      "year": 2024,
+      "domestic_credit_private_pct_gdp": 49.84,
+      "broad_money_pct_gdp": "",
+      "lending_rate_pct": "",
+      "deposit_rate_pct": "",
+      "interest_spread_pct": "",
+      "real_interest_rate_pct": "",
+      "tax_revenue_pct_gdp": 14.37,
+      "market_cap_pct_gdp": 54.55
+    }
+  ],
+  "meta": {
+    "title": "Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024) - Free Download",
+    "description": "Taunang mga panukat ng sektor ng pananalapi ng Pilipinas: domestikong kredito sa pribadong sektor at malawak na salapi (broad money) bilang % ng GDP, mga antas ng interes sa pagpapautang at deposito, interest spread at tunay na antas ng interes (hanggang 2019), kita mula sa buwis bilang % ng GDP, at market capitalization ng mga nakalistang kompanya bilang % ng GDP. Ang mga blangkong halaga ay walang datos. Pinagmulan: World Bank, World Development Indicators (batay sa IMF at BSP). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024) | ListBase",
+    "seo_description": "Download Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=PH"
+    ]
+  }
+}

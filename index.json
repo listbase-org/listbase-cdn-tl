@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-09T02:38:39.341Z",
-  "total_datasets": 589,
-  "total_records": 454198,
+  "generated": "2026-12-10T02:33:23.944Z",
+  "total_datasets": 590,
+  "total_records": 454233,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -4566,6 +4566,36 @@
         "xlsx": {
           "name": "tl-mga-kalihim-ng-badyet-at-pamamahala_TL.xlsx",
           "size": 7733
+        }
+      }
+    },
+    {
+      "id": "tl-mga-panukat-ng-pananalapi-at-pagbabangko-bawat-taon",
+      "name": "Mga Panukat ng Pananalapi at Pagbabangko sa Pilipinas Bawat Taon (1990–2024)",
+      "category": "finance",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "domestic_credit_private_pct_gdp",
+        "broad_money_pct_gdp",
+        "lending_rate_pct",
+        "deposit_rate_pct",
+        "interest_spread_pct",
+        "real_interest_rate_pct",
+        "tax_revenue_pct_gdp",
+        "market_cap_pct_gdp"
+      ],
+      "source": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=PH",
+      "updated": "2026-12",
+      "size": 14475,
+      "files": {
+        "csv": {
+          "name": "tl-mga-panukat-ng-pananalapi-at-pagbabangko-bawat-taon_TL.csv",
+          "size": 2402
+        },
+        "xlsx": {
+          "name": "tl-mga-panukat-ng-pananalapi-at-pagbabangko-bawat-taon_TL.xlsx",
+          "size": 8710
         }
       }
     },
