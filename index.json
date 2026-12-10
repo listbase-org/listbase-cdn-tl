@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-10T02:33:23.944Z",
-  "total_datasets": 590,
-  "total_records": 454233,
+  "generated": "2026-12-10T02:33:35.074Z",
+  "total_datasets": 591,
+  "total_records": 454268,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -16069,6 +16069,37 @@
         "xlsx": {
           "name": "tl-mga-panukat-demograpiko-ng-pilipinas-bawat-taon_TL.xlsx",
           "size": 10476
+        }
+      }
+    },
+    {
+      "id": "tl-mga-panukat-ng-trabaho-at-lakas-paggawa-bawat-taon",
+      "name": "Mga Panukat ng Trabaho at Lakas-Paggawa sa Pilipinas Bawat Taon (1991–2025)",
+      "category": "society",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "labour_force_participation_pct",
+        "female_labour_participation_pct",
+        "unemployment_pct",
+        "youth_unemployment_pct",
+        "employment_agriculture_pct",
+        "employment_industry_pct",
+        "employment_services_pct",
+        "self_employed_pct",
+        "vulnerable_employment_pct"
+      ],
+      "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PH",
+      "updated": "2026-12",
+      "size": 17061,
+      "files": {
+        "csv": {
+          "name": "tl-mga-panukat-ng-trabaho-at-lakas-paggawa-bawat-taon_TL.csv",
+          "size": 2912
+        },
+        "xlsx": {
+          "name": "tl-mga-panukat-ng-trabaho-at-lakas-paggawa-bawat-taon_TL.xlsx",
+          "size": 8984
         }
       }
     },
