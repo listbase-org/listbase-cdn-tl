@@ -1,0 +1,335 @@
+{
+  "id": "tl-gastos-sa-kalusugan-at-mga-panukat-ng-kalusugan-bawat-taon",
+  "name": "Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023)",
+  "title": "Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023)",
+  "description": "Taunang mga panukat ng sistemang pangkalusugan ng Pilipinas: kasalukuyang gastos sa kalusugan (% ng GDP at USD bawat tao), bahagi ng out-of-pocket na gastos ng mamamayan, bahagi ng kalusugan sa gastos ng pamahalaan, insidensiya ng tuberkulosis bawat 100,000, saklaw ng bakuna laban sa tigdas at DPT (%), at maternal mortality bawat 100,000 panganganak. Pinagmulan: World Bank, World Development Indicators (batay sa WHO).",
+  "category": "health",
+  "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=PH",
+  "source_url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=PH",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "health_exp_pct_gdp",
+      "label": "Health Exp Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "health_exp_per_capita_usd",
+      "label": "Health Exp Per Capita Usd",
+      "type": "number"
+    },
+    {
+      "key": "out_of_pocket_pct_health_exp",
+      "label": "Out Of Pocket Pct Health Exp",
+      "type": "number"
+    },
+    {
+      "key": "gov_health_exp_pct_gov_exp",
+      "label": "Gov Health Exp Pct Gov Exp",
+      "type": "number"
+    },
+    {
+      "key": "tb_incidence_per_100k",
+      "label": "Tb Incidence Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "measles_immunization_pct",
+      "label": "Measles Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "dpt_immunization_pct",
+      "label": "Dpt Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "maternal_mortality_per_100k_births",
+      "label": "Maternal Mortality Per 100k Births",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "health_exp_pct_gdp": 3.06,
+      "health_exp_per_capita_usd": 32.1,
+      "out_of_pocket_pct_health_exp": 41.19,
+      "gov_health_exp_pct_gov_exp": 6.52,
+      "tb_incidence_per_100k": 590,
+      "measles_immunization_pct": 78,
+      "dpt_immunization_pct": 78,
+      "maternal_mortality_per_100k_births": 127
+    },
+    {
+      "year": 2001,
+      "health_exp_pct_gdp": 2.85,
+      "health_exp_per_capita_usd": 27.61,
+      "out_of_pocket_pct_health_exp": 44.62,
+      "gov_health_exp_pct_gov_exp": 5.5,
+      "tb_incidence_per_100k": 579,
+      "measles_immunization_pct": 81,
+      "dpt_immunization_pct": 79,
+      "maternal_mortality_per_100k_births": 132
+    },
+    {
+      "year": 2002,
+      "health_exp_pct_gdp": 2.64,
+      "health_exp_per_capita_usd": 26.77,
+      "out_of_pocket_pct_health_exp": 47.77,
+      "gov_health_exp_pct_gov_exp": 4.75,
+      "tb_incidence_per_100k": 569,
+      "measles_immunization_pct": 82,
+      "dpt_immunization_pct": 79,
+      "maternal_mortality_per_100k_births": 126
+    },
+    {
+      "year": 2003,
+      "health_exp_pct_gdp": 3.08,
+      "health_exp_per_capita_usd": 31.6,
+      "out_of_pocket_pct_health_exp": 47.7,
+      "gov_health_exp_pct_gov_exp": 5.46,
+      "tb_incidence_per_100k": 559,
+      "measles_immunization_pct": 87,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 127
+    },
+    {
+      "year": 2004,
+      "health_exp_pct_gdp": 3.05,
+      "health_exp_per_capita_usd": 33.5,
+      "out_of_pocket_pct_health_exp": 47.78,
+      "gov_health_exp_pct_gov_exp": 5.62,
+      "tb_incidence_per_100k": 549,
+      "measles_immunization_pct": 92,
+      "dpt_immunization_pct": 88,
+      "maternal_mortality_per_100k_births": 122
+    },
+    {
+      "year": 2005,
+      "health_exp_pct_gdp": 3.74,
+      "health_exp_per_capita_usd": 45.68,
+      "out_of_pocket_pct_health_exp": 52.11,
+      "gov_health_exp_pct_gov_exp": 6.61,
+      "tb_incidence_per_100k": 539,
+      "measles_immunization_pct": 92,
+      "dpt_immunization_pct": 89,
+      "maternal_mortality_per_100k_births": 118
+    },
+    {
+      "year": 2006,
+      "health_exp_pct_gdp": 3.78,
+      "health_exp_per_capita_usd": 53.87,
+      "out_of_pocket_pct_health_exp": 54.04,
+      "gov_health_exp_pct_gov_exp": 6.63,
+      "tb_incidence_per_100k": 530,
+      "measles_immunization_pct": 92,
+      "dpt_immunization_pct": 88,
+      "maternal_mortality_per_100k_births": 129
+    },
+    {
+      "year": 2007,
+      "health_exp_pct_gdp": 3.75,
+      "health_exp_per_capita_usd": 64.28,
+      "out_of_pocket_pct_health_exp": 55.97,
+      "gov_health_exp_pct_gov_exp": 6.46,
+      "tb_incidence_per_100k": 520,
+      "measles_immunization_pct": 92,
+      "dpt_immunization_pct": 87,
+      "maternal_mortality_per_100k_births": 123
+    },
+    {
+      "year": 2008,
+      "health_exp_pct_gdp": 3.86,
+      "health_exp_per_capita_usd": 75.69,
+      "out_of_pocket_pct_health_exp": 57.45,
+      "gov_health_exp_pct_gov_exp": 6.51,
+      "tb_incidence_per_100k": 524,
+      "measles_immunization_pct": 90,
+      "dpt_immunization_pct": 87,
+      "maternal_mortality_per_100k_births": 123
+    },
+    {
+      "year": 2009,
+      "health_exp_pct_gdp": 4.16,
+      "health_exp_per_capita_usd": 77.65,
+      "out_of_pocket_pct_health_exp": 55.58,
+      "gov_health_exp_pct_gov_exp": 6.64,
+      "tb_incidence_per_100k": 528,
+      "measles_immunization_pct": 89,
+      "dpt_immunization_pct": 88,
+      "maternal_mortality_per_100k_births": 122
+    },
+    {
+      "year": 2010,
+      "health_exp_pct_gdp": 4.13,
+      "health_exp_per_capita_usd": 89.35,
+      "out_of_pocket_pct_health_exp": 54.85,
+      "gov_health_exp_pct_gov_exp": 7.18,
+      "tb_incidence_per_100k": 531,
+      "measles_immunization_pct": 87,
+      "dpt_immunization_pct": 88,
+      "maternal_mortality_per_100k_births": 117
+    },
+    {
+      "year": 2011,
+      "health_exp_pct_gdp": 4.03,
+      "health_exp_per_capita_usd": 95.96,
+      "out_of_pocket_pct_health_exp": 58.89,
+      "gov_health_exp_pct_gov_exp": 6.17,
+      "tb_incidence_per_100k": 535,
+      "measles_immunization_pct": 86,
+      "dpt_immunization_pct": 89,
+      "maternal_mortality_per_100k_births": 115
+    },
+    {
+      "year": 2012,
+      "health_exp_pct_gdp": 4.18,
+      "health_exp_per_capita_usd": 109.21,
+      "out_of_pocket_pct_health_exp": 58.31,
+      "gov_health_exp_pct_gov_exp": 6.2,
+      "tb_incidence_per_100k": 539,
+      "measles_immunization_pct": 84,
+      "dpt_immunization_pct": 89,
+      "maternal_mortality_per_100k_births": 110
+    },
+    {
+      "year": 2013,
+      "health_exp_pct_gdp": 4.27,
+      "health_exp_per_capita_usd": 118.87,
+      "out_of_pocket_pct_health_exp": 57.57,
+      "gov_health_exp_pct_gov_exp": 6.47,
+      "tb_incidence_per_100k": 543,
+      "measles_immunization_pct": 83,
+      "dpt_immunization_pct": 85,
+      "maternal_mortality_per_100k_births": 110
+    },
+    {
+      "year": 2014,
+      "health_exp_pct_gdp": 3.7,
+      "health_exp_per_capita_usd": 106.16,
+      "out_of_pocket_pct_health_exp": 52.38,
+      "gov_health_exp_pct_gov_exp": 7.51,
+      "tb_incidence_per_100k": 546,
+      "measles_immunization_pct": 81,
+      "dpt_immunization_pct": 80,
+      "maternal_mortality_per_100k_births": 106
+    },
+    {
+      "year": 2015,
+      "health_exp_pct_gdp": 3.9,
+      "health_exp_per_capita_usd": 113.43,
+      "out_of_pocket_pct_health_exp": 51.18,
+      "gov_health_exp_pct_gov_exp": 8.26,
+      "tb_incidence_per_100k": 550,
+      "measles_immunization_pct": 80,
+      "dpt_immunization_pct": 76,
+      "maternal_mortality_per_100k_births": 104
+    },
+    {
+      "year": 2016,
+      "health_exp_pct_gdp": 3.95,
+      "health_exp_per_capita_usd": 118.06,
+      "out_of_pocket_pct_health_exp": 50.49,
+      "gov_health_exp_pct_gov_exp": 7.75,
+      "tb_incidence_per_100k": 554,
+      "measles_immunization_pct": 80,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 98
+    },
+    {
+      "year": 2017,
+      "health_exp_pct_gdp": 3.96,
+      "health_exp_per_capita_usd": 120.32,
+      "out_of_pocket_pct_health_exp": 50.15,
+      "gov_health_exp_pct_gov_exp": 7.62,
+      "tb_incidence_per_100k": 554,
+      "measles_immunization_pct": 81,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 86
+    },
+    {
+      "year": 2018,
+      "health_exp_pct_gdp": 3.95,
+      "health_exp_per_capita_usd": 125.28,
+      "out_of_pocket_pct_health_exp": 50.44,
+      "gov_health_exp_pct_gov_exp": 7.35,
+      "tb_incidence_per_100k": 554,
+      "measles_immunization_pct": 82,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 92
+    },
+    {
+      "year": 2019,
+      "health_exp_pct_gdp": 4.17,
+      "health_exp_per_capita_usd": 141.69,
+      "out_of_pocket_pct_health_exp": 48.79,
+      "gov_health_exp_pct_gov_exp": 7.79,
+      "tb_incidence_per_100k": 554,
+      "measles_immunization_pct": 83,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 92
+    },
+    {
+      "year": 2020,
+      "health_exp_pct_gdp": 5.16,
+      "health_exp_per_capita_usd": 166.61,
+      "out_of_pocket_pct_health_exp": 44.56,
+      "gov_health_exp_pct_gov_exp": 9,
+      "tb_incidence_per_100k": 544,
+      "measles_immunization_pct": 79,
+      "dpt_immunization_pct": 83,
+      "maternal_mortality_per_100k_births": 88
+    },
+    {
+      "year": 2021,
+      "health_exp_pct_gdp": 5.98,
+      "health_exp_per_capita_usd": 208.19,
+      "out_of_pocket_pct_health_exp": 41.22,
+      "gov_health_exp_pct_gov_exp": 9.82,
+      "tb_incidence_per_100k": 579,
+      "measles_immunization_pct": 64,
+      "dpt_immunization_pct": 69,
+      "maternal_mortality_per_100k_births": 153
+    },
+    {
+      "year": 2022,
+      "health_exp_pct_gdp": 5.16,
+      "health_exp_per_capita_usd": 182.93,
+      "out_of_pocket_pct_health_exp": 44.63,
+      "gov_health_exp_pct_gov_exp": 8.98,
+      "tb_incidence_per_100k": 627,
+      "measles_immunization_pct": 76,
+      "dpt_immunization_pct": 84,
+      "maternal_mortality_per_100k_births": 92
+    },
+    {
+      "year": 2023,
+      "health_exp_pct_gdp": 5.1,
+      "health_exp_per_capita_usd": 194.05,
+      "out_of_pocket_pct_health_exp": 44.36,
+      "gov_health_exp_pct_gov_exp": 8.77,
+      "tb_incidence_per_100k": 632,
+      "measles_immunization_pct": 81,
+      "dpt_immunization_pct": 89,
+      "maternal_mortality_per_100k_births": 84
+    }
+  ],
+  "meta": {
+    "title": "Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023) - Free Download",
+    "description": "Taunang mga panukat ng sistemang pangkalusugan ng Pilipinas: kasalukuyang gastos sa kalusugan (% ng GDP at USD bawat tao), bahagi ng out-of-pocket na gastos ng mamamayan, bahagi ng kalusugan sa gastos ng pamahalaan, insidensiya ng tuberkulosis bawat 100,000, saklaw ng bakuna laban sa tigdas at DPT (%), at maternal mortality bawat 100,000 panganganak. Pinagmulan: World Bank, World Development Indicators (batay sa WHO). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023) | ListBase",
+    "seo_description": "Download Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=PH"
+    ]
+  }
+}

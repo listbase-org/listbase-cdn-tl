@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-10T02:33:35.074Z",
-  "total_datasets": 591,
-  "total_records": 454268,
+  "generated": "2026-12-10T02:43:40.208Z",
+  "total_datasets": 592,
+  "total_records": 454292,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -6100,6 +6100,36 @@
         "xlsx": {
           "name": "tl-bilang-ng-manggagamot-ng-gobyerno-ayon-sa-rehiyon_TL.xlsx",
           "size": 9428
+        }
+      }
+    },
+    {
+      "id": "tl-gastos-sa-kalusugan-at-mga-panukat-ng-kalusugan-bawat-taon",
+      "name": "Gastos sa Kalusugan at mga Panukat ng Kalusugan sa Pilipinas Bawat Taon (2000–2023)",
+      "category": "health",
+      "record_count": 24,
+      "columns": [
+        "year",
+        "health_exp_pct_gdp",
+        "health_exp_per_capita_usd",
+        "out_of_pocket_pct_health_exp",
+        "gov_health_exp_pct_gov_exp",
+        "tb_incidence_per_100k",
+        "measles_immunization_pct",
+        "dpt_immunization_pct",
+        "maternal_mortality_per_100k_births"
+      ],
+      "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=PH",
+      "updated": "2026-12",
+      "size": 11641,
+      "files": {
+        "csv": {
+          "name": "tl-gastos-sa-kalusugan-at-mga-panukat-ng-kalusugan-bawat-taon_TL.csv",
+          "size": 1638
+        },
+        "xlsx": {
+          "name": "tl-gastos-sa-kalusugan-at-mga-panukat-ng-kalusugan-bawat-taon_TL.xlsx",
+          "size": 8104
         }
       }
     },
