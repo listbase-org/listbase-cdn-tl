@@ -1,0 +1,128 @@
+{
+  "id": "tl-mga-pilipinong-boksingero",
+  "name": "Mga Pilipinong Boksingero",
+  "title": "Mga Pilipinong Boksingero",
+  "description": "Talaan ng mga Pilipinong boksingero na may artikulo sa Wikipediang Tagalog (hal. Manny Pacquiao, Flash Elorde, Nonito Donaire), kasama ang taon at lugar ng kapanganakan. Datos mula sa Wikidata (CC0).",
+  "category": "sports",
+  "source": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ11338576%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "source_url": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ11338576%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "birth_place",
+      "label": "Birth Place",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Carlos Padilla",
+      "birth_year": 1909,
+      "death_year": 1962,
+      "birth_place": "Maynila",
+      "wikidata": "Q5042463"
+    },
+    {
+      "name": "Flash Elorde",
+      "birth_year": 1935,
+      "death_year": 1985,
+      "birth_place": "Bogo",
+      "wikidata": "Q983128"
+    },
+    {
+      "name": "Rustico Torrecampo",
+      "birth_year": 1972,
+      "death_year": "",
+      "birth_place": "Dabaw",
+      "wikidata": "Q16214241"
+    },
+    {
+      "name": "Mansueto Velasco",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Bago",
+      "wikidata": "Q2660402"
+    },
+    {
+      "name": "Harry Tañamor",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Lungsod ng Zamboanga",
+      "wikidata": "Q1397754"
+    },
+    {
+      "name": "Manny Pacquiao",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "Kibawe",
+      "wikidata": "Q486359"
+    },
+    {
+      "name": "Nonito Donaire",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Talibon",
+      "wikidata": "Q731759"
+    },
+    {
+      "name": "Charly Suarez",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "Asuncion",
+      "wikidata": "Q18217943"
+    },
+    {
+      "name": "John Riel Casimero",
+      "birth_year": 1990,
+      "death_year": "",
+      "birth_place": "Ormoc",
+      "wikidata": "Q3078771"
+    },
+    {
+      "name": "Nesthy Petecio",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Santa Cruz",
+      "wikidata": "Q20745171"
+    },
+    {
+      "name": "Carlo Paalam",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Cagayan de Oro",
+      "wikidata": "Q106363572"
+    }
+  ],
+  "meta": {
+    "title": "Mga Pilipinong Boksingero - Free Download",
+    "description": "Talaan ng mga Pilipinong boksingero na may artikulo sa Wikipediang Tagalog (hal. Manny Pacquiao, Flash Elorde, Nonito Donaire), kasama ang taon at lugar ng kapanganakan. Datos mula sa Wikidata (CC0). Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Pilipinong Boksingero | ListBase",
+    "seo_description": "Download Mga Pilipinong Boksingero — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ11338576%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl"
+    ]
+  }
+}
