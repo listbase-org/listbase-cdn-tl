@@ -1,0 +1,298 @@
+{
+  "id": "tl-mga-halimbawa-ng-panlapi",
+  "name": "Mga Uri ng Panlapi sa Tagalog at mga Halimbawa",
+  "title": "Mga Uri ng Panlapi sa Tagalog at mga Halimbawa",
+  "description": "Mga halimbawa ng panlapi (unlapi, gitlapi, hulapi, kabilaan at laguhan) sa wikang Tagalog/Filipino: ang panlapi, ang salitang-ugat at ang nabuong salita. Datos mula sa Wikipediang Tagalog.",
+  "category": "language",
+  "source": "https://tl.wikipedia.org/wiki/Panlapi",
+  "source_url": "https://tl.wikipedia.org/wiki/Panlapi",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "affix_type",
+      "label": "Affix Type",
+      "type": "string"
+    },
+    {
+      "key": "affixes",
+      "label": "Affixes",
+      "type": "string"
+    },
+    {
+      "key": "root_word",
+      "label": "Root Word",
+      "type": "string"
+    },
+    {
+      "key": "derived_word",
+      "label": "Derived Word",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "affix_type": "Unlapi",
+      "affixes": "um-",
+      "root_word": "asa",
+      "derived_word": "umasa"
+    },
+    {
+      "affix_type": "Unlapi",
+      "affixes": "mag-",
+      "root_word": "aral",
+      "derived_word": "mag-aral"
+    },
+    {
+      "affix_type": "Unlapi",
+      "affixes": "mang-",
+      "root_word": "isda",
+      "derived_word": "mangisda"
+    },
+    {
+      "affix_type": "Unlapi",
+      "affixes": "ma-",
+      "root_word": "ligo",
+      "derived_word": "maligo"
+    },
+    {
+      "affix_type": "Gitlapi",
+      "affixes": "-um-",
+      "root_word": "basa",
+      "derived_word": "bumasa"
+    },
+    {
+      "affix_type": "Gitlapi",
+      "affixes": "-in-",
+      "root_word": "sulat",
+      "derived_word": "sinulat"
+    },
+    {
+      "affix_type": "Gitlapi",
+      "affixes": "-um-",
+      "root_word": "punta",
+      "derived_word": "pumunta"
+    },
+    {
+      "affix_type": "Gitlapi",
+      "affixes": "-in-",
+      "root_word": "biro",
+      "derived_word": "biniro"
+    },
+    {
+      "affix_type": "Hulapi",
+      "affixes": "-hin",
+      "root_word": "basa",
+      "derived_word": "basahin"
+    },
+    {
+      "affix_type": "Hulapi",
+      "affixes": "-an",
+      "root_word": "gupit",
+      "derived_word": "gupitan"
+    },
+    {
+      "affix_type": "Hulapi",
+      "affixes": "-in",
+      "root_word": "sulat",
+      "derived_word": "sulatin"
+    },
+    {
+      "affix_type": "Hulapi",
+      "affixes": "-han",
+      "root_word": "una",
+      "derived_word": "unahan"
+    },
+    {
+      "affix_type": "Kabilaan",
+      "affixes": "ka- + -an",
+      "root_word": "laya",
+      "derived_word": "kalayaan"
+    },
+    {
+      "affix_type": "Kabilaan",
+      "affixes": "mag- + -an",
+      "root_word": "mahal",
+      "derived_word": "magmahalan"
+    },
+    {
+      "affix_type": "Kabilaan",
+      "affixes": "pala- + -an",
+      "root_word": "baybay",
+      "derived_word": "palabaybayin"
+    },
+    {
+      "affix_type": "Kabilaan",
+      "affixes": "tala- + -an",
+      "root_word": "araw",
+      "derived_word": "talaarawan"
+    },
+    {
+      "affix_type": "Laguhan",
+      "affixes": "pag- + -um- + -an",
+      "root_word": "sikap",
+      "derived_word": "pagsumikapan"
+    },
+    {
+      "affix_type": "Laguhan",
+      "affixes": "mag- + -in- + -an",
+      "root_word": "dugo",
+      "derived_word": "magdinuguan"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "sing-",
+      "root_word": "bango",
+      "derived_word": "simbango"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "magsing-",
+      "root_word": "puti",
+      "derived_word": "magkasimputi"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "pang-",
+      "root_word": "linis",
+      "derived_word": "panlinis"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "labing-",
+      "root_word": "siyam",
+      "derived_word": "labinsiyam"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "nakapaka-",
+      "root_word": "sariwa",
+      "derived_word": "napakasariwa"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "um-",
+      "root_word": "alis",
+      "derived_word": "umalis"
+    },
+    {
+      "affix_type": "Pag-uunlapi",
+      "affixes": "taga-",
+      "root_word": "lungsod",
+      "derived_word": "tagalungsod"
+    },
+    {
+      "affix_type": "Paggigitlapi",
+      "affixes": "-in-",
+      "root_word": "sariwa",
+      "derived_word": "sinariwa"
+    },
+    {
+      "affix_type": "Paggigitlapi",
+      "affixes": "-in-",
+      "root_word": "bagoong",
+      "derived_word": "binagoong"
+    },
+    {
+      "affix_type": "Paggigitlapi",
+      "affixes": "-um-",
+      "root_word": "takbo",
+      "derived_word": "tumakbo"
+    },
+    {
+      "affix_type": "Paggigitlapi",
+      "affixes": "-um-",
+      "root_word": "ligaya",
+      "derived_word": "lumigaya"
+    },
+    {
+      "affix_type": "Paghuhulapi",
+      "affixes": "-in",
+      "root_word": "sariwa",
+      "derived_word": "sariwain"
+    },
+    {
+      "affix_type": "Paghuhulapi",
+      "affixes": "-an",
+      "root_word": "ails",
+      "derived_word": "alisan"
+    },
+    {
+      "affix_type": "Paghuhulapi",
+      "affixes": "-hin",
+      "root_word": "takbo",
+      "derived_word": "takbohin"
+    },
+    {
+      "affix_type": "Pag-uunlapi at Paghuhulapi",
+      "affixes": "ka- -an",
+      "root_word": "lagay",
+      "derived_word": "kalagayan"
+    },
+    {
+      "affix_type": "Pag-uunlapi at Paghuhulapi",
+      "affixes": "pa- -hin",
+      "root_word": "sigla",
+      "derived_word": "pasiglahin"
+    },
+    {
+      "affix_type": "Pag-uunlapi at Paghuhulapi",
+      "affixes": "ma- -an",
+      "root_word": "tanim",
+      "derived_word": "mataniman"
+    },
+    {
+      "affix_type": "Pag-uunlapi at Paggigitlapi",
+      "affixes": "mag- -um-",
+      "root_word": "sikap",
+      "derived_word": "magsumikap"
+    },
+    {
+      "affix_type": "Pag-uunlapi at Paggigitlapi",
+      "affixes": "i- -in-",
+      "root_word": "kuha",
+      "derived_word": "ikinuha"
+    },
+    {
+      "affix_type": "Paggigitlapi at Paghuhunlapi",
+      "affixes": "-in- -an",
+      "root_word": "tabas",
+      "derived_word": "tinabasan"
+    },
+    {
+      "affix_type": "Paggigitlapi at Paghuhunlapi",
+      "affixes": "-in- -an",
+      "root_word": "walis",
+      "derived_word": "winalisan"
+    },
+    {
+      "affix_type": "Pag-uunlapi, Paggigitlapi at Paghuhulapi",
+      "affixes": "pag- -um- -an",
+      "root_word": "sikap",
+      "derived_word": "pagsumikapan"
+    },
+    {
+      "affix_type": "Pag-uunlapi, Paggigitlapi at Paghuhulapi",
+      "affixes": "ipag- -um- -an",
+      "root_word": "walis",
+      "derived_word": "ipagsumigawan"
+    },
+    {
+      "affix_type": "Pag-uunlapi, Paggigitlapi at Paghuhulapi",
+      "affixes": "mag- -in- -an",
+      "root_word": "dugo",
+      "derived_word": "magdinuguan"
+    }
+  ],
+  "meta": {
+    "title": "Mga Uri ng Panlapi sa Tagalog at mga Halimbawa - Free Download",
+    "description": "Mga halimbawa ng panlapi (unlapi, gitlapi, hulapi, kabilaan at laguhan) sa wikang Tagalog/Filipino: ang panlapi, ang salitang-ugat at ang nabuong salita. Datos mula sa Wikipediang Tagalog. Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Uri ng Panlapi sa Tagalog at mga Halimbawa | ListBase",
+    "seo_description": "Download Mga Uri ng Panlapi sa Tagalog at mga Halimbawa — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Panlapi"
+    ]
+  }
+}

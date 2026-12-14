@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-10T02:43:40.208Z",
-  "total_datasets": 592,
-  "total_records": 454292,
+  "generated": "2026-12-14T02:46:02.928Z",
+  "total_datasets": 593,
+  "total_records": 454334,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -6614,6 +6614,31 @@
         "xlsx": {
           "name": "tl-etimolohiya-ng-pangalan-ng-lungsod_TL.xlsx",
           "size": 13344
+        }
+      }
+    },
+    {
+      "id": "tl-mga-halimbawa-ng-panlapi",
+      "name": "Mga Uri ng Panlapi sa Tagalog at mga Halimbawa",
+      "category": "language",
+      "record_count": 42,
+      "columns": [
+        "affix_type",
+        "affixes",
+        "root_word",
+        "derived_word"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Panlapi",
+      "updated": "2026-12",
+      "size": 7619,
+      "files": {
+        "csv": {
+          "name": "tl-mga-halimbawa-ng-panlapi_TL.csv",
+          "size": 1990
+        },
+        "xlsx": {
+          "name": "tl-mga-halimbawa-ng-panlapi_TL.xlsx",
+          "size": 8042
         }
       }
     },
