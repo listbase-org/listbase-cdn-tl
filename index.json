@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-14T02:46:30.921Z",
-  "total_datasets": 595,
-  "total_records": 454652,
+  "generated": "2026-12-14T02:46:43.393Z",
+  "total_datasets": 596,
+  "total_records": 454670,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -6689,6 +6689,29 @@
         "xlsx": {
           "name": "tl-mga-salitang-hiniram-ng-tagalog_TL.xlsx",
           "size": 32241
+        }
+      }
+    },
+    {
+      "id": "tl-mga-salitang-ingles-mula-sa-pilipinas",
+      "name": "Mga Salitang Ingles na Nagmula sa Pilipinas",
+      "category": "language",
+      "record_count": 18,
+      "columns": [
+        "english_word",
+        "meaning_origin"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_salitang_Ingles_mula_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 4760,
+      "files": {
+        "csv": {
+          "name": "tl-mga-salitang-ingles-mula-sa-pilipinas_TL.csv",
+          "size": 2009
+        },
+        "xlsx": {
+          "name": "tl-mga-salitang-ingles-mula-sa-pilipinas_TL.xlsx",
+          "size": 7834
         }
       }
     },
