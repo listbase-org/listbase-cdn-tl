@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-14T02:46:16.402Z",
-  "total_datasets": 594,
-  "total_records": 454345,
+  "generated": "2026-12-14T02:46:30.921Z",
+  "total_datasets": 595,
+  "total_records": 454652,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -7255,6 +7255,32 @@
         "xlsx": {
           "name": "tl-mga-parangal-sa-musika-ni-sarah-geronimo_TL.xlsx",
           "size": 12380
+        }
+      }
+    },
+    {
+      "id": "tl-mga-pilipinong-mang-aawit-at-musikero",
+      "name": "Mga Pilipinong Mang-aawit, Musikero at Kompositor",
+      "category": "music",
+      "record_count": 307,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "birth_place",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20%3Focc%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%20VALUES%20%3Focc%20%7Bwd%3AQ177220%20wd%3AQ488205%20wd%3AQ36834%20wd%3AQ639669%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+      "updated": "2026-12",
+      "size": 51887,
+      "files": {
+        "csv": {
+          "name": "tl-mga-pilipinong-mang-aawit-at-musikero_TL.csv",
+          "size": 14896
+        },
+        "xlsx": {
+          "name": "tl-mga-pilipinong-mang-aawit-at-musikero_TL.xlsx",
+          "size": 19815
         }
       }
     },

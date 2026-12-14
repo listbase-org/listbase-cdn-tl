@@ -1,0 +1,2200 @@
+{
+  "id": "tl-mga-pilipinong-mang-aawit-at-musikero",
+  "name": "Mga Pilipinong Mang-aawit, Musikero at Kompositor",
+  "title": "Mga Pilipinong Mang-aawit, Musikero at Kompositor",
+  "description": "Talaan ng mga Pilipinong mang-aawit, musikero, kompositor at mang-aawit-manunulat ng awit na may artikulo sa Wikipediang Tagalog, kasama ang taon ng kapanganakan, taon ng kamatayan at lugar ng kapanganakan. Datos mula sa Wikidata (CC0).",
+  "category": "music",
+  "source": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20%3Focc%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%20VALUES%20%3Focc%20%7Bwd%3AQ177220%20wd%3AQ488205%20wd%3AQ36834%20wd%3AQ639669%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "source_url": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20%3Focc%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%20VALUES%20%3Focc%20%7Bwd%3AQ177220%20wd%3AQ488205%20wd%3AQ36834%20wd%3AQ639669%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "updated": "2026-12",
+  "record_count": 307,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "birth_place",
+      "label": "Birth Place",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Julián Felipe",
+      "birth_year": 1861,
+      "death_year": 1944,
+      "birth_place": "Lungsod ng Kabite",
+      "wikidata": "Q6310270"
+    },
+    {
+      "name": "Julio Nakpil",
+      "birth_year": 1867,
+      "death_year": 1960,
+      "birth_place": "Quiapo",
+      "wikidata": "Q744714"
+    },
+    {
+      "name": "Epifanio de los Santos",
+      "birth_year": 1871,
+      "death_year": 1928,
+      "birth_place": "Malabon",
+      "wikidata": "Q1347003"
+    },
+    {
+      "name": "Hermogenes Ilagan",
+      "birth_year": 1873,
+      "death_year": 1943,
+      "birth_place": "Balagtas",
+      "wikidata": "Q5741974"
+    },
+    {
+      "name": "Francisco Santiago",
+      "birth_year": 1889,
+      "death_year": 1947,
+      "birth_place": "Santa Maria",
+      "wikidata": "Q5483929"
+    },
+    {
+      "name": "Nicanor Abelardo",
+      "birth_year": 1893,
+      "death_year": 1934,
+      "birth_place": "San Miguel",
+      "wikidata": "Q1887441"
+    },
+    {
+      "name": "Antonio Molina",
+      "birth_year": 1894,
+      "death_year": 1980,
+      "birth_place": "Quiapo",
+      "wikidata": "Q2640771"
+    },
+    {
+      "name": "Ana Dizon",
+      "birth_year": 1901,
+      "death_year": "",
+      "birth_place": "Pilipinas",
+      "wikidata": "Q5673730"
+    },
+    {
+      "name": "Ella Mae Saison",
+      "birth_year": 1901,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3550165"
+    },
+    {
+      "name": "Tats Faustino",
+      "birth_year": 1901,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q7688251"
+    },
+    {
+      "name": "Atang de la Rama",
+      "birth_year": 1902,
+      "death_year": 1991,
+      "birth_place": "",
+      "wikidata": "Q2273599"
+    },
+    {
+      "name": "Antonino Buenaventura",
+      "birth_year": 1904,
+      "death_year": 1996,
+      "birth_place": "Baliwag",
+      "wikidata": "Q601014"
+    },
+    {
+      "name": "Arturo Rutor",
+      "birth_year": 1907,
+      "death_year": 1988,
+      "birth_place": "Quiapo",
+      "wikidata": "Q4398668"
+    },
+    {
+      "name": "Kathy de la Cruz",
+      "birth_year": 1907,
+      "death_year": 2004,
+      "birth_place": "Bustos",
+      "wikidata": "Q5288151"
+    },
+    {
+      "name": "Levi Celerio",
+      "birth_year": 1910,
+      "death_year": 2002,
+      "birth_place": "Tondo",
+      "wikidata": "Q2751146"
+    },
+    {
+      "name": "Tito Arevalo",
+      "birth_year": 1911,
+      "death_year": 2000,
+      "birth_place": "Tondo",
+      "wikidata": "Q7810160"
+    },
+    {
+      "name": "Felipe Padilla de Leon",
+      "birth_year": 1912,
+      "death_year": 1992,
+      "birth_place": "Heneral Tinio",
+      "wikidata": "Q32985070"
+    },
+    {
+      "name": "Lucio San Pedro",
+      "birth_year": 1913,
+      "death_year": 2002,
+      "birth_place": "Angono",
+      "wikidata": "Q2414935"
+    },
+    {
+      "name": "Dely Atay-Atayan",
+      "birth_year": 1914,
+      "death_year": 2004,
+      "birth_place": "Tondo",
+      "wikidata": "Q3545796"
+    },
+    {
+      "name": "Jose Maceda",
+      "birth_year": 1917,
+      "death_year": 2004,
+      "birth_place": "Maynila",
+      "wikidata": "Q3549450"
+    },
+    {
+      "name": "Lucrecia Kasilag",
+      "birth_year": 1918,
+      "death_year": 2008,
+      "birth_place": "San Fernando",
+      "wikidata": "Q444743"
+    },
+    {
+      "name": "Raul Manglapus",
+      "birth_year": 1918,
+      "death_year": 1999,
+      "birth_place": "Ermita",
+      "wikidata": "Q2074330"
+    },
+    {
+      "name": "Josefino Cenizal",
+      "birth_year": 1919,
+      "death_year": 2015,
+      "birth_place": "Tanza",
+      "wikidata": "Q6280376"
+    },
+    {
+      "name": "Ruben Tagalog",
+      "birth_year": 1922,
+      "death_year": 1989,
+      "birth_place": "La Paz",
+      "wikidata": "Q7376007"
+    },
+    {
+      "name": "Eduardo Hontiveros",
+      "birth_year": 1923,
+      "death_year": 2008,
+      "birth_place": "Molo",
+      "wikidata": "Q3048348"
+    },
+    {
+      "name": "Jose Climaco",
+      "birth_year": 1924,
+      "death_year": 1985,
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q6291932"
+    },
+    {
+      "name": "Rosita de la Vega",
+      "birth_year": 1924,
+      "death_year": 2008,
+      "birth_place": "",
+      "wikidata": "Q7368983"
+    },
+    {
+      "name": "Imelda Marcos",
+      "birth_year": 1929,
+      "death_year": "",
+      "birth_place": "San Miguel",
+      "wikidata": "Q285536"
+    },
+    {
+      "name": "Armida Siguion-Reyna",
+      "birth_year": 1930,
+      "death_year": 2019,
+      "birth_place": "Malabon",
+      "wikidata": "Q3544581"
+    },
+    {
+      "name": "Elizabeth Ramsey",
+      "birth_year": 1931,
+      "death_year": 2015,
+      "birth_place": "",
+      "wikidata": "Q12963636"
+    },
+    {
+      "name": "Yoyoy Villame",
+      "birth_year": 1932,
+      "death_year": 2007,
+      "birth_place": "Calape",
+      "wikidata": "Q2007686"
+    },
+    {
+      "name": "Sylvia La Torre",
+      "birth_year": 1933,
+      "death_year": 2022,
+      "birth_place": "Maynila",
+      "wikidata": "Q3548056"
+    },
+    {
+      "name": "Bobby Gonzalez",
+      "birth_year": 1935,
+      "death_year": 2002,
+      "birth_place": "Kalakhang Maynila",
+      "wikidata": "Q61090695"
+    },
+    {
+      "name": "Ernani Cuenco",
+      "birth_year": 1936,
+      "death_year": 1998,
+      "birth_place": "Malolos",
+      "wikidata": "Q5392610"
+    },
+    {
+      "name": "Dale Adriatico",
+      "birth_year": 1937,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q20571799"
+    },
+    {
+      "name": "Carmen Camacho",
+      "birth_year": 1939,
+      "death_year": "",
+      "birth_place": "Catanduanes",
+      "wikidata": "Q3545688"
+    },
+    {
+      "name": "Cely Bautista",
+      "birth_year": 1939,
+      "death_year": 2018,
+      "birth_place": "",
+      "wikidata": "Q12962654"
+    },
+    {
+      "name": "Fernando Poe",
+      "birth_year": 1939,
+      "death_year": 2004,
+      "birth_place": "Maynila",
+      "wikidata": "Q1373770"
+    },
+    {
+      "name": "Fred Panopio",
+      "birth_year": 1939,
+      "death_year": 2010,
+      "birth_place": "Nueva Ecija",
+      "wikidata": "Q1807707"
+    },
+    {
+      "name": "Max Surban",
+      "birth_year": 1939,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q3348184"
+    },
+    {
+      "name": "Pilita Corrales",
+      "birth_year": 1939,
+      "death_year": 2025,
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q3543286"
+    },
+    {
+      "name": "Diomedes Maturan",
+      "birth_year": 1940,
+      "death_year": 2002,
+      "birth_place": "",
+      "wikidata": "Q3543969"
+    },
+    {
+      "name": "Eddie Mesa",
+      "birth_year": 1940,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q15989314"
+    },
+    {
+      "name": "Francisco Feliciano",
+      "birth_year": 1941,
+      "death_year": 2014,
+      "birth_place": "Morong",
+      "wikidata": "Q17279296"
+    },
+    {
+      "name": "Ramon Santos",
+      "birth_year": 1941,
+      "death_year": "",
+      "birth_place": "Pasig",
+      "wikidata": "Q17402730"
+    },
+    {
+      "name": "Eddie Gil",
+      "birth_year": 1944,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q1291096"
+    },
+    {
+      "name": "Eddie Peregrina",
+      "birth_year": 1944,
+      "death_year": 1977,
+      "birth_place": "Maynila",
+      "wikidata": "Q5336400"
+    },
+    {
+      "name": "José Mari Chan",
+      "birth_year": 1945,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q387710"
+    },
+    {
+      "name": "Joey de Leon",
+      "birth_year": 1946,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3547095"
+    },
+    {
+      "name": "Victor Wood",
+      "birth_year": 1946,
+      "death_year": 2021,
+      "birth_place": "Buhi",
+      "wikidata": "Q3551677"
+    },
+    {
+      "name": "Danny Javier",
+      "birth_year": 1947,
+      "death_year": 2022,
+      "birth_place": "Abuyog",
+      "wikidata": "Q5220489"
+    },
+    {
+      "name": "Pepe Smith",
+      "birth_year": 1947,
+      "death_year": 2019,
+      "birth_place": "Clark Air Base",
+      "wikidata": "Q7166237"
+    },
+    {
+      "name": "Amapola Cabase",
+      "birth_year": 1948,
+      "death_year": "",
+      "birth_place": "Sibonga",
+      "wikidata": "Q8197051"
+    },
+    {
+      "name": "Didith Reyes",
+      "birth_year": 1948,
+      "death_year": 2008,
+      "birth_place": "Maynila",
+      "wikidata": "Q3546123"
+    },
+    {
+      "name": "Helen Gamboa",
+      "birth_year": 1948,
+      "death_year": "",
+      "birth_place": "Pampanga",
+      "wikidata": "Q10971495"
+    },
+    {
+      "name": "Vicente Sotto III",
+      "birth_year": 1948,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q983315"
+    },
+    {
+      "name": "Wally Gonzalez",
+      "birth_year": 1949,
+      "death_year": 2021,
+      "birth_place": "Sampaloc",
+      "wikidata": "Q7963370"
+    },
+    {
+      "name": "Celeste Legaspi",
+      "birth_year": 1950,
+      "death_year": "",
+      "birth_place": "Lungsod ng Kabite",
+      "wikidata": "Q5057860"
+    },
+    {
+      "name": "Basil Valdez",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3544192"
+    },
+    {
+      "name": "Boboy Garovillo",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "Dipolog",
+      "wikidata": "Q3546106"
+    },
+    {
+      "name": "Coritha",
+      "birth_year": 1951,
+      "death_year": 2024,
+      "birth_place": "",
+      "wikidata": "Q130572585"
+    },
+    {
+      "name": "Jim Paredes",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q6197366"
+    },
+    {
+      "name": "Lolita Carbon",
+      "birth_year": 1952,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q11689432"
+    },
+    {
+      "name": "Perla Adea",
+      "birth_year": 1952,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q2840999"
+    },
+    {
+      "name": "Rey Malonzo",
+      "birth_year": 1952,
+      "death_year": "",
+      "birth_place": "Kalookan",
+      "wikidata": "Q7319419"
+    },
+    {
+      "name": "Tirso Cruz III",
+      "birth_year": 1952,
+      "death_year": "",
+      "birth_place": "Sampaloc",
+      "wikidata": "Q3543348"
+    },
+    {
+      "name": "Freddie Aguilar",
+      "birth_year": 1953,
+      "death_year": 2025,
+      "birth_place": "",
+      "wikidata": "Q983329"
+    },
+    {
+      "name": "Nora Aunor",
+      "birth_year": 1953,
+      "death_year": 2025,
+      "birth_place": "Iriga",
+      "wikidata": "Q938423"
+    },
+    {
+      "name": "Rico J. Puno",
+      "birth_year": 1953,
+      "death_year": 2018,
+      "birth_place": "Maynila",
+      "wikidata": "Q3543976"
+    },
+    {
+      "name": "Bing Rodrigo",
+      "birth_year": 1954,
+      "death_year": 2001,
+      "birth_place": "",
+      "wikidata": "Q12962194"
+    },
+    {
+      "name": "Edgar Mortiz",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q5337387"
+    },
+    {
+      "name": "Hajji Alejandro",
+      "birth_year": 1954,
+      "death_year": 2025,
+      "birth_place": "Maynila",
+      "wikidata": "Q1814728"
+    },
+    {
+      "name": "Nanette Inventor",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q10955143"
+    },
+    {
+      "name": "Ryan Cayabyab",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Santa Cruz",
+      "wikidata": "Q7383955"
+    },
+    {
+      "name": "Susan Fuentes",
+      "birth_year": 1954,
+      "death_year": 2013,
+      "birth_place": "Butuan",
+      "wikidata": "Q14964607"
+    },
+    {
+      "name": "Vic Sotto",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543507"
+    },
+    {
+      "name": "Kuh Ledesma",
+      "birth_year": 1955,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q2591143"
+    },
+    {
+      "name": "Carla Martinez",
+      "birth_year": 1956,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q20585161"
+    },
+    {
+      "name": "Imelda Papin",
+      "birth_year": 1956,
+      "death_year": "",
+      "birth_place": "Presentacion",
+      "wikidata": "Q5391271"
+    },
+    {
+      "name": "Joey Marquez",
+      "birth_year": 1957,
+      "death_year": "",
+      "birth_place": "Mabalacat",
+      "wikidata": "Q3543971"
+    },
+    {
+      "name": "Boy Mondragon",
+      "birth_year": 1958,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3544571"
+    },
+    {
+      "name": "Claire de la Fuente",
+      "birth_year": 1958,
+      "death_year": 2021,
+      "birth_place": "Maynila",
+      "wikidata": "Q5125366"
+    },
+    {
+      "name": "Danny Tan",
+      "birth_year": 1959,
+      "death_year": "",
+      "birth_place": "Jolo",
+      "wikidata": "Q20590892"
+    },
+    {
+      "name": "Joy Viado",
+      "birth_year": 1959,
+      "death_year": 2016,
+      "birth_place": "Maynila",
+      "wikidata": "Q20581370"
+    },
+    {
+      "name": "Gary Granada",
+      "birth_year": 1960,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q12964173"
+    },
+    {
+      "name": "Randy Santiago",
+      "birth_year": 1960,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3544520"
+    },
+    {
+      "name": "April Boy Regino",
+      "birth_year": 1961,
+      "death_year": 2020,
+      "birth_place": "Marikina",
+      "wikidata": "Q3544142"
+    },
+    {
+      "name": "Arnold Zamora",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q8204773"
+    },
+    {
+      "name": "Cecile Licad",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q2046564"
+    },
+    {
+      "name": "Dulce",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q55610086"
+    },
+    {
+      "name": "Cesar Montano",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "Santa Ana",
+      "wikidata": "Q961732"
+    },
+    {
+      "name": "Dina Bonnevie",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3546077"
+    },
+    {
+      "name": "Keno",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q5931957"
+    },
+    {
+      "name": "Lou Diamond Phillips",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "Zambales",
+      "wikidata": "Q319725"
+    },
+    {
+      "name": "Martin Nievera",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543672"
+    },
+    {
+      "name": "Cherie Gil",
+      "birth_year": 1963,
+      "death_year": 2022,
+      "birth_place": "Maynila",
+      "wikidata": "Q14252005"
+    },
+    {
+      "name": "Danny Sillada",
+      "birth_year": 1963,
+      "death_year": "",
+      "birth_place": "Cateel",
+      "wikidata": "Q5220828"
+    },
+    {
+      "name": "Ai-Ai de las Alas",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "San Luis",
+      "wikidata": "Q3548086"
+    },
+    {
+      "name": "Francis Magalona",
+      "birth_year": 1964,
+      "death_year": 2009,
+      "birth_place": "Maynila",
+      "wikidata": "Q2483200"
+    },
+    {
+      "name": "Gabby Concepcion",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "Marikina",
+      "wikidata": "Q3093503"
+    },
+    {
+      "name": "Gary Valenciano",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3550458"
+    },
+    {
+      "name": "Jackie Lou Blanco",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q6116483"
+    },
+    {
+      "name": "Zsa Zsa Padilla",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3546694"
+    },
+    {
+      "name": "Maricel Soriano",
+      "birth_year": 1965,
+      "death_year": "",
+      "birth_place": "Pasay",
+      "wikidata": "Q3291420"
+    },
+    {
+      "name": "Agot Isidro",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Marikina",
+      "wikidata": "Q3545301"
+    },
+    {
+      "name": "Ariel Rivera",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q2884878"
+    },
+    {
+      "name": "Pinky Amador",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3545690"
+    },
+    {
+      "name": "Pops Fernandez",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3543396"
+    },
+    {
+      "name": "Ruby Rodriguez",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q4995475"
+    },
+    {
+      "name": "Sharon Cuneta",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q466942"
+    },
+    {
+      "name": "Timmy Cruz",
+      "birth_year": 1966,
+      "death_year": "",
+      "birth_place": "Nevada",
+      "wikidata": "Q7806820"
+    },
+    {
+      "name": "Andrew E.",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3545514"
+    },
+    {
+      "name": "Joey Benin",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q6214283"
+    },
+    {
+      "name": "Ogie Alcasid",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "Calamba",
+      "wikidata": "Q3545226"
+    },
+    {
+      "name": "Roel Cortez",
+      "birth_year": 1967,
+      "death_year": 2015,
+      "birth_place": "Meycauayan",
+      "wikidata": "Q19886760"
+    },
+    {
+      "name": "Rose Fostanes",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "Taguig",
+      "wikidata": "Q15627968"
+    },
+    {
+      "name": "Wency Cornejo",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q6166800"
+    },
+    {
+      "name": "Bayang Barrios",
+      "birth_year": 1968,
+      "death_year": "",
+      "birth_place": "Bunawan",
+      "wikidata": "Q2070326"
+    },
+    {
+      "name": "Dingdong Avanzado",
+      "birth_year": 1968,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q5278183"
+    },
+    {
+      "name": "Julie Vega",
+      "birth_year": 1968,
+      "death_year": 1985,
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3544168"
+    },
+    {
+      "name": "Bayani Agbayani",
+      "birth_year": 1969,
+      "death_year": "",
+      "birth_place": "Silang",
+      "wikidata": "Q3545086"
+    },
+    {
+      "name": "Janno Gibbs",
+      "birth_year": 1969,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3549158"
+    },
+    {
+      "name": "Michael V.",
+      "birth_year": 1969,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3547129"
+    },
+    {
+      "name": "Blakdyak",
+      "birth_year": 1970,
+      "death_year": 2016,
+      "birth_place": "Olongapo",
+      "wikidata": "Q5729695"
+    },
+    {
+      "name": "Gretchen Barretto",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5607686"
+    },
+    {
+      "name": "Jaya",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q1814675"
+    },
+    {
+      "name": "Monique Wilson",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q22981136"
+    },
+    {
+      "name": "Regine Velasquez",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "Balagtas",
+      "wikidata": "Q446854"
+    },
+    {
+      "name": "Buddy Zabala",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Lungsod ng Zamboanga",
+      "wikidata": "Q3544547"
+    },
+    {
+      "name": "Cynthia Alexander",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Pilipinas",
+      "wikidata": "Q5200012"
+    },
+    {
+      "name": "Dong Abay",
+      "birth_year": 1971,
+      "death_year": 2026,
+      "birth_place": "Maynila",
+      "wikidata": "Q3546717"
+    },
+    {
+      "name": "Kristina Paner",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3546100"
+    },
+    {
+      "name": "Lea Salonga",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q294144"
+    },
+    {
+      "name": "Marcus Adoro",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Pangasinan",
+      "wikidata": "Q3545252"
+    },
+    {
+      "name": "Raimund Marasigan",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Candelaria",
+      "wikidata": "Q1650129"
+    },
+    {
+      "name": "Manilyn Reynes",
+      "birth_year": 1972,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q3546134"
+    },
+    {
+      "name": "Diether Ocampo",
+      "birth_year": 1973,
+      "death_year": "",
+      "birth_place": "Bacoor",
+      "wikidata": "Q129159"
+    },
+    {
+      "name": "Keempee de Leon",
+      "birth_year": 1973,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3549860"
+    },
+    {
+      "name": "Rico Blanco",
+      "birth_year": 1973,
+      "death_year": "",
+      "birth_place": "Ermita",
+      "wikidata": "Q7332251"
+    },
+    {
+      "name": "Jane Oineza",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Pasig",
+      "wikidata": "Q6152602"
+    },
+    {
+      "name": "Rachel Alejandro",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q1814719"
+    },
+    {
+      "name": "Sheryl Cruz",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3545318"
+    },
+    {
+      "name": "apl.de.ap",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Angeles",
+      "wikidata": "Q293590"
+    },
+    {
+      "name": "Carla Guevara Laforteza",
+      "birth_year": 1975,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q107089909"
+    },
+    {
+      "name": "K Brosas",
+      "birth_year": 1975,
+      "death_year": "",
+      "birth_place": "Samar",
+      "wikidata": "Q3550451"
+    },
+    {
+      "name": "Vina Morales",
+      "birth_year": 1975,
+      "death_year": "",
+      "birth_place": "Bogo",
+      "wikidata": "Q3544809"
+    },
+    {
+      "name": "Bernadette Sembrano",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Abenida Taft",
+      "wikidata": "Q4892816"
+    },
+    {
+      "name": "Chito Miranda",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5102264"
+    },
+    {
+      "name": "Clem Castro",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Baliwag",
+      "wikidata": "Q5131496"
+    },
+    {
+      "name": "Geneva Cruz",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3545807"
+    },
+    {
+      "name": "Isabel Granada",
+      "birth_year": 1976,
+      "death_year": 2017,
+      "birth_place": "Maynila",
+      "wikidata": "Q3545304"
+    },
+    {
+      "name": "Roselle Nava",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q15279156"
+    },
+    {
+      "name": "Vice Ganda",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Tondo",
+      "wikidata": "Q7925032"
+    },
+    {
+      "name": "Anna Fegi",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Toledo",
+      "wikidata": "Q4766997"
+    },
+    {
+      "name": "Barbie Almalbis",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Lungsod Roxas",
+      "wikidata": "Q3544182"
+    },
+    {
+      "name": "Bituin Escalante",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q4919159"
+    },
+    {
+      "name": "Donna Cruz",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q298272"
+    },
+    {
+      "name": "Gladys Guevarra",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Olongapo",
+      "wikidata": "Q3549182"
+    },
+    {
+      "name": "Gloc-9",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Binangonan",
+      "wikidata": "Q3545248"
+    },
+    {
+      "name": "Mcoy Fundales",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Baliwag",
+      "wikidata": "Q6802823"
+    },
+    {
+      "name": "Piolo Pascual",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q1956929"
+    },
+    {
+      "name": "Vhong Navarro",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3544156"
+    },
+    {
+      "name": "Jamir Garcia",
+      "birth_year": 1978,
+      "death_year": 2020,
+      "birth_place": "Pampanga",
+      "wikidata": "Q5487861"
+    },
+    {
+      "name": "Joey Paras",
+      "birth_year": 1978,
+      "death_year": 2023,
+      "birth_place": "Maynila",
+      "wikidata": "Q22279569"
+    },
+    {
+      "name": "Judy Ann Santos",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q1928501"
+    },
+    {
+      "name": "Julia Clarete",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3549149"
+    },
+    {
+      "name": "Manny Pacquiao",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "Kibawe",
+      "wikidata": "Q486359"
+    },
+    {
+      "name": "Nyoy Volante",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q12968778"
+    },
+    {
+      "name": "Ara Mina",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q2552647"
+    },
+    {
+      "name": "Carlos Agassi",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3546128"
+    },
+    {
+      "name": "Jericho Rosales",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3550224"
+    },
+    {
+      "name": "Jugs Jugueta",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "Pilipinas",
+      "wikidata": "Q104477157"
+    },
+    {
+      "name": "Sheryn Regis",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "Carcar",
+      "wikidata": "Q3543518"
+    },
+    {
+      "name": "Antoinette Taus",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "Angeles",
+      "wikidata": "Q16221637"
+    },
+    {
+      "name": "Ciara Sotto",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3543965"
+    },
+    {
+      "name": "Jed Madela",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "Lungsod ng Iloilo",
+      "wikidata": "Q3545691"
+    },
+    {
+      "name": "Kitchie Nadal",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3546083"
+    },
+    {
+      "name": "Mau Marcelo",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3543353"
+    },
+    {
+      "name": "Angelika dela Cruz",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q4762719"
+    },
+    {
+      "name": "Christian Bautista",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3545571"
+    },
+    {
+      "name": "Coco Martin",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q5139743"
+    },
+    {
+      "name": "Dennis Trillo",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3543342"
+    },
+    {
+      "name": "Gian Magdangal",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3548044"
+    },
+    {
+      "name": "Jay-R",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Glendale",
+      "wikidata": "Q5880829"
+    },
+    {
+      "name": "Karylle Padilla",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543667"
+    },
+    {
+      "name": "Kyla",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Tondo",
+      "wikidata": "Q153234"
+    },
+    {
+      "name": "Nancy Castiglione",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Winnipeg",
+      "wikidata": "Q6962595"
+    },
+    {
+      "name": "Rica Peralejo",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3543475"
+    },
+    {
+      "name": "Billy Crawford",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q863061"
+    },
+    {
+      "name": "Champ Lui Pio",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3550456"
+    },
+    {
+      "name": "Kris Lawrence",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Los Angeles",
+      "wikidata": "Q6437231"
+    },
+    {
+      "name": "Mocha Uson",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Pangasinan",
+      "wikidata": "Q6019937"
+    },
+    {
+      "name": "Rochelle Pangilinan",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "Malabon",
+      "wikidata": "Q536716"
+    },
+    {
+      "name": "Ice Seguerra",
+      "birth_year": 1983,
+      "death_year": "",
+      "birth_place": "Calauag",
+      "wikidata": "Q3543670"
+    },
+    {
+      "name": "Mark Bautista",
+      "birth_year": 1983,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3546663"
+    },
+    {
+      "name": "Alessandra De Rossi",
+      "birth_year": 1984,
+      "death_year": "",
+      "birth_place": "Londres",
+      "wikidata": "Q3545078"
+    },
+    {
+      "name": "Toni Gonzaga",
+      "birth_year": 1984,
+      "death_year": "",
+      "birth_place": "Taytay",
+      "wikidata": "Q3544566"
+    },
+    {
+      "name": "Aicelle Santos",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543389"
+    },
+    {
+      "name": "Alex Castro",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Marilao",
+      "wikidata": "Q4716800"
+    },
+    {
+      "name": "Anne Curtis",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3550254"
+    },
+    {
+      "name": "Carlo Aquino",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3544160"
+    },
+    {
+      "name": "Chad Peralta",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Sydney",
+      "wikidata": "Q2947457"
+    },
+    {
+      "name": "Heart Evangelista",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q2289801"
+    },
+    {
+      "name": "KC Concepcion",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5957447"
+    },
+    {
+      "name": "Lolito Go",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q131412671"
+    },
+    {
+      "name": "Rainier Castillo",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3545313"
+    },
+    {
+      "name": "Solenn Heussaff",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3547075"
+    },
+    {
+      "name": "Vincent Bueno",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Viena",
+      "wikidata": "Q700468"
+    },
+    {
+      "name": "Davey Langit",
+      "birth_year": 1986,
+      "death_year": 2025,
+      "birth_place": "",
+      "wikidata": "Q12963250"
+    },
+    {
+      "name": "Denise Laurel",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3545239"
+    },
+    {
+      "name": "Dion Ignacio",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "Siniloan",
+      "wikidata": "Q5279281"
+    },
+    {
+      "name": "Gretchen Espina",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3546671"
+    },
+    {
+      "name": "Karel Marquez",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5958107"
+    },
+    {
+      "name": "Panky Trinidad",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q2891266"
+    },
+    {
+      "name": "Rachelle Ann Go",
+      "birth_year": 1986,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543600"
+    },
+    {
+      "name": "Bea Alonzo",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Cainta",
+      "wikidata": "Q3550240"
+    },
+    {
+      "name": "Jay-R Siaboc",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3548979"
+    },
+    {
+      "name": "Jennylyn Mercado",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Las Piñas",
+      "wikidata": "Q3543506"
+    },
+    {
+      "name": "Kean Cipriano",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Pasig",
+      "wikidata": "Q6382146"
+    },
+    {
+      "name": "Markki Stroem",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Pilipinas",
+      "wikidata": "Q16226605"
+    },
+    {
+      "name": "Nikki Gil",
+      "birth_year": 1987,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3546749"
+    },
+    {
+      "name": "Bryan Termulo",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "Bocaue",
+      "wikidata": "Q4980414"
+    },
+    {
+      "name": "Enchong Dee",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q5375430"
+    },
+    {
+      "name": "Glaiza de Castro",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3543494"
+    },
+    {
+      "name": "JM De Guzman",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5795540"
+    },
+    {
+      "name": "Sarah Geronimo",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "Sampaloc",
+      "wikidata": "Q2333745"
+    },
+    {
+      "name": "Yeng Constantino",
+      "birth_year": 1988,
+      "death_year": "",
+      "birth_place": "Rodriguez",
+      "wikidata": "Q3543666"
+    },
+    {
+      "name": "Arci Muñoz",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q4787385"
+    },
+    {
+      "name": "Jonalyn Viray",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "Pio Duran",
+      "wikidata": "Q3543544"
+    },
+    {
+      "name": "Lovi Poe",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q3358903"
+    },
+    {
+      "name": "Xian Lim",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q2999265"
+    },
+    {
+      "name": "Yasmien Kurdi",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "San Juan",
+      "wikidata": "Q3548761"
+    },
+    {
+      "name": "Aljur Abrenica",
+      "birth_year": 1990,
+      "death_year": "",
+      "birth_place": "Angeles",
+      "wikidata": "Q954424"
+    },
+    {
+      "name": "Kim Chiu",
+      "birth_year": 1990,
+      "death_year": "",
+      "birth_place": "Tacloban",
+      "wikidata": "Q467044"
+    },
+    {
+      "name": "Matteo Guidicelli",
+      "birth_year": 1990,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q6786461"
+    },
+    {
+      "name": "Rhian Ramos",
+      "birth_year": 1990,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q3545533"
+    },
+    {
+      "name": "Klarisse de Guzman",
+      "birth_year": 1991,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q20582556"
+    },
+    {
+      "name": "Maiko Nakamura",
+      "birth_year": 1991,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3548514"
+    },
+    {
+      "name": "Vin Abrenica",
+      "birth_year": 1991,
+      "death_year": "",
+      "birth_place": "Angeles",
+      "wikidata": "Q2889673"
+    },
+    {
+      "name": "Zendee Rose Tenerefe",
+      "birth_year": 1991,
+      "death_year": "",
+      "birth_place": "Heneral Santos",
+      "wikidata": "Q2912661"
+    },
+    {
+      "name": "Alden Richards",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Santa Rosa",
+      "wikidata": "Q4713581"
+    },
+    {
+      "name": "Elmo Magalona",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5366846"
+    },
+    {
+      "name": "Enrique Gil",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q145424"
+    },
+    {
+      "name": "Jake Vargas",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Olongapo",
+      "wikidata": "Q149576"
+    },
+    {
+      "name": "Jake Zyrus",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Cabuyao",
+      "wikidata": "Q464357"
+    },
+    {
+      "name": "Jeric Gonzales",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Calamba",
+      "wikidata": "Q12965254"
+    },
+    {
+      "name": "KZ Tandingan",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Digos",
+      "wikidata": "Q5751528"
+    },
+    {
+      "name": "Sam Concepcion",
+      "birth_year": 1992,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3543715"
+    },
+    {
+      "name": "Jak Roberto",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "Nagcarlan",
+      "wikidata": "Q24961975"
+    },
+    {
+      "name": "James Reid",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "Sydney",
+      "wikidata": "Q17194316"
+    },
+    {
+      "name": "Josh Cullen Santos",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "Las Piñas",
+      "wikidata": "Q98068483"
+    },
+    {
+      "name": "Marlo Mortel",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "Muntinlupa",
+      "wikidata": "Q16211095"
+    },
+    {
+      "name": "Moira Dela Torre",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q47485620"
+    },
+    {
+      "name": "Nadine Lustre",
+      "birth_year": 1993,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q6957803"
+    },
+    {
+      "name": "Catriona Gray",
+      "birth_year": 1994,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q27107016"
+    },
+    {
+      "name": "Denise Barbacena",
+      "birth_year": 1994,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q16236026"
+    },
+    {
+      "name": "Julie Anne San Jose",
+      "birth_year": 1994,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q643195"
+    },
+    {
+      "name": "Abel Estanislao",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Marikina",
+      "wikidata": "Q16207436"
+    },
+    {
+      "name": "Daniel Padilla",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q5218378"
+    },
+    {
+      "name": "Eliza Pineda",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Pampanga",
+      "wikidata": "Q5362181"
+    },
+    {
+      "name": "Jessica Sanchez",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Chula Vista",
+      "wikidata": "Q61983"
+    },
+    {
+      "name": "Jon Gutierrez",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Muntinlupa",
+      "wikidata": "Q105803473"
+    },
+    {
+      "name": "Joyce Ching",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "San Ildefonso",
+      "wikidata": "Q6297430"
+    },
+    {
+      "name": "Karencitta",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Sydney",
+      "wikidata": "Q58864122"
+    },
+    {
+      "name": "Rita De Guzman",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q7336536"
+    },
+    {
+      "name": "Ronnie Liang",
+      "birth_year": 1995,
+      "death_year": "",
+      "birth_place": "Angeles",
+      "wikidata": "Q3549065"
+    },
+    {
+      "name": "Elisse Joson",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q26997341"
+    },
+    {
+      "name": "Kathryn Bernardo",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "Cabanatuan",
+      "wikidata": "Q3545867"
+    },
+    {
+      "name": "Khalil Joseph Ramos",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q6399727"
+    },
+    {
+      "name": "Makisig Morales",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "San Mateo",
+      "wikidata": "Q509453"
+    },
+    {
+      "name": "Morissette",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "Minglanilla",
+      "wikidata": "Q16149516"
+    },
+    {
+      "name": "Sanya Lopez",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "Malolos",
+      "wikidata": "Q24083923"
+    },
+    {
+      "name": "Sue Ramirez",
+      "birth_year": 1996,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q16239750"
+    },
+    {
+      "name": "Bea Binene",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q490842"
+    },
+    {
+      "name": "Bella Poarch",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "San Fabian",
+      "wikidata": "Q104064843"
+    },
+    {
+      "name": "Ian Pangilinan",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "Mandaluyong",
+      "wikidata": "Q115773970"
+    },
+    {
+      "name": "Julian Trono",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "Lungsod Quezon",
+      "wikidata": "Q104840258"
+    },
+    {
+      "name": "Maris Racal",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "Tagum",
+      "wikidata": "Q17386593"
+    },
+    {
+      "name": "Maymay Entrata",
+      "birth_year": 1997,
+      "death_year": "",
+      "birth_place": "Mambajao",
+      "wikidata": "Q27671269"
+    },
+    {
+      "name": "Donny Pangilinan",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q107877772"
+    },
+    {
+      "name": "Janella Salvador",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q16226196"
+    },
+    {
+      "name": "Liza Soberano",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Santa Clara",
+      "wikidata": "Q15696586"
+    },
+    {
+      "name": "Mika dela Cruz",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Tokyo",
+      "wikidata": "Q6845502"
+    },
+    {
+      "name": "Sharlene San Pedro",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Pulilan",
+      "wikidata": "Q7489890"
+    },
+    {
+      "name": "Heaven Peralejo",
+      "birth_year": 1999,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q98106253"
+    },
+    {
+      "name": "Jairus Aquino",
+      "birth_year": 1999,
+      "death_year": "",
+      "birth_place": "Kalookan",
+      "wikidata": "Q3544706"
+    },
+    {
+      "name": "Mark Anthony Carpio",
+      "birth_year": 2000,
+      "death_year": "",
+      "birth_place": "Maynila",
+      "wikidata": "Q3545605"
+    },
+    {
+      "name": "Vivoree Esclito",
+      "birth_year": 2000,
+      "death_year": "",
+      "birth_place": "Loon",
+      "wikidata": "Q85971562"
+    },
+    {
+      "name": "Aiah",
+      "birth_year": 2001,
+      "death_year": "",
+      "birth_place": "Lapu-Lapu",
+      "wikidata": "Q129164039"
+    },
+    {
+      "name": "Colet (mang-aawit)",
+      "birth_year": 2001,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q128773839"
+    },
+    {
+      "name": "Juan Karlos Labajo",
+      "birth_year": 2001,
+      "death_year": "",
+      "birth_place": "Lungsod ng Cebu",
+      "wikidata": "Q17580532"
+    },
+    {
+      "name": "Belle Mariano",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Pasig",
+      "wikidata": "Q14169699"
+    },
+    {
+      "name": "Janine Berdin",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Lapu-Lapu",
+      "wikidata": "Q28188179"
+    },
+    {
+      "name": "Ken San Jose",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Los Angeles",
+      "wikidata": "Q64745030"
+    },
+    {
+      "name": "Reiven Umali",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Carmona",
+      "wikidata": "Q110149015"
+    },
+    {
+      "name": "Seth Fedelin",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Dasmariñas",
+      "wikidata": "Q61099633"
+    },
+    {
+      "name": "Sophia Laforteza",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Lungsod ng New York",
+      "wikidata": "Q124692753"
+    },
+    {
+      "name": "Ylona Garcia",
+      "birth_year": 2002,
+      "death_year": "",
+      "birth_place": "Sydney",
+      "wikidata": "Q22002900"
+    },
+    {
+      "name": "Andrea Brillantes",
+      "birth_year": 2003,
+      "death_year": "",
+      "birth_place": "Taytay",
+      "wikidata": "Q15148101"
+    },
+    {
+      "name": "Lie Reposposa",
+      "birth_year": 2003,
+      "death_year": "",
+      "birth_place": "Tagum",
+      "wikidata": "Q106962856"
+    },
+    {
+      "name": "Stacey (mang-aawit)",
+      "birth_year": 2003,
+      "death_year": "",
+      "birth_place": "Bagabag",
+      "wikidata": "Q128185907"
+    },
+    {
+      "name": "Jhoanna",
+      "birth_year": 2004,
+      "death_year": "",
+      "birth_place": "Calamba",
+      "wikidata": "Q128123020"
+    },
+    {
+      "name": "Jona Soquite",
+      "birth_year": 2004,
+      "death_year": "",
+      "birth_place": "Dabaw",
+      "wikidata": "Q34347492"
+    },
+    {
+      "name": "Lyca Gairanod",
+      "birth_year": 2004,
+      "death_year": "",
+      "birth_place": "Tanza",
+      "wikidata": "Q17479574"
+    },
+    {
+      "name": "Sheena (mang-aawit)",
+      "birth_year": 2004,
+      "death_year": "",
+      "birth_place": "Santiago",
+      "wikidata": "Q128185867"
+    },
+    {
+      "name": "Fred Moser",
+      "birth_year": 2007,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q139795049"
+    },
+    {
+      "name": "Marcus Cabais",
+      "birth_year": 2009,
+      "death_year": "",
+      "birth_place": "Bataan",
+      "wikidata": "Q116486316"
+    }
+  ],
+  "meta": {
+    "title": "Mga Pilipinong Mang-aawit, Musikero at Kompositor - Free Download",
+    "description": "Talaan ng mga Pilipinong mang-aawit, musikero, kompositor at mang-aawit-manunulat ng awit na may artikulo sa Wikipediang Tagalog, kasama ang taon ng kapanganakan, taon ng kamatayan at lugar ng kapanganakan. Datos mula sa Wikidata (CC0). Contains 307 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Pilipinong Mang-aawit, Musikero at Kompositor | ListBase",
+    "seo_description": "Download Mga Pilipinong Mang-aawit, Musikero at Kompositor — 307 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 307 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20%3Focc%3B%20wdt%3AP27%20wd%3AQ928%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27tl%27%29%20VALUES%20%3Focc%20%7Bwd%3AQ177220%20wd%3AQ488205%20wd%3AQ36834%20wd%3AQ639669%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27tl%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Ftl.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl"
+    ]
+  }
+}
