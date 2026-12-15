@@ -1,0 +1,232 @@
+{
+  "id": "tl-mga-tawiran-sa-ilog-pasig",
+  "name": "Mga Tawiran (Tulay) sa Ilog Pasig",
+  "title": "Mga Tawiran (Tulay) sa Ilog Pasig",
+  "description": "Talaan ng mga tulay at iba pang tawiran sa Ilog Pasig mula Maynila hanggang Lawa ng Laguna, kasama ang dinadalang daan o linya, lokasyon, taon ng pagkakatayo at mga koordinado, ayon sa Wikipediang Tagalog.",
+  "category": "transport",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_tawiran_sa_Ilog_Pasig",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_tawiran_sa_Ilog_Pasig",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "lungsod",
+      "label": "Lungsod",
+      "type": "string"
+    },
+    {
+      "key": "tawiran",
+      "label": "Tawiran",
+      "type": "string"
+    },
+    {
+      "key": "nagdadala_ng",
+      "label": "Nagdadala Ng",
+      "type": "string"
+    },
+    {
+      "key": "lokasyon",
+      "label": "Lokasyon",
+      "type": "string"
+    },
+    {
+      "key": "itinayo_noong",
+      "label": "Itinayo Noong",
+      "type": "number"
+    },
+    {
+      "key": "lat",
+      "label": "Lat",
+      "type": "number"
+    },
+    {
+      "key": "lon",
+      "label": "Lon",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Roxas Tulay ng Del Pan",
+      "nagdadala_ng": "Apat na mga linya ng N120 / AH26 (Daang Bonifacio at Bulebar Mel Lopez)",
+      "lokasyon": "Port Area at Tondo",
+      "itinayo_noong": "",
+      "lat": 14.595,
+      "lon": 120.965
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Jones",
+      "nagdadala_ng": "Abenida Padre Burgos hanggang Kalye Quintin Paredes",
+      "lokasyon": "Ermita at Binondo",
+      "itinayo_noong": "1946",
+      "lat": 14.595,
+      "lon": 120.972
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng MacArthur (dating Tulay ng Santa Cruz)",
+      "nagdadala_ng": "Apat na mga linya ng N150 (Abenida Padre Burgos hanggang Kalye Ronquillo)",
+      "lokasyon": "Ermita at Santa Cruz",
+      "itinayo_noong": "",
+      "lat": 14.596,
+      "lon": 120.98
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng LRT",
+      "nagdadala_ng": "Unang Linya ng LRT (LRT-1)",
+      "lokasyon": "Ermita at Santa Cruz",
+      "itinayo_noong": "",
+      "lat": 14.596,
+      "lon": 120.98
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Quezon",
+      "nagdadala_ng": "Apat na mga linya ng N170 / AH26 sa pagitan ng Abenida Padre Burgos at Bulebar Quezon",
+      "lokasyon": "Ermita at Quiapo",
+      "itinayo_noong": "1946",
+      "lat": 14.595,
+      "lon": 120.99
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Ayala",
+      "nagdadala_ng": "Apat na mga linya ng N180 sa pagitan ng Bulebar Ayala at Kalye Pedro Casal",
+      "lokasyon": "Ermita at San Miguel",
+      "itinayo_noong": "1908",
+      "lat": 14.591,
+      "lon": 120.999
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Mabini Tulay ng Nagtahan",
+      "nagdadala_ng": "Anim na mga linya ng N140 sa pagitan ng Abenida Quirino at Abenida Lacson",
+      "lokasyon": "Paco at Santa Mesa",
+      "itinayo_noong": "1945",
+      "lat": 14.595,
+      "lon": 121.005
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Pandacan Tulay ng Padre Zamora",
+      "nagdadala_ng": "Apat na mga linya ng N141 (Daang Paco–Santa Mesa)",
+      "lokasyon": "Pandacan at Santa Mesa",
+      "itinayo_noong": "",
+      "lat": 14.594,
+      "lon": 121.012
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng PNR",
+      "nagdadala_ng": "Pambansang Daambakal ng Pilipinas (PNR South Rail)",
+      "lokasyon": "Pandacan at Santa Mesa",
+      "itinayo_noong": "",
+      "lat": 14.594,
+      "lon": 121.012
+    },
+    {
+      "lungsod": "Maynila",
+      "tawiran": "Tulay ng Lambingan",
+      "nagdadala_ng": "Daang New Panaderos",
+      "lokasyon": "Santa Ana",
+      "itinayo_noong": "",
+      "lat": 14.586,
+      "lon": 121.025
+    },
+    {
+      "lungsod": "Makati – Mandaluyong",
+      "tawiran": "Tulay ng Makati–Mandaluyong",
+      "nagdadala_ng": "Abenida Makati hanggang Kalye Coronado",
+      "lokasyon": "Poblasyon ng Makati at Barangay Hulo",
+      "itinayo_noong": "",
+      "lat": 14.569,
+      "lon": 121.03
+    },
+    {
+      "lungsod": "Makati – Mandaluyong",
+      "tawiran": "Tulay ng Estrella–Pantaleon Tulay ng Rockwell",
+      "nagdadala_ng": "Kalye Estrella hanggang Kalye Pantaleon",
+      "lokasyon": "Poblasyon ng Makati at Barangay Hulo",
+      "itinayo_noong": "2011",
+      "lat": 14.567,
+      "lon": 121.037
+    },
+    {
+      "lungsod": "Makati – Mandaluyong",
+      "tawiran": "Tulay ng Guadalupe",
+      "nagdadala_ng": "Sampung mga linya ng N1 / AH26 (EDSA)",
+      "lokasyon": "Guadalupe Nuevo/Viejo at Barangka Ilaya",
+      "itinayo_noong": "",
+      "lat": 14.568,
+      "lon": 121.045
+    },
+    {
+      "lungsod": "Makati – Mandaluyong",
+      "tawiran": "Tulay ng MRT",
+      "nagdadala_ng": "Ikatlong Linya ng MRT (MRT-3)",
+      "lokasyon": "Guadalupe Nuevo/Viejo at Barangka Ilaya",
+      "itinayo_noong": "",
+      "lat": 14.568,
+      "lon": 121.045
+    },
+    {
+      "lungsod": "Makati – Pasig",
+      "tawiran": "Tulay ng Bagong Ilog Tulay ng C-5",
+      "nagdadala_ng": "C-5 at N11 sa pagitan ng Abenida Carlos Garcia at Abenida Eulogio Rodriguez Jr.",
+      "lokasyon": "West Rembo at Bagong Ilog",
+      "itinayo_noong": "",
+      "lat": 14.56,
+      "lon": 121.066
+    },
+    {
+      "lungsod": "Pasig",
+      "tawiran": "Tulay ng Kaunlaran",
+      "nagdadala_ng": "Kalye F. Flores hanggang Kalye Graciano Lopez Jaena",
+      "lokasyon": "Buting at Sumilang",
+      "itinayo_noong": "2015",
+      "lat": 14.553,
+      "lon": 121.076
+    },
+    {
+      "lungsod": "Pasig",
+      "tawiran": "Tulay ng Bambang",
+      "nagdadala_ng": "Kalye R. Jabson hanggang Kalye Antonio Luna",
+      "lokasyon": "San Joaquin at Bambang",
+      "itinayo_noong": "",
+      "lat": 14.553,
+      "lon": 121.076
+    },
+    {
+      "lungsod": "Pasig",
+      "tawiran": "Tulay ng Arsenio Jimenez Tulay ng Kalawaan",
+      "nagdadala_ng": "Kalye M. Jimenez",
+      "lokasyon": "Kalawaan at Bambang",
+      "itinayo_noong": "",
+      "lat": 14.554,
+      "lon": 121.081
+    },
+    {
+      "lungsod": "Taguig – Pasig",
+      "tawiran": "Tulay ng Napindan",
+      "nagdadala_ng": "C-6",
+      "lokasyon": "Napindan at Pinagbuhatan",
+      "itinayo_noong": "",
+      "lat": 14.535,
+      "lon": 121.095
+    }
+  ],
+  "meta": {
+    "title": "Mga Tawiran (Tulay) sa Ilog Pasig - Free Download",
+    "description": "Talaan ng mga tulay at iba pang tawiran sa Ilog Pasig mula Maynila hanggang Lawa ng Laguna, kasama ang dinadalang daan o linya, lokasyon, taon ng pagkakatayo at mga koordinado, ayon sa Wikipediang Tagalog. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Tawiran (Tulay) sa Ilog Pasig | ListBase",
+    "seo_description": "Download Mga Tawiran (Tulay) sa Ilog Pasig — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_tawiran_sa_Ilog_Pasig"
+    ]
+  }
+}

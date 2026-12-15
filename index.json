@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-14T02:46:43.393Z",
-  "total_datasets": 596,
-  "total_records": 454670,
+  "generated": "2026-12-15T02:30:56.422Z",
+  "total_datasets": 597,
+  "total_records": 454689,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 31
+      "dataset_count": 32
     },
     {
       "id": "units",
@@ -17741,6 +17741,34 @@
         "xlsx": {
           "name": "tl-mga-mabilisang-daanan_TL.xlsx",
           "size": 8639
+        }
+      }
+    },
+    {
+      "id": "tl-mga-tawiran-sa-ilog-pasig",
+      "name": "Mga Tawiran (Tulay) sa Ilog Pasig",
+      "category": "transport",
+      "record_count": 19,
+      "columns": [
+        "lungsod",
+        "tawiran",
+        "nagdadala_ng",
+        "lokasyon",
+        "itinayo_noong",
+        "lat",
+        "lon"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_tawiran_sa_Ilog_Pasig",
+      "updated": "2026-12",
+      "size": 7341,
+      "files": {
+        "csv": {
+          "name": "tl-mga-tawiran-sa-ilog-pasig_TL.csv",
+          "size": 2761
+        },
+        "xlsx": {
+          "name": "tl-mga-tawiran-sa-ilog-pasig_TL.xlsx",
+          "size": 8257
         }
       }
     },
