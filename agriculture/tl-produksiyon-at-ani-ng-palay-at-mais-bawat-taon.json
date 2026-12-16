@@ -1,0 +1,568 @@
+{
+  "id": "tl-produksiyon-at-ani-ng-palay-at-mais-bawat-taon",
+  "name": "Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024)",
+  "title": "Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024)",
+  "description": "Taunang produksiyon (tonelada) at ani bawat ektarya ng palay at mais, at karaniwang ani ng mga butil sa Pilipinas mula 1961. Datos ng FAO sa pamamagitan ng Our World in Data.",
+  "category": "agriculture",
+  "source": "https://ourworldindata.org/grapher/rice-production",
+  "source_url": "https://ourworldindata.org/grapher/rice-production",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "rice_production_t",
+      "label": "Rice Production T",
+      "type": "number"
+    },
+    {
+      "key": "rice_yield_t_per_ha",
+      "label": "Rice Yield T Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "maize_production_t",
+      "label": "Maize Production T",
+      "type": "number"
+    },
+    {
+      "key": "maize_yield_t_per_ha",
+      "label": "Maize Yield T Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "cereal_yield_t_per_ha",
+      "label": "Cereal Yield T Per Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1961,
+      "rice_production_t": 3910100,
+      "rice_yield_t_per_ha": 1.2299,
+      "maize_production_t": 1266270,
+      "maize_yield_t_per_ha": 0.628,
+      "cereal_yield_t_per_ha": 0.9963
+    },
+    {
+      "year": 1962,
+      "rice_production_t": 3966980,
+      "rice_yield_t_per_ha": 1.2548,
+      "maize_production_t": 1272900,
+      "maize_yield_t_per_ha": 0.6529,
+      "cereal_yield_t_per_ha": 1.0253
+    },
+    {
+      "year": 1963,
+      "rice_production_t": 3842860,
+      "rice_yield_t_per_ha": 1.2447,
+      "maize_production_t": 1292710,
+      "maize_yield_t_per_ha": 0.6812,
+      "cereal_yield_t_per_ha": 1.0302
+    },
+    {
+      "year": 1964,
+      "rice_production_t": 3992400,
+      "rice_yield_t_per_ha": 1.2478,
+      "maize_production_t": 1312680,
+      "maize_yield_t_per_ha": 0.6827,
+      "cereal_yield_t_per_ha": 1.0357
+    },
+    {
+      "year": 1965,
+      "rice_production_t": 4072636,
+      "rice_yield_t_per_ha": 1.3099,
+      "maize_production_t": 1379828,
+      "maize_yield_t_per_ha": 0.6552,
+      "cereal_yield_t_per_ha": 1.0455
+    },
+    {
+      "year": 1966,
+      "rice_production_t": 4094020,
+      "rice_yield_t_per_ha": 1.3223,
+      "maize_production_t": 1489952,
+      "maize_yield_t_per_ha": 0.6905,
+      "cereal_yield_t_per_ha": 1.0628
+    },
+    {
+      "year": 1967,
+      "rice_production_t": 4560700,
+      "rice_yield_t_per_ha": 1.3804,
+      "maize_production_t": 1619153,
+      "maize_yield_t_per_ha": 0.7203,
+      "cereal_yield_t_per_ha": 1.1131
+    },
+    {
+      "year": 1968,
+      "rice_production_t": 4444656,
+      "rice_yield_t_per_ha": 1.3339,
+      "maize_production_t": 1732800,
+      "maize_yield_t_per_ha": 0.7681,
+      "cereal_yield_t_per_ha": 1.1054
+    },
+    {
+      "year": 1969,
+      "rice_production_t": 5464075,
+      "rice_yield_t_per_ha": 1.7098,
+      "maize_production_t": 2008200,
+      "maize_yield_t_per_ha": 0.83,
+      "cereal_yield_t_per_ha": 1.3307
+    },
+    {
+      "year": 1970,
+      "rice_production_t": 5578405,
+      "rice_yield_t_per_ha": 1.746,
+      "maize_production_t": 2011810,
+      "maize_yield_t_per_ha": 0.8287,
+      "cereal_yield_t_per_ha": 1.3503
+    },
+    {
+      "year": 1971,
+      "rice_production_t": 5324875,
+      "rice_yield_t_per_ha": 1.598,
+      "maize_production_t": 2024220,
+      "maize_yield_t_per_ha": 0.8248,
+      "cereal_yield_t_per_ha": 1.2722
+    },
+    {
+      "year": 1972,
+      "rice_production_t": 4609505,
+      "rice_yield_t_per_ha": 1.4431,
+      "maize_production_t": 1842820,
+      "maize_yield_t_per_ha": 0.784,
+      "cereal_yield_t_per_ha": 1.1639
+    },
+    {
+      "year": 1973,
+      "rice_production_t": 5158898,
+      "rice_yield_t_per_ha": 1.4624,
+      "maize_production_t": 2257535,
+      "maize_yield_t_per_ha": 0.828,
+      "cereal_yield_t_per_ha": 1.186
+    },
+    {
+      "year": 1974,
+      "rice_production_t": 5615265,
+      "rice_yield_t_per_ha": 1.5458,
+      "maize_production_t": 2513865,
+      "maize_yield_t_per_ha": 0.8352,
+      "cereal_yield_t_per_ha": 1.2247
+    },
+    {
+      "year": 1975,
+      "rice_production_t": 6112039,
+      "rice_yield_t_per_ha": 1.6636,
+      "maize_production_t": 2717320,
+      "maize_yield_t_per_ha": 0.851,
+      "cereal_yield_t_per_ha": 1.2863
+    },
+    {
+      "year": 1976,
+      "rice_production_t": 6542610,
+      "rice_yield_t_per_ha": 1.7967,
+      "maize_production_t": 2774770,
+      "maize_yield_t_per_ha": 0.8557,
+      "cereal_yield_t_per_ha": 1.3538
+    },
+    {
+      "year": 1977,
+      "rice_production_t": 7254390,
+      "rice_yield_t_per_ha": 2.0142,
+      "maize_production_t": 2796085,
+      "maize_yield_t_per_ha": 0.8854,
+      "cereal_yield_t_per_ha": 1.4881
+    },
+    {
+      "year": 1978,
+      "rice_production_t": 7211620,
+      "rice_yield_t_per_ha": 2.0253,
+      "maize_production_t": 3065255,
+      "maize_yield_t_per_ha": 0.9425,
+      "cereal_yield_t_per_ha": 1.5099
+    },
+    {
+      "year": 1979,
+      "rice_production_t": 7684795,
+      "rice_yield_t_per_ha": 2.1131,
+      "maize_production_t": 3122790,
+      "maize_yield_t_per_ha": 0.9755,
+      "cereal_yield_t_per_ha": 1.5813
+    },
+    {
+      "year": 1980,
+      "rice_production_t": 7646490,
+      "rice_yield_t_per_ha": 2.2105,
+      "maize_production_t": 3109685,
+      "maize_yield_t_per_ha": 0.9602,
+      "cereal_yield_t_per_ha": 1.6064
+    },
+    {
+      "year": 1981,
+      "rice_production_t": 7910735,
+      "rice_yield_t_per_ha": 2.2977,
+      "maize_production_t": 3290175,
+      "maize_yield_t_per_ha": 0.979,
+      "cereal_yield_t_per_ha": 1.6466
+    },
+    {
+      "year": 1982,
+      "rice_production_t": 8533730,
+      "rice_yield_t_per_ha": 2.6342,
+      "maize_production_t": 3125885,
+      "maize_yield_t_per_ha": 0.99,
+      "cereal_yield_t_per_ha": 1.8226
+    },
+    {
+      "year": 1983,
+      "rice_production_t": 7294910,
+      "rice_yield_t_per_ha": 2.3227,
+      "maize_production_t": 3346235,
+      "maize_yield_t_per_ha": 1.0232,
+      "cereal_yield_t_per_ha": 1.6599
+    },
+    {
+      "year": 1984,
+      "rice_production_t": 7828880,
+      "rice_yield_t_per_ha": 2.43,
+      "maize_production_t": 3439000,
+      "maize_yield_t_per_ha": 1.0657,
+      "cereal_yield_t_per_ha": 1.7473
+    },
+    {
+      "year": 1985,
+      "rice_production_t": 8805600,
+      "rice_yield_t_per_ha": 2.5879,
+      "maize_production_t": 3922000,
+      "maize_yield_t_per_ha": 1.1171,
+      "cereal_yield_t_per_ha": 1.841
+    },
+    {
+      "year": 1986,
+      "rice_production_t": 9246790,
+      "rice_yield_t_per_ha": 2.7173,
+      "maize_production_t": 4091000,
+      "maize_yield_t_per_ha": 1.1482,
+      "cereal_yield_t_per_ha": 1.9147
+    },
+    {
+      "year": 1987,
+      "rice_production_t": 8539852,
+      "rice_yield_t_per_ha": 2.6229,
+      "maize_production_t": 4278119,
+      "maize_yield_t_per_ha": 1.1617,
+      "cereal_yield_t_per_ha": 1.8473
+    },
+    {
+      "year": 1988,
+      "rice_production_t": 8970919,
+      "rice_yield_t_per_ha": 2.6442,
+      "maize_production_t": 4427963,
+      "maize_yield_t_per_ha": 1.1823,
+      "cereal_yield_t_per_ha": 1.8772
+    },
+    {
+      "year": 1989,
+      "rice_production_t": 9458772,
+      "rice_yield_t_per_ha": 2.7046,
+      "maize_production_t": 4522195,
+      "maize_yield_t_per_ha": 1.2258,
+      "cereal_yield_t_per_ha": 1.9454
+    },
+    {
+      "year": 1990,
+      "rice_production_t": 9885000,
+      "rice_yield_t_per_ha": 2.9786,
+      "maize_production_t": 5102000,
+      "maize_yield_t_per_ha": 1.3358,
+      "cereal_yield_t_per_ha": 2.0995
+    },
+    {
+      "year": 1991,
+      "rice_production_t": 9673262,
+      "rice_yield_t_per_ha": 2.8243,
+      "maize_production_t": 4655026,
+      "maize_yield_t_per_ha": 1.2969,
+      "cereal_yield_t_per_ha": 2.0423
+    },
+    {
+      "year": 1992,
+      "rice_production_t": 9128940,
+      "rice_yield_t_per_ha": 2.8545,
+      "maize_production_t": 4618854,
+      "maize_yield_t_per_ha": 1.3865,
+      "cereal_yield_t_per_ha": 2.1052
+    },
+    {
+      "year": 1993,
+      "rice_production_t": 9434208,
+      "rice_yield_t_per_ha": 2.8742,
+      "maize_production_t": 4797977,
+      "maize_yield_t_per_ha": 1.5235,
+      "cereal_yield_t_per_ha": 2.2125
+    },
+    {
+      "year": 1994,
+      "rice_production_t": 10538054,
+      "rice_yield_t_per_ha": 2.8859,
+      "maize_production_t": 4519246,
+      "maize_yield_t_per_ha": 1.5035,
+      "cereal_yield_t_per_ha": 2.261
+    },
+    {
+      "year": 1995,
+      "rice_production_t": 10540649,
+      "rice_yield_t_per_ha": 2.8043,
+      "maize_production_t": 4128510,
+      "maize_yield_t_per_ha": 1.5334,
+      "cereal_yield_t_per_ha": 2.2734
+    },
+    {
+      "year": 1996,
+      "rice_production_t": 11283568,
+      "rice_yield_t_per_ha": 2.8558,
+      "maize_production_t": 4151332,
+      "maize_yield_t_per_ha": 1.5175,
+      "cereal_yield_t_per_ha": 2.3075
+    },
+    {
+      "year": 1997,
+      "rice_production_t": 11268963,
+      "rice_yield_t_per_ha": 2.9329,
+      "maize_production_t": 4332417,
+      "maize_yield_t_per_ha": 1.5894,
+      "cereal_yield_t_per_ha": 2.3747
+    },
+    {
+      "year": 1998,
+      "rice_production_t": 8554824,
+      "rice_yield_t_per_ha": 2.6986,
+      "maize_production_t": 3823184,
+      "maize_yield_t_per_ha": 1.624,
+      "cereal_yield_t_per_ha": 2.2409
+    },
+    {
+      "year": 1999,
+      "rice_production_t": 11786625,
+      "rice_yield_t_per_ha": 2.9468,
+      "maize_production_t": 4584593,
+      "maize_yield_t_per_ha": 1.7351,
+      "cereal_yield_t_per_ha": 2.4648
+    },
+    {
+      "year": 2000,
+      "rice_production_t": 12389412,
+      "rice_yield_t_per_ha": 3.0681,
+      "maize_production_t": 4511104,
+      "maize_yield_t_per_ha": 1.797,
+      "cereal_yield_t_per_ha": 2.5808
+    },
+    {
+      "year": 2001,
+      "rice_production_t": 12954870,
+      "rice_yield_t_per_ha": 3.1866,
+      "maize_production_t": 4525012,
+      "maize_yield_t_per_ha": 1.8198,
+      "cereal_yield_t_per_ha": 2.6678
+    },
+    {
+      "year": 2002,
+      "rice_production_t": 13270653,
+      "rice_yield_t_per_ha": 3.2797,
+      "maize_production_t": 4319262,
+      "maize_yield_t_per_ha": 1.8031,
+      "cereal_yield_t_per_ha": 2.7306
+    },
+    {
+      "year": 2003,
+      "rice_production_t": 13499884,
+      "rice_yield_t_per_ha": 3.3696,
+      "maize_production_t": 4615625,
+      "maize_yield_t_per_ha": 1.9153,
+      "cereal_yield_t_per_ha": 2.8234
+    },
+    {
+      "year": 2004,
+      "rice_production_t": 14496784,
+      "rice_yield_t_per_ha": 3.513,
+      "maize_production_t": 5413386,
+      "maize_yield_t_per_ha": 2.1421,
+      "cereal_yield_t_per_ha": 2.9923
+    },
+    {
+      "year": 2005,
+      "rice_production_t": 14603005,
+      "rice_yield_t_per_ha": 3.5876,
+      "maize_production_t": 5253160,
+      "maize_yield_t_per_ha": 2.1514,
+      "cereal_yield_t_per_ha": 3.049
+    },
+    {
+      "year": 2006,
+      "rice_production_t": 15326706,
+      "rice_yield_t_per_ha": 3.6844,
+      "maize_production_t": 6082109,
+      "maize_yield_t_per_ha": 2.366,
+      "cereal_yield_t_per_ha": 3.1808
+    },
+    {
+      "year": 2007,
+      "rice_production_t": 16240194,
+      "rice_yield_t_per_ha": 3.8008,
+      "maize_production_t": 6736940,
+      "maize_yield_t_per_ha": 2.5439,
+      "cereal_yield_t_per_ha": 3.3198
+    },
+    {
+      "year": 2008,
+      "rice_production_t": 16815548,
+      "rice_yield_t_per_ha": 3.7703,
+      "maize_production_t": 6928225,
+      "maize_yield_t_per_ha": 2.6036,
+      "cereal_yield_t_per_ha": 3.3343
+    },
+    {
+      "year": 2009,
+      "rice_production_t": 16266417,
+      "rice_yield_t_per_ha": 3.589,
+      "maize_production_t": 7034033,
+      "maize_yield_t_per_ha": 2.6208,
+      "cereal_yield_t_per_ha": 3.2289
+    },
+    {
+      "year": 2010,
+      "rice_production_t": 15772319,
+      "rice_yield_t_per_ha": 3.6224,
+      "maize_production_t": 6376796,
+      "maize_yield_t_per_ha": 2.5517,
+      "cereal_yield_t_per_ha": 3.2319
+    },
+    {
+      "year": 2011,
+      "rice_production_t": 16684062,
+      "rice_yield_t_per_ha": 3.6776,
+      "maize_production_t": 6971221,
+      "maize_yield_t_per_ha": 2.7396,
+      "cereal_yield_t_per_ha": 3.3406
+    },
+    {
+      "year": 2012,
+      "rice_production_t": 18032526,
+      "rice_yield_t_per_ha": 3.8448,
+      "maize_production_t": 7407068,
+      "maize_yield_t_per_ha": 2.8555,
+      "cereal_yield_t_per_ha": 3.4926
+    },
+    {
+      "year": 2013,
+      "rice_production_t": 18439420,
+      "rice_yield_t_per_ha": 3.8852,
+      "maize_production_t": 7377293,
+      "maize_yield_t_per_ha": 2.8776,
+      "cereal_yield_t_per_ha": 3.5318
+    },
+    {
+      "year": 2014,
+      "rice_production_t": 18967826,
+      "rice_yield_t_per_ha": 4.0019,
+      "maize_production_t": 7770602,
+      "maize_yield_t_per_ha": 2.9756,
+      "cereal_yield_t_per_ha": 3.6374
+    },
+    {
+      "year": 2015,
+      "rice_production_t": 18149838,
+      "rice_yield_t_per_ha": 3.898,
+      "maize_production_t": 7518755,
+      "maize_yield_t_per_ha": 2.9348,
+      "cereal_yield_t_per_ha": 3.5561
+    },
+    {
+      "year": 2016,
+      "rice_production_t": 17627244,
+      "rice_yield_t_per_ha": 3.869,
+      "maize_production_t": 7218817,
+      "maize_yield_t_per_ha": 2.9056,
+      "cereal_yield_t_per_ha": 3.529
+    },
+    {
+      "year": 2017,
+      "rice_production_t": 19276346,
+      "rice_yield_t_per_ha": 4.0061,
+      "maize_production_t": 7914908,
+      "maize_yield_t_per_ha": 3.1007,
+      "cereal_yield_t_per_ha": 3.6923
+    },
+    {
+      "year": 2018,
+      "rice_production_t": 19066094,
+      "rice_yield_t_per_ha": 3.9718,
+      "maize_production_t": 7771918,
+      "maize_yield_t_per_ha": 3.0946,
+      "cereal_yield_t_per_ha": 3.6705
+    },
+    {
+      "year": 2019,
+      "rice_production_t": 18814828,
+      "rice_yield_t_per_ha": 4.0449,
+      "maize_production_t": 7978844,
+      "maize_yield_t_per_ha": 3.1703,
+      "cereal_yield_t_per_ha": 3.7379
+    },
+    {
+      "year": 2020,
+      "rice_production_t": 19294856,
+      "rice_yield_t_per_ha": 4.0888,
+      "maize_production_t": 8118546,
+      "maize_yield_t_per_ha": 3.179,
+      "cereal_yield_t_per_ha": 3.7694
+    },
+    {
+      "year": 2021,
+      "rice_production_t": 19960170,
+      "rice_yield_t_per_ha": 4.154,
+      "maize_production_t": 8287191,
+      "maize_yield_t_per_ha": 3.2312,
+      "cereal_yield_t_per_ha": 3.8329
+    },
+    {
+      "year": 2022,
+      "rice_production_t": 19756514,
+      "rice_yield_t_per_ha": 4.112,
+      "maize_production_t": 8255609,
+      "maize_yield_t_per_ha": 3.2689,
+      "cereal_yield_t_per_ha": 3.8216
+    },
+    {
+      "year": 2023,
+      "rice_production_t": 20059562,
+      "rice_yield_t_per_ha": 4.1654,
+      "maize_production_t": 8405004,
+      "maize_yield_t_per_ha": 3.3078,
+      "cereal_yield_t_per_ha": 3.8692
+    },
+    {
+      "year": 2024,
+      "rice_production_t": 19087136,
+      "rice_yield_t_per_ha": 4.1084,
+      "maize_production_t": 8138178,
+      "maize_yield_t_per_ha": 3.3129,
+      "cereal_yield_t_per_ha": 3.8333
+    }
+  ],
+  "meta": {
+    "title": "Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024) - Free Download",
+    "description": "Taunang produksiyon (tonelada) at ani bawat ektarya ng palay at mais, at karaniwang ani ng mga butil sa Pilipinas mula 1961. Datos ng FAO sa pamamagitan ng Our World in Data. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024) | ListBase",
+    "seo_description": "Download Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024) — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ourworldindata.org/grapher/rice-production"
+    ]
+  }
+}

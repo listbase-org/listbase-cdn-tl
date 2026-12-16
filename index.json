@@ -1,12 +1,12 @@
 {
   "lang": "tl",
-  "generated": "2026-12-15T02:30:56.422Z",
-  "total_datasets": 597,
-  "total_records": 454689,
+  "generated": "2026-12-16T02:26:31.760Z",
+  "total_datasets": 598,
+  "total_records": 454753,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -204,6 +204,33 @@
         "xlsx": {
           "name": "tl-mga-prutas-at-gulay_TL.xlsx",
           "size": 8441
+        }
+      }
+    },
+    {
+      "id": "tl-produksiyon-at-ani-ng-palay-at-mais-bawat-taon",
+      "name": "Produksiyon at Ani bawat Ektarya ng Palay at Mais sa Pilipinas bawat Taon (1961–2024)",
+      "category": "agriculture",
+      "record_count": 64,
+      "columns": [
+        "year",
+        "rice_production_t",
+        "rice_yield_t_per_ha",
+        "maize_production_t",
+        "maize_yield_t_per_ha",
+        "cereal_yield_t_per_ha"
+      ],
+      "source": "https://ourworldindata.org/grapher/rice-production",
+      "updated": "2026-12",
+      "size": 16258,
+      "files": {
+        "csv": {
+          "name": "tl-produksiyon-at-ani-ng-palay-at-mais-bawat-taon_TL.csv",
+          "size": 3577
+        },
+        "xlsx": {
+          "name": "tl-produksiyon-at-ani-ng-palay-at-mais-bawat-taon_TL.xlsx",
+          "size": 9589
         }
       }
     },
