@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-16T02:26:31.760Z",
-  "total_datasets": 598,
-  "total_records": 454753,
+  "generated": "2026-12-16T02:29:53.049Z",
+  "total_datasets": 599,
+  "total_records": 454833,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 111
+      "dataset_count": 112
     },
     {
       "id": "reference",
@@ -9393,6 +9393,33 @@
         "xlsx": {
           "name": "tl-metro-manila-punong-lokal_TL.xlsx",
           "size": 8605
+        }
+      }
+    },
+    {
+      "id": "tl-mga-indeks-ng-demokrasya-v-dem-bawat-taon",
+      "name": "Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025)",
+      "category": "politics",
+      "record_count": 80,
+      "columns": [
+        "year",
+        "electoral_democracy",
+        "liberal_democracy",
+        "freedom_of_expression",
+        "rule_of_law",
+        "political_corruption"
+      ],
+      "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+      "updated": "2026-12",
+      "size": 18685,
+      "files": {
+        "csv": {
+          "name": "tl-mga-indeks-ng-demokrasya-v-dem-bawat-taon_TL.csv",
+          "size": 3850
+        },
+        "xlsx": {
+          "name": "tl-mga-indeks-ng-demokrasya-v-dem-bawat-taon_TL.xlsx",
+          "size": 9211
         }
       }
     },

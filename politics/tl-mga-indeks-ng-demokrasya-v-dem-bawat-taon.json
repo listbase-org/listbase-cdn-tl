@@ -1,0 +1,696 @@
+{
+  "id": "tl-mga-indeks-ng-demokrasya-v-dem-bawat-taon",
+  "name": "Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025)",
+  "title": "Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025)",
+  "description": "Taunang mga indeks ng proyektong V-Dem para sa Pilipinas (iskala 0–1): demokrasyang elektoral at liberal, kalayaan sa pagpapahayag, pananaig ng batas, at korapsyong pampulitika. Datos ng V-Dem sa pamamagitan ng Our World in Data.",
+  "category": "politics",
+  "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "source_url": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "electoral_democracy",
+      "label": "Electoral Democracy",
+      "type": "number"
+    },
+    {
+      "key": "liberal_democracy",
+      "label": "Liberal Democracy",
+      "type": "number"
+    },
+    {
+      "key": "freedom_of_expression",
+      "label": "Freedom Of Expression",
+      "type": "number"
+    },
+    {
+      "key": "rule_of_law",
+      "label": "Rule Of Law",
+      "type": "number"
+    },
+    {
+      "key": "political_corruption",
+      "label": "Political Corruption",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1946,
+      "electoral_democracy": 0.3,
+      "liberal_democracy": 0.236,
+      "freedom_of_expression": 0.618,
+      "rule_of_law": 0.51,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1947,
+      "electoral_democracy": 0.349,
+      "liberal_democracy": 0.262,
+      "freedom_of_expression": 0.683,
+      "rule_of_law": 0.513,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1948,
+      "electoral_democracy": 0.349,
+      "liberal_democracy": 0.262,
+      "freedom_of_expression": 0.683,
+      "rule_of_law": 0.513,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1949,
+      "electoral_democracy": 0.347,
+      "liberal_democracy": 0.261,
+      "freedom_of_expression": 0.683,
+      "rule_of_law": 0.513,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1950,
+      "electoral_democracy": 0.342,
+      "liberal_democracy": 0.259,
+      "freedom_of_expression": 0.691,
+      "rule_of_law": 0.513,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1951,
+      "electoral_democracy": 0.346,
+      "liberal_democracy": 0.26,
+      "freedom_of_expression": 0.712,
+      "rule_of_law": 0.513,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1952,
+      "electoral_democracy": 0.346,
+      "liberal_democracy": 0.262,
+      "freedom_of_expression": 0.712,
+      "rule_of_law": 0.519,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1953,
+      "electoral_democracy": 0.349,
+      "liberal_democracy": 0.264,
+      "freedom_of_expression": 0.712,
+      "rule_of_law": 0.519,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1954,
+      "electoral_democracy": 0.368,
+      "liberal_democracy": 0.273,
+      "freedom_of_expression": 0.718,
+      "rule_of_law": 0.519,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1955,
+      "electoral_democracy": 0.375,
+      "liberal_democracy": 0.279,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1956,
+      "electoral_democracy": 0.375,
+      "liberal_democracy": 0.279,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1957,
+      "electoral_democracy": 0.376,
+      "liberal_democracy": 0.279,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.695
+    },
+    {
+      "year": 1958,
+      "electoral_democracy": 0.382,
+      "liberal_democracy": 0.284,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1959,
+      "electoral_democracy": 0.382,
+      "liberal_democracy": 0.284,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1960,
+      "electoral_democracy": 0.402,
+      "liberal_democracy": 0.293,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1961,
+      "electoral_democracy": 0.399,
+      "liberal_democracy": 0.293,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1962,
+      "electoral_democracy": 0.398,
+      "liberal_democracy": 0.292,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1963,
+      "electoral_democracy": 0.398,
+      "liberal_democracy": 0.292,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1964,
+      "electoral_democracy": 0.398,
+      "liberal_democracy": 0.292,
+      "freedom_of_expression": 0.719,
+      "rule_of_law": 0.527,
+      "political_corruption": 0.704
+    },
+    {
+      "year": 1965,
+      "electoral_democracy": 0.404,
+      "liberal_democracy": 0.288,
+      "freedom_of_expression": 0.72,
+      "rule_of_law": 0.478,
+      "political_corruption": 0.721
+    },
+    {
+      "year": 1966,
+      "electoral_democracy": 0.392,
+      "liberal_democracy": 0.282,
+      "freedom_of_expression": 0.703,
+      "rule_of_law": 0.461,
+      "political_corruption": 0.736
+    },
+    {
+      "year": 1967,
+      "electoral_democracy": 0.392,
+      "liberal_democracy": 0.283,
+      "freedom_of_expression": 0.703,
+      "rule_of_law": 0.461,
+      "political_corruption": 0.736
+    },
+    {
+      "year": 1968,
+      "electoral_democracy": 0.391,
+      "liberal_democracy": 0.277,
+      "freedom_of_expression": 0.703,
+      "rule_of_law": 0.445,
+      "political_corruption": 0.736
+    },
+    {
+      "year": 1969,
+      "electoral_democracy": 0.387,
+      "liberal_democracy": 0.269,
+      "freedom_of_expression": 0.707,
+      "rule_of_law": 0.445,
+      "political_corruption": 0.763
+    },
+    {
+      "year": 1970,
+      "electoral_democracy": 0.35,
+      "liberal_democracy": 0.245,
+      "freedom_of_expression": 0.694,
+      "rule_of_law": 0.445,
+      "political_corruption": 0.763
+    },
+    {
+      "year": 1971,
+      "electoral_democracy": 0.331,
+      "liberal_democracy": 0.212,
+      "freedom_of_expression": 0.515,
+      "rule_of_law": 0.387,
+      "political_corruption": 0.798
+    },
+    {
+      "year": 1972,
+      "electoral_democracy": 0.141,
+      "liberal_democracy": 0.065,
+      "freedom_of_expression": 0.141,
+      "rule_of_law": 0.119,
+      "political_corruption": 0.869
+    },
+    {
+      "year": 1973,
+      "electoral_democracy": 0.077,
+      "liberal_democracy": 0.038,
+      "freedom_of_expression": 0.12,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.862
+    },
+    {
+      "year": 1974,
+      "electoral_democracy": 0.077,
+      "liberal_democracy": 0.038,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.862
+    },
+    {
+      "year": 1975,
+      "electoral_democracy": 0.077,
+      "liberal_democracy": 0.038,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.862
+    },
+    {
+      "year": 1976,
+      "electoral_democracy": 0.077,
+      "liberal_democracy": 0.038,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.862
+    },
+    {
+      "year": 1977,
+      "electoral_democracy": 0.077,
+      "liberal_democracy": 0.038,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.862
+    },
+    {
+      "year": 1978,
+      "electoral_democracy": 0.155,
+      "liberal_democracy": 0.055,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.879
+    },
+    {
+      "year": 1979,
+      "electoral_democracy": 0.167,
+      "liberal_democracy": 0.06,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1980,
+      "electoral_democracy": 0.167,
+      "liberal_democracy": 0.06,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1981,
+      "electoral_democracy": 0.171,
+      "liberal_democracy": 0.061,
+      "freedom_of_expression": 0.108,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1982,
+      "electoral_democracy": 0.174,
+      "liberal_democracy": 0.062,
+      "freedom_of_expression": 0.116,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1983,
+      "electoral_democracy": 0.177,
+      "liberal_democracy": 0.062,
+      "freedom_of_expression": 0.119,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1984,
+      "electoral_democracy": 0.179,
+      "liberal_democracy": 0.062,
+      "freedom_of_expression": 0.129,
+      "rule_of_law": 0.113,
+      "political_corruption": 0.885
+    },
+    {
+      "year": 1985,
+      "electoral_democracy": 0.182,
+      "liberal_democracy": 0.063,
+      "freedom_of_expression": 0.129,
+      "rule_of_law": 0.11,
+      "political_corruption": 0.883
+    },
+    {
+      "year": 1986,
+      "electoral_democracy": 0.235,
+      "liberal_democracy": 0.128,
+      "freedom_of_expression": 0.615,
+      "rule_of_law": 0.342,
+      "political_corruption": 0.777
+    },
+    {
+      "year": 1987,
+      "electoral_democracy": 0.431,
+      "liberal_democracy": 0.273,
+      "freedom_of_expression": 0.869,
+      "rule_of_law": 0.541,
+      "political_corruption": 0.757
+    },
+    {
+      "year": 1988,
+      "electoral_democracy": 0.552,
+      "liberal_democracy": 0.417,
+      "freedom_of_expression": 0.869,
+      "rule_of_law": 0.524,
+      "political_corruption": 0.747
+    },
+    {
+      "year": 1989,
+      "electoral_democracy": 0.552,
+      "liberal_democracy": 0.417,
+      "freedom_of_expression": 0.869,
+      "rule_of_law": 0.524,
+      "political_corruption": 0.747
+    },
+    {
+      "year": 1990,
+      "electoral_democracy": 0.565,
+      "liberal_democracy": 0.43,
+      "freedom_of_expression": 0.899,
+      "rule_of_law": 0.524,
+      "political_corruption": 0.747
+    },
+    {
+      "year": 1991,
+      "electoral_democracy": 0.565,
+      "liberal_democracy": 0.433,
+      "freedom_of_expression": 0.899,
+      "rule_of_law": 0.552,
+      "political_corruption": 0.716
+    },
+    {
+      "year": 1992,
+      "electoral_democracy": 0.555,
+      "liberal_democracy": 0.425,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.581,
+      "political_corruption": 0.702
+    },
+    {
+      "year": 1993,
+      "electoral_democracy": 0.542,
+      "liberal_democracy": 0.406,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.559,
+      "political_corruption": 0.702
+    },
+    {
+      "year": 1994,
+      "electoral_democracy": 0.542,
+      "liberal_democracy": 0.409,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.559,
+      "political_corruption": 0.707
+    },
+    {
+      "year": 1995,
+      "electoral_democracy": 0.55,
+      "liberal_democracy": 0.414,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.559,
+      "political_corruption": 0.707
+    },
+    {
+      "year": 1996,
+      "electoral_democracy": 0.555,
+      "liberal_democracy": 0.416,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.559,
+      "political_corruption": 0.707
+    },
+    {
+      "year": 1997,
+      "electoral_democracy": 0.555,
+      "liberal_democracy": 0.416,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.562,
+      "political_corruption": 0.707
+    },
+    {
+      "year": 1998,
+      "electoral_democracy": 0.579,
+      "liberal_democracy": 0.428,
+      "freedom_of_expression": 0.898,
+      "rule_of_law": 0.532,
+      "political_corruption": 0.752
+    },
+    {
+      "year": 1999,
+      "electoral_democracy": 0.576,
+      "liberal_democracy": 0.437,
+      "freedom_of_expression": 0.86,
+      "rule_of_law": 0.511,
+      "political_corruption": 0.763
+    },
+    {
+      "year": 2000,
+      "electoral_democracy": 0.585,
+      "liberal_democracy": 0.439,
+      "freedom_of_expression": 0.878,
+      "rule_of_law": 0.501,
+      "political_corruption": 0.763
+    },
+    {
+      "year": 2001,
+      "electoral_democracy": 0.545,
+      "liberal_democracy": 0.409,
+      "freedom_of_expression": 0.871,
+      "rule_of_law": 0.5,
+      "political_corruption": 0.759
+    },
+    {
+      "year": 2002,
+      "electoral_democracy": 0.531,
+      "liberal_democracy": 0.394,
+      "freedom_of_expression": 0.871,
+      "rule_of_law": 0.509,
+      "political_corruption": 0.744
+    },
+    {
+      "year": 2003,
+      "electoral_democracy": 0.529,
+      "liberal_democracy": 0.393,
+      "freedom_of_expression": 0.865,
+      "rule_of_law": 0.509,
+      "political_corruption": 0.744
+    },
+    {
+      "year": 2004,
+      "electoral_democracy": 0.486,
+      "liberal_democracy": 0.354,
+      "freedom_of_expression": 0.857,
+      "rule_of_law": 0.457,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2005,
+      "electoral_democracy": 0.463,
+      "liberal_democracy": 0.348,
+      "freedom_of_expression": 0.837,
+      "rule_of_law": 0.457,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2006,
+      "electoral_democracy": 0.463,
+      "liberal_democracy": 0.346,
+      "freedom_of_expression": 0.836,
+      "rule_of_law": 0.454,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2007,
+      "electoral_democracy": 0.459,
+      "liberal_democracy": 0.346,
+      "freedom_of_expression": 0.836,
+      "rule_of_law": 0.458,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2008,
+      "electoral_democracy": 0.456,
+      "liberal_democracy": 0.347,
+      "freedom_of_expression": 0.836,
+      "rule_of_law": 0.458,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2009,
+      "electoral_democracy": 0.46,
+      "liberal_democracy": 0.348,
+      "freedom_of_expression": 0.839,
+      "rule_of_law": 0.458,
+      "political_corruption": 0.804
+    },
+    {
+      "year": 2010,
+      "electoral_democracy": 0.506,
+      "liberal_democracy": 0.395,
+      "freedom_of_expression": 0.871,
+      "rule_of_law": 0.579,
+      "political_corruption": 0.723
+    },
+    {
+      "year": 2011,
+      "electoral_democracy": 0.524,
+      "liberal_democracy": 0.413,
+      "freedom_of_expression": 0.882,
+      "rule_of_law": 0.598,
+      "political_corruption": 0.716
+    },
+    {
+      "year": 2012,
+      "electoral_democracy": 0.524,
+      "liberal_democracy": 0.413,
+      "freedom_of_expression": 0.882,
+      "rule_of_law": 0.598,
+      "political_corruption": 0.716
+    },
+    {
+      "year": 2013,
+      "electoral_democracy": 0.521,
+      "liberal_democracy": 0.408,
+      "freedom_of_expression": 0.882,
+      "rule_of_law": 0.588,
+      "political_corruption": 0.713
+    },
+    {
+      "year": 2014,
+      "electoral_democracy": 0.521,
+      "liberal_democracy": 0.408,
+      "freedom_of_expression": 0.882,
+      "rule_of_law": 0.588,
+      "political_corruption": 0.713
+    },
+    {
+      "year": 2015,
+      "electoral_democracy": 0.522,
+      "liberal_democracy": 0.409,
+      "freedom_of_expression": 0.88,
+      "rule_of_law": 0.592,
+      "political_corruption": 0.713
+    },
+    {
+      "year": 2016,
+      "electoral_democracy": 0.485,
+      "liberal_democracy": 0.346,
+      "freedom_of_expression": 0.772,
+      "rule_of_law": 0.517,
+      "political_corruption": 0.744
+    },
+    {
+      "year": 2017,
+      "electoral_democracy": 0.469,
+      "liberal_democracy": 0.321,
+      "freedom_of_expression": 0.75,
+      "rule_of_law": 0.456,
+      "political_corruption": 0.751
+    },
+    {
+      "year": 2018,
+      "electoral_democracy": 0.45,
+      "liberal_democracy": 0.295,
+      "freedom_of_expression": 0.706,
+      "rule_of_law": 0.438,
+      "political_corruption": 0.751
+    },
+    {
+      "year": 2019,
+      "electoral_democracy": 0.428,
+      "liberal_democracy": 0.28,
+      "freedom_of_expression": 0.656,
+      "rule_of_law": 0.423,
+      "political_corruption": 0.763
+    },
+    {
+      "year": 2020,
+      "electoral_democracy": 0.405,
+      "liberal_democracy": 0.27,
+      "freedom_of_expression": 0.593,
+      "rule_of_law": 0.404,
+      "political_corruption": 0.788
+    },
+    {
+      "year": 2021,
+      "electoral_democracy": 0.411,
+      "liberal_democracy": 0.271,
+      "freedom_of_expression": 0.621,
+      "rule_of_law": 0.395,
+      "political_corruption": 0.788
+    },
+    {
+      "year": 2022,
+      "electoral_democracy": 0.411,
+      "liberal_democracy": 0.277,
+      "freedom_of_expression": 0.657,
+      "rule_of_law": 0.38,
+      "political_corruption": 0.819
+    },
+    {
+      "year": 2023,
+      "electoral_democracy": 0.416,
+      "liberal_democracy": 0.288,
+      "freedom_of_expression": 0.665,
+      "rule_of_law": 0.388,
+      "political_corruption": 0.819
+    },
+    {
+      "year": 2024,
+      "electoral_democracy": 0.411,
+      "liberal_democracy": 0.301,
+      "freedom_of_expression": 0.676,
+      "rule_of_law": 0.382,
+      "political_corruption": 0.837
+    },
+    {
+      "year": 2025,
+      "electoral_democracy": 0.392,
+      "liberal_democracy": 0.291,
+      "freedom_of_expression": 0.676,
+      "rule_of_law": 0.386,
+      "political_corruption": 0.841
+    }
+  ],
+  "meta": {
+    "title": "Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025) - Free Download",
+    "description": "Taunang mga indeks ng proyektong V-Dem para sa Pilipinas (iskala 0–1): demokrasyang elektoral at liberal, kalayaan sa pagpapahayag, pananaig ng batas, at korapsyong pampulitika. Datos ng V-Dem sa pamamagitan ng Our World in Data. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025) | ListBase",
+    "seo_description": "Download Mga Indeks ng Demokrasya ng V-Dem para sa Pilipinas bawat Taon (1946–2025) — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ourworldindata.org/grapher/electoral-democracy-index"
+    ]
+  }
+}
