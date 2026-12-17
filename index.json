@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-17T02:18:19.788Z",
-  "total_datasets": 600,
-  "total_records": 454859,
+  "generated": "2026-12-17T02:20:42.749Z",
+  "total_datasets": 601,
+  "total_records": 454891,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -4137,6 +4137,35 @@
         "xlsx": {
           "name": "tl-pinakamataas-na-kita-viva-films_TL.xlsx",
           "size": 7249
+        }
+      }
+    },
+    {
+      "id": "tl-emisyon-ng-co2-ayon-sa-pinagmulan-bawat-taon",
+      "name": "Emisyon ng CO₂ ng Pilipinas ayon sa Pinagmulan bawat Taon (1994–2025)",
+      "category": "environment",
+      "record_count": 32,
+      "columns": [
+        "year",
+        "total_mt",
+        "coal_mt",
+        "oil_mt",
+        "gas_mt",
+        "cement_mt",
+        "per_capita_t",
+        "share_of_world_pct"
+      ],
+      "source": "https://github.com/owid/co2-data",
+      "updated": "2026-12",
+      "size": 9267,
+      "files": {
+        "csv": {
+          "name": "tl-emisyon-ng-co2-ayon-sa-pinagmulan-bawat-taon_TL.csv",
+          "size": 1965
+        },
+        "xlsx": {
+          "name": "tl-emisyon-ng-co2-ayon-sa-pinagmulan-bawat-taon_TL.xlsx",
+          "size": 8281
         }
       }
     },
