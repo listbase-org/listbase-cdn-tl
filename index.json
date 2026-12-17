@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-16T02:29:53.049Z",
-  "total_datasets": 599,
-  "total_records": 454833,
+  "generated": "2026-12-17T02:18:19.788Z",
+  "total_datasets": 600,
+  "total_records": 454859,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -4421,6 +4421,38 @@
         "xlsx": {
           "name": "tl-planta-ng-kuryente_TL.xlsx",
           "size": 15610
+        }
+      }
+    },
+    {
+      "id": "tl-produksiyon-ng-kuryente-ayon-sa-pinagmulan-bawat-taon",
+      "name": "Produksiyon ng Kuryente sa Pilipinas ayon sa Pinagmulan bawat Taon (2000–2025)",
+      "category": "environment",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "total_generation_twh",
+        "coal_twh",
+        "gas_twh",
+        "oil_twh",
+        "hydro_twh",
+        "wind_twh",
+        "solar_twh",
+        "biofuel_twh",
+        "renewables_share_pct",
+        "per_capita_kwh"
+      ],
+      "source": "https://github.com/owid/energy-data",
+      "updated": "2026-12",
+      "size": 10708,
+      "files": {
+        "csv": {
+          "name": "tl-produksiyon-ng-kuryente-ayon-sa-pinagmulan-bawat-taon_TL.csv",
+          "size": 2200
+        },
+        "xlsx": {
+          "name": "tl-produksiyon-ng-kuryente-ayon-sa-pinagmulan-bawat-taon_TL.xlsx",
+          "size": 8509
         }
       }
     },
