@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-17T02:20:42.749Z",
-  "total_datasets": 601,
-  "total_records": 454891,
+  "generated": "2026-12-18T02:15:11.908Z",
+  "total_datasets": 602,
+  "total_records": 455112,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -7075,6 +7075,37 @@
         "xlsx": {
           "name": "tl-mga-mahistrado-ng-hukuman-ng-pag-aapela-sa-buwis_TL.xlsx",
           "size": 9051
+        }
+      }
+    },
+    {
+      "id": "tl-mga-mahistrado-ng-kataas-taasang-hukuman",
+      "name": "Mga Mahistrado ng Kataas-taasang Hukuman ng Pilipinas",
+      "category": "law",
+      "record_count": 221,
+      "columns": [
+        "order",
+        "name",
+        "position",
+        "birth_date",
+        "start_date",
+        "predecessor",
+        "appointed_by",
+        "chief_justice",
+        "end_date",
+        "death_date"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 79136,
+      "files": {
+        "csv": {
+          "name": "tl-mga-mahistrado-ng-kataas-taasang-hukuman_TL.csv",
+          "size": 30426
+        },
+        "xlsx": {
+          "name": "tl-mga-mahistrado-ng-kataas-taasang-hukuman_TL.xlsx",
+          "size": 22604
         }
       }
     },
