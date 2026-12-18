@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-18T02:15:11.908Z",
-  "total_datasets": 602,
-  "total_records": 455112,
+  "generated": "2026-12-18T02:15:23.449Z",
+  "total_datasets": 603,
+  "total_records": 455280,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -3859,6 +3859,32 @@
         "xlsx": {
           "name": "tl-mga-himpilan-ng-radyo-sa-kalakhang-maynila_TL.xlsx",
           "size": 10367
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kandidata-ng-binibining-pilipinas",
+      "name": "Mga Kandidata at Kinatawan ng Binibining Pilipinas sa Pandaigdigang Patimpalak",
+      "category": "entertainment",
+      "record_count": 168,
+      "columns": [
+        "title_category",
+        "year",
+        "candidate",
+        "placement",
+        "special_award"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 36918,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kandidata-ng-binibining-pilipinas_TL.csv",
+          "size": 15987
+        },
+        "xlsx": {
+          "name": "tl-mga-kandidata-ng-binibining-pilipinas_TL.xlsx",
+          "size": 14100
         }
       }
     },
