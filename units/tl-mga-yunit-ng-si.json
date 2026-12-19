@@ -1,0 +1,288 @@
+{
+  "id": "tl-mga-yunit-ng-si",
+  "name": "Mga Yunit ng Sistemang Internasyunal ng mga Yunit (SI) sa Filipino",
+  "title": "Mga Yunit ng Sistemang Internasyunal ng mga Yunit (SI) sa Filipino",
+  "description": "Ang mga pangunahing yunit ng SI, ang mga yunit na walang dimensiyon, at ang mga hinalaw na yunit na may espesyal na pangalan, kasama ang simbolo, kantidad, katumbas sa batayang yunit at pagtatakda.",
+  "category": "units",
+  "source": "https://tl.wikipedia.org/wiki/Sistemang_Internasyunal_ng_mga_Yunit",
+  "source_url": "https://tl.wikipedia.org/wiki/Sistemang_Internasyunal_ng_mga_Yunit",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "pangalan",
+      "label": "Pangalan",
+      "type": "string"
+    },
+    {
+      "key": "simbolo",
+      "label": "Simbolo",
+      "type": "string"
+    },
+    {
+      "key": "kantidad",
+      "label": "Kantidad",
+      "type": "string"
+    },
+    {
+      "key": "uri",
+      "label": "Uri",
+      "type": "string"
+    },
+    {
+      "key": "katumbas_sa_batayang_yunit_si",
+      "label": "Katumbas Sa Batayang Yunit Si",
+      "type": "string"
+    },
+    {
+      "key": "pagtatakda",
+      "label": "Pagtatakda",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "pangalan": "kilogramo",
+      "simbolo": "Kg",
+      "kantidad": "masa (bigat)",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng bigat na itinakda sa bigat ng pandaigdigang prototype na kilogramo (isang baras ng alloy ng platino at iridyo) na nakatago sa Bureau International des Poids et Mesures (BIPM), Sèvres, Paris (1st CGPM (1889), CR 34-38). Makikitang ang kilogramo ay isang pamantayang yunit na gumagamit ng unlapi; ang gramo ay isang hinalaw na yunit na katumbas ng isang ikasanlibong (1/1000) parte ng kilogramo; ang unlaping mega ay ginagamit sa gramo at di sa kg: e.g. Gg, hind Mkg. Ito rin ang kaisa-isang yunit na gumagamit ng pisikal na prototype sa halip na nasusukat na likas na kababalaghan (tingnan ang artikulo sa kilogram para sa alternatibong pagtatakda nito)."
+    },
+    {
+      "pangalan": "segundo",
+      "simbolo": "s",
+      "kantidad": "Oras/Panahon",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng panahon na may tagal na eksaktong 9 192 631 770 piriyod ng silahis na katugon (corresponding) sa transisyon sa pagitan ng dalawang napakapinong nibel (hyperfine level) ng panatag na katayuan (ground state) ng atomo ng cesio-133 sa temperaturang 0 K (13th CGPM (1967-1968) Resolution 1, CR 103)."
+    },
+    {
+      "pangalan": "metro",
+      "simbolo": "m",
+      "kantidad": "Haba (Length)",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng haba na itinakda sa haba ng daang (path) tinahak ng liwanag sa vacuum nang may pagitang oras (time interval) ng isang bahagi ng 299 792 458 ng isang segundo (17th CGPM (1983) Resolution 1, CR 97)."
+    },
+    {
+      "pangalan": "ampere (amperio)",
+      "simbolo": "A",
+      "kantidad": "Daloy ng koryente",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng daloy ng koryente ay di-nababagong daloy, na kung pananataliin ng dalawang magkaagabay (parallel) na daluyan ng koryente (conductors), na walang-hanggahang haba at di-pansing seksiyon sirkular, na pinaghiwalay ng isang metro sa vacuum na magbubunga ng pwersa sa pagitan ng daluyang ito ng 2×10"
+    },
+    {
+      "pangalan": "kelvin",
+      "simbolo": "K",
+      "kantidad": "Termodinamikang temperatura",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng termodinamikang temperatura (o absolutong temperatura) ay ang hating-bilang na 1/273.16 (eksakto) ng termodinamikong temperatura sa punto triple ng tubig (kundisyon na kung saan magkakasabay na umiinog ito bilang yelo, likido, singaw) (13th CGPM (1967) Resolution 4, CR 104)."
+    },
+    {
+      "pangalan": "mol (mole)",
+      "simbolo": "mol",
+      "kantidad": "Dami ng sustansiya",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng dami ng sustansiya na itinakda sa dami ng sustansiyang naglalaman ng mga simulaing butil o kaya'y mga atomo sa 0.012 kilogramo ng dalisay na karbon-12 (14th CGPM (1971) Resolution 3, CR 78). (Ang mga simulaing butil ay maaaring atomo, molekula, ions, elektron, o partikula.) Ito ay humigit kumulang sa 6.02214199×10"
+    },
+    {
+      "pangalan": "kandela",
+      "simbolo": "cd",
+      "kantidad": "Tindi (ningning) ng liwanag",
+      "uri": "pangunahing yunit",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng tindi ng liwanag na itinakdang tindi (ningning) ng liwanag, sa isang itinakdang direksiyon ng pinanggalingan nito na nagbubuga ng monokromatikong silahis na may prekwensiya ng 540×10"
+    },
+    {
+      "pangalan": "radian",
+      "simbolo": "rad",
+      "kantidad": "Anggulo (Siwang)",
+      "uri": "walang dimensiyon",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng anggulo ay anggulong na nasa ilalim mula sa pusod ng bilog at ng isang arko na pumapaibabaw sa palibot (circumference) nito na katumbas ng haba ng radius nito. Mayroong 2π radians sa isang bilog."
+    },
+    {
+      "pangalan": "steradian",
+      "simbolo": "sr",
+      "kantidad": "Solid na Anggulo",
+      "uri": "walang dimensiyon",
+      "katumbas_sa_batayang_yunit_si": "",
+      "pagtatakda": "Ang yunit ng solid na anggulo ay ang solid na anggulo na nasa ilalim mula sa pusod ng bolang bilog (sphere) na may radius r at ng bahagi ng rabaw na nasa ibabaw nito na may luwang na r2. Mayroong 4π steradians sa isang bolang bilog."
+    },
+    {
+      "pangalan": "hertz",
+      "simbolo": "Hz",
+      "kantidad": "Frequency (Dalas)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "s−1",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "newton",
+      "simbolo": "N",
+      "kantidad": "Force (Pwersa)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "m·kg·s−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "joule",
+      "simbolo": "J",
+      "kantidad": "Energy (Enerhiya)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "N m = m2·kg·s−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "watt",
+      "simbolo": "W",
+      "kantidad": "Power (Lakas)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "J/s = m2·kg·s−3",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "pascal",
+      "simbolo": "Pa",
+      "kantidad": "Pressure, Stress (Presyon, Diin)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "N/m2 = m·kg−1·s−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "lumen",
+      "simbolo": "lm",
+      "kantidad": "Luminous flux (Bugso ng ningning)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "cd·sr = m2·m−2·cd = cd",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "lux",
+      "simbolo": "lx",
+      "kantidad": "Illuminance (Kaningningan)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "lm/m2 = m2·m−4·cd = m−2·cd",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "coulomb",
+      "simbolo": "C",
+      "kantidad": "Electric charge (Karga ng koryente)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "s·A",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "volt",
+      "simbolo": "V",
+      "kantidad": "Electrical potential difference (Diprensiyang potensiyal)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "W/A = J/C = m2·kg·s−3·A−1",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "ohm",
+      "simbolo": "Ω",
+      "kantidad": "Electric resistance (Resistensiya ng koryente)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "V/A = m2·kg·s−3·A−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "farad",
+      "simbolo": "F",
+      "kantidad": "Electric capacitance (Kakayahang elektrikal)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "C/V = m−2·kg−1·s4·A2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "weber",
+      "simbolo": "Wb",
+      "kantidad": "Magnetic flux (Bugso ng Balani)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "m2·kg·s−2·A−1",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "tesla",
+      "simbolo": "T",
+      "kantidad": "Magnetic flux density (Kasiksikan ng bugso ng balani)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "Wb/m2 = kg·s−2·A−1",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "henry",
+      "simbolo": "H",
+      "kantidad": "Inductance (Kaulukan)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "Wb/A = m2·kg·s−2·A−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "siemens",
+      "simbolo": "S",
+      "kantidad": "Electric conductance (Kadaluyan)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "Ω−1 = m−2·kg−1 s3·A2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "becquerel",
+      "simbolo": "Bq",
+      "kantidad": "Radioactivity (decays per unit time) (Radyaktibidad)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "s−1",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "gray",
+      "simbolo": "Gy",
+      "kantidad": "Absorbed dose (of ionising radiation) (Nasipsip na dosis)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "J/kg = m2·s−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "sievert",
+      "simbolo": "Sv",
+      "kantidad": "Equivalent dose (of ionising radiation) (Kapantay na dosis)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "J/kg = m2·s−2",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "katal",
+      "simbolo": "kat",
+      "kantidad": "Catalytic activity (Kaliksihang katalitika)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "mol/s = s−1·mol",
+      "pagtatakda": ""
+    },
+    {
+      "pangalan": "degree Celsius",
+      "simbolo": "°C",
+      "kantidad": "Thermodynamic temperature (Termodinamikang temperatura)",
+      "uri": "hinalaw na may espesyal na pangalan",
+      "katumbas_sa_batayang_yunit_si": "K (0 °C = 273.15 K, 0 K = −273.15 °C)",
+      "pagtatakda": ""
+    }
+  ],
+  "meta": {
+    "title": "Mga Yunit ng Sistemang Internasyunal ng mga Yunit (SI) sa Filipino - Free Download",
+    "description": "Ang mga pangunahing yunit ng SI, ang mga yunit na walang dimensiyon, at ang mga hinalaw na yunit na may espesyal na pangalan, kasama ang simbolo, kantidad, katumbas sa batayang yunit at pagtatakda. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Yunit ng Sistemang Internasyunal ng mga Yunit (SI) sa Filipino | ListBase",
+    "seo_description": "Download Mga Yunit ng Sistemang Internasyunal ng mga Yunit (SI) sa Filipino — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Sistemang_Internasyunal_ng_mga_Yunit"
+    ]
+  }
+}
