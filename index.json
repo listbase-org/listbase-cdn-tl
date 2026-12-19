@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-19T02:14:02.598Z",
-  "total_datasets": 604,
-  "total_records": 455309,
+  "generated": "2026-12-19T02:14:11.148Z",
+  "total_datasets": 605,
+  "total_records": 455375,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -6478,6 +6478,29 @@
         "xlsx": {
           "name": "tl-pasilidad-pangkalusugan-maxicare_TL.xlsx",
           "size": 39914
+        }
+      }
+    },
+    {
+      "id": "tl-kronolohiya-ng-kasaysayan-ng-pilipinas",
+      "name": "Kronolohiya ng Kasaysayan ng Pilipinas",
+      "category": "history",
+      "record_count": 66,
+      "columns": [
+        "taon",
+        "pangyayari"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kronolohiya_ng_kasaysayan_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 10344,
+      "files": {
+        "csv": {
+          "name": "tl-kronolohiya-ng-kasaysayan-ng-pilipinas_TL.csv",
+          "size": 5733
+        },
+        "xlsx": {
+          "name": "tl-kronolohiya-ng-kasaysayan-ng-pilipinas_TL.xlsx",
+          "size": 9810
         }
       }
     },
