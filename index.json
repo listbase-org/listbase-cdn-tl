@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-20T02:13:28.127Z",
-  "total_datasets": 606,
-  "total_records": 455398,
+  "generated": "2026-12-20T02:13:40.187Z",
+  "total_datasets": 607,
+  "total_records": 455410,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tourism",
@@ -17082,6 +17082,31 @@
         "xlsx": {
           "name": "tl-pagsasabi-ng-oras-sa-filipino_TL.xlsx",
           "size": 7568
+        }
+      }
+    },
+    {
+      "id": "tl-petsa-ng-bagong-taon-ng-mga-tsino",
+      "name": "Petsa ng Bagong Taon ng mga Tsino at Hayop sa Sodyak (2023–2034)",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "gregorian_year",
+        "date",
+        "animal",
+        "weekday"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Bagong_Taon_ng_mga_Tsino",
+      "updated": "2026-12",
+      "size": 3200,
+      "files": {
+        "csv": {
+          "name": "tl-petsa-ng-bagong-taon-ng-mga-tsino_TL.csv",
+          "size": 454
+        },
+        "xlsx": {
+          "name": "tl-petsa-ng-bagong-taon-ng-mga-tsino_TL.xlsx",
+          "size": 7136
         }
       }
     },
