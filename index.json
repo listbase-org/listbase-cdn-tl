@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-19T02:14:11.148Z",
-  "total_datasets": 605,
-  "total_records": 455375,
+  "generated": "2026-12-20T02:13:28.127Z",
+  "total_datasets": 606,
+  "total_records": 455398,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 5
+      "dataset_count": 6
     }
   ],
   "datasets": [
@@ -18446,6 +18446,29 @@
         "xlsx": {
           "name": "tl-zamboanga-peninsula-paliparan_TL.xlsx",
           "size": 7220
+        }
+      }
+    },
+    {
+      "id": "tl-antas-ng-katigasan-ng-mga-sangkap",
+      "name": "Antas ng Katigasan ng mga Sangkap at Mineral (Iskalang Mohs)",
+      "category": "units",
+      "record_count": 23,
+      "columns": [
+        "mohs_hardness",
+        "substance_or_mineral"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Antas-Mohs_ng_katigasan_ng_mineral",
+      "updated": "2026-12",
+      "size": 4632,
+      "files": {
+        "csv": {
+          "name": "tl-antas-ng-katigasan-ng-mga-sangkap_TL.csv",
+          "size": 1532
+        },
+        "xlsx": {
+          "name": "tl-antas-ng-katigasan-ng-mga-sangkap_TL.xlsx",
+          "size": 7667
         }
       }
     },
