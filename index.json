@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-21T02:19:39.826Z",
-  "total_datasets": 609,
-  "total_records": 455602,
+  "generated": "2026-12-21T02:19:50.478Z",
+  "total_datasets": 610,
+  "total_records": 455635,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -6550,6 +6550,31 @@
         "xlsx": {
           "name": "tl-malalaking-sakuna-sa-pilipinas_TL.xlsx",
           "size": 8786
+        }
+      }
+    },
+    {
+      "id": "tl-mga-arsobispo-ng-maynila",
+      "name": "Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan)",
+      "category": "history",
+      "record_count": 33,
+      "columns": [
+        "number",
+        "ordinary",
+        "appointed",
+        "served_until"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Arkidiyosesis_ng_Maynila",
+      "updated": "2026-12",
+      "size": 6899,
+      "files": {
+        "csv": {
+          "name": "tl-mga-arsobispo-ng-maynila_TL.csv",
+          "size": 2184
+        },
+        "xlsx": {
+          "name": "tl-mga-arsobispo-ng-maynila_TL.xlsx",
+          "size": 8378
         }
       }
     },

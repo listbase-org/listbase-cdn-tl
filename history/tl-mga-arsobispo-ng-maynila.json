@@ -1,0 +1,244 @@
+{
+  "id": "tl-mga-arsobispo-ng-maynila",
+  "name": "Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan)",
+  "title": "Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan)",
+  "description": "Talaan ng mga obispo at arsobispo (ordinaryo) ng Arkidiyosesis ng Maynila mula 1579, kasama ang petsa ng pagkakatalaga at pagtatapos ng panunungkulan.",
+  "category": "history",
+  "source": "https://tl.wikipedia.org/wiki/Arkidiyosesis_ng_Maynila",
+  "source_url": "https://tl.wikipedia.org/wiki/Arkidiyosesis_ng_Maynila",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "ordinary",
+      "label": "Ordinary",
+      "type": "string"
+    },
+    {
+      "key": "appointed",
+      "label": "Appointed",
+      "type": "string"
+    },
+    {
+      "key": "served_until",
+      "label": "Served Until",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "ordinary": "Domingo Salazar , O.P.",
+      "appointed": "6 Pebrero 1579",
+      "served_until": "4 Disyembre 1594"
+    },
+    {
+      "number": "2",
+      "ordinary": "Ignacio Santibañez, O.F.M.",
+      "appointed": "30 Agosto 1595",
+      "served_until": "14 Agosto 1598"
+    },
+    {
+      "number": "3",
+      "ordinary": "Miguel de Benavides, O.P.",
+      "appointed": "7 Oktubre 1602",
+      "served_until": "26 Hulyo 1605"
+    },
+    {
+      "number": "4",
+      "ordinary": "Diego Vazquez de Mercado",
+      "appointed": "28 Mayo 1608",
+      "served_until": "12 Hunyo 1616"
+    },
+    {
+      "number": "5",
+      "ordinary": "Miguel Garcia Serrano, O.S.A.",
+      "appointed": "12 Pebrero 1618",
+      "served_until": "14 Hunyo 1629"
+    },
+    {
+      "number": "6",
+      "ordinary": "Fernando Guerrero, O.S.A.",
+      "appointed": "9 Enero 1634",
+      "served_until": "1 Hulyo 1641"
+    },
+    {
+      "number": "7",
+      "ordinary": "Fernando Montero Espinosa",
+      "appointed": "5 Pebrero 1646",
+      "served_until": "1648"
+    },
+    {
+      "number": "8",
+      "ordinary": "Miguel de Poblete Casasola",
+      "appointed": "21 Hunyo 1649",
+      "served_until": "8 Disyembre 1667"
+    },
+    {
+      "number": "9",
+      "ordinary": "Juan Lopez, O.P.",
+      "appointed": "14 Nobyembre 1672",
+      "served_until": "12 Pebrero 1674"
+    },
+    {
+      "number": "10",
+      "ordinary": "Felipe Fernandez de Pardo, O.P.",
+      "appointed": "8 Enero 1680",
+      "served_until": "31 Disyembre 1689"
+    },
+    {
+      "number": "11",
+      "ordinary": "Diego Camacho",
+      "appointed": "28 Nobyembre 1695",
+      "served_until": "14 Enero 1704"
+    },
+    {
+      "number": "12",
+      "ordinary": "Francisco de la Cuesta, O.S.H.",
+      "appointed": "28 Abril 1704",
+      "served_until": "27 Setyembre 1723"
+    },
+    {
+      "number": "13",
+      "ordinary": "Carlos Bermudez de Castro",
+      "appointed": "20 Nobyembre 1724",
+      "served_until": "13 Nobyembre 1729"
+    },
+    {
+      "number": "14",
+      "ordinary": "Juan Angel Rodriguez, O.SS.T.",
+      "appointed": "17 Disyembre 1731",
+      "served_until": "24 Hunyo 1742"
+    },
+    {
+      "number": "15",
+      "ordinary": "Pedro Martinez de Arizala, O.F.M.",
+      "appointed": "3 Pebrero 1744",
+      "served_until": "28 Mayo 1755"
+    },
+    {
+      "number": "16",
+      "ordinary": "Manuel Antonio Rojo",
+      "appointed": "19 Disyembre 1757",
+      "served_until": "30 Enero 1764"
+    },
+    {
+      "number": "17",
+      "ordinary": "Basilio Tomas Sancho Hernando, Sch. P.",
+      "appointed": "14 Abril 1766",
+      "served_until": "15 Disyembre 1787"
+    },
+    {
+      "number": "18",
+      "ordinary": "Juan Antonio Gallego, O.F.M.",
+      "appointed": "15 Disyembre 1788",
+      "served_until": "17 Mayo 1797"
+    },
+    {
+      "number": "19",
+      "ordinary": "Juan Antonio Zulaibar, O.P.",
+      "appointed": "26 Marso 1804",
+      "served_until": "4 Marso 1824"
+    },
+    {
+      "number": "20",
+      "ordinary": "Hilarion Diez, O.S.A.",
+      "appointed": "3 Hulyo 1826",
+      "served_until": "7 Mayo 1829"
+    },
+    {
+      "number": "21",
+      "ordinary": "Jose Maria Segui, O.S.A.",
+      "appointed": "5 Hulyo 1830",
+      "served_until": "4 Hulyo 1845"
+    },
+    {
+      "number": "22",
+      "ordinary": "Jose Aranguren, O.R.S.A.",
+      "appointed": "19 Enero 1846",
+      "served_until": "18 Abril 1861"
+    },
+    {
+      "number": "23",
+      "ordinary": "Gregorio Meliton Martinez",
+      "appointed": "23 Disyembre 1861",
+      "served_until": "30 Setyembre 1875"
+    },
+    {
+      "number": "24",
+      "ordinary": "Pedro Payo, O.P.",
+      "appointed": "Enero, 28 1876",
+      "served_until": "1 Enero 1889"
+    },
+    {
+      "number": "25",
+      "ordinary": "Bernardino Nozaleda, O.P.",
+      "appointed": "27 Mayo 1889",
+      "served_until": "Pebrero 1902"
+    },
+    {
+      "number": "26",
+      "ordinary": "Jeremiah James Harty",
+      "appointed": "6 Hunyo 1903",
+      "served_until": "16 Mayo 1916"
+    },
+    {
+      "number": "27",
+      "ordinary": "Michael James O’Doherty",
+      "appointed": "6 Setyembre 1916",
+      "served_until": "13 Oktubre 1949"
+    },
+    {
+      "number": "28",
+      "ordinary": "Gabriel Reyes",
+      "appointed": "13 Oktubre 1949",
+      "served_until": "10 Oktubre 1952"
+    },
+    {
+      "number": "29",
+      "ordinary": "Rufino Santos",
+      "appointed": "10 Pebrero 1953",
+      "served_until": "3 Setyembre 1973"
+    },
+    {
+      "number": "30",
+      "ordinary": "Jaime Sin",
+      "appointed": "21 Enero 1974",
+      "served_until": "21 Nobyembre 2003"
+    },
+    {
+      "number": "31",
+      "ordinary": "Gaudencio Rosales",
+      "appointed": "21 Nobyembre 2003",
+      "served_until": "12 Disyembre 2011"
+    },
+    {
+      "number": "32",
+      "ordinary": "Luis Antonio Tagle",
+      "appointed": "12 Disyembre 2011",
+      "served_until": "9 Pebrero 2020"
+    },
+    {
+      "number": "33",
+      "ordinary": "Jose Advincula",
+      "appointed": "21 Hunyo 2021",
+      "served_until": "kasalukuyan"
+    }
+  ],
+  "meta": {
+    "title": "Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan) - Free Download",
+    "description": "Talaan ng mga obispo at arsobispo (ordinaryo) ng Arkidiyosesis ng Maynila mula 1579, kasama ang petsa ng pagkakatalaga at pagtatapos ng panunungkulan. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan) | ListBase",
+    "seo_description": "Download Mga Arsobispo at Ordinaryo ng Maynila (1579–kasalukuyan) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Arkidiyosesis_ng_Maynila"
+    ]
+  }
+}
