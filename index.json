@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-20T02:13:40.187Z",
-  "total_datasets": 607,
-  "total_records": 455410,
+  "generated": "2026-12-21T02:19:27.664Z",
+  "total_datasets": 608,
+  "total_records": 455587,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -2124,6 +2124,29 @@
         "xlsx": {
           "name": "tl-mga-kalihim-ng-pananalapi_TL.xlsx",
           "size": 9184
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kompanyang-nakahimpil-sa-pilipinas",
+      "name": "Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya",
+      "category": "economy",
+      "record_count": 177,
+      "columns": [
+        "company",
+        "industry"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_kompanyang_nakahimpil_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 18731,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kompanyang-nakahimpil-sa-pilipinas_TL.csv",
+          "size": 8477
+        },
+        "xlsx": {
+          "name": "tl-mga-kompanyang-nakahimpil-sa-pilipinas_TL.xlsx",
+          "size": 11041
         }
       }
     },

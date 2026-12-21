@@ -1,0 +1,744 @@
+{
+  "id": "tl-mga-kompanyang-nakahimpil-sa-pilipinas",
+  "name": "Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya",
+  "title": "Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya",
+  "description": "Talaan ng mga kompanya, bangko, airline, hotel at iba pang negosyong nakabase sa Pilipinas, nakagrupo ayon sa industriya.",
+  "category": "economy",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_kompanyang_nakahimpil_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_kompanyang_nakahimpil_sa_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 177,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Aviation Composite Technology",
+      "industry": "Mga Kompanyang Eronautika"
+    },
+    {
+      "company": "Air Philippines",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Zest Air",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Cebu Pacific",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Cebgo",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Interisland Airlines",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Laoag International Airlines",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Philippine Airlines",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "South East Asian Airlines (Seair)",
+      "industry": "Mga Airline"
+    },
+    {
+      "company": "Golden ABC ( Penshoppe )",
+      "industry": "Mga Damitan"
+    },
+    {
+      "company": "Suyen Corporation ( Bench )",
+      "industry": "Mga Damitan"
+    },
+    {
+      "company": "Secosana",
+      "industry": "Mga Damitan"
+    },
+    {
+      "company": "National Bookstore",
+      "industry": "Mga Pamilihan ng Aklat"
+    },
+    {
+      "company": "Powerbooks",
+      "industry": "Mga Pamilihan ng Aklat"
+    },
+    {
+      "company": "Goodwill Bookstore",
+      "industry": "Mga Pamilihan ng Aklat"
+    },
+    {
+      "company": "Fully Booked",
+      "industry": "Mga Pamilihan ng Aklat"
+    },
+    {
+      "company": "Al-Amanah Islamic Investment Bank of the Philippines (Islamic Bank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Allied Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Asian Development Bank (ADB)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Asia United Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Asiatrust Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Banco de Oro Universal Bank (BDO Unibank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Banco Filipino",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Bangko ng Kapuluan ng Pilipinas (BPI)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Bangko ng Kapuluan ng Pilipinas (Landbank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "BPI Family Savings Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Centennial Savings Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Chinabank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Development Bank of the Philippines (DBP)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "East West Banking Corporation",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Equitable PCI Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Export and Industry Bank (Exportbank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "International Exchange Bank (iBank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Manila Banking Corporation (Manilabank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Metropolitan Bank and Trust Company (Metrobank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Pambansang Bangko ng Pilipinas (PNB)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Philippine Bank of Communications (PBCOM)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Philippine Savings Bank (PSBank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Philippine Veterans Bank (PVB)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Philtrust Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Planters Development Bank (Plantersbank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Quedan Rural Credit and Guarantee Corporation (Quedancor)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Prudential Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Rizal Commercial Banking Corporation (RCBC)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Security Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Standard Chartered Bank",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Union Bank of the Philippines (Unionbank)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "United Coconut Planters Bank (UCPB)",
+      "industry": "Mga Bangko"
+    },
+    {
+      "company": "Coca Cola Bottlers Philippines",
+      "industry": "Mga Inumin"
+    },
+    {
+      "company": "Cosmos Bottling",
+      "industry": "Mga Inumin"
+    },
+    {
+      "company": "Nutrilicious",
+      "industry": "Mga Inumin"
+    },
+    {
+      "company": "Pepsi Cola Products Philippines",
+      "industry": "Mga Inumin"
+    },
+    {
+      "company": "Tolman Manufacturing Inc.",
+      "industry": "Mga Inumin"
+    },
+    {
+      "company": "Philippine National Construction Corporation",
+      "industry": "Konstruksiyon"
+    },
+    {
+      "company": "DM Consunji, Inc.",
+      "industry": "Konstruksiyon"
+    },
+    {
+      "company": "EEI Corporation",
+      "industry": "Konstruksiyon"
+    },
+    {
+      "company": "EPD Construction",
+      "industry": "Konstruksiyon"
+    },
+    {
+      "company": "Concepcion Industries",
+      "industry": "Mga Elektroniko at Gamitang Elektroniko"
+    },
+    {
+      "company": "DFNN Group of Companies",
+      "industry": "Mga Elektroniko at Gamitang Elektroniko"
+    },
+    {
+      "company": "National Power Corporation",
+      "industry": "Enerhiya"
+    },
+    {
+      "company": "Metro Manila Electric Company",
+      "industry": "Enerhiya"
+    },
+    {
+      "company": "Dagupan Electric Company",
+      "industry": "Enerhiya"
+    },
+    {
+      "company": "Batanes Electric Resources Corp.",
+      "industry": "Enerhiya"
+    },
+    {
+      "company": "Mercury Drug",
+      "industry": "Tindahang Pagkain at Pagamot"
+    },
+    {
+      "company": "South Supermarkets",
+      "industry": "Tindahang Pagkain at Pagamot"
+    },
+    {
+      "company": "Generika Drugstore",
+      "industry": "Tindahang Pagkain at Pagamot"
+    },
+    {
+      "company": "The Generics Pharmacy",
+      "industry": "Tindahang Pagkain at Pagamot"
+    },
+    {
+      "company": "Asia Brewery",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Edward Keller Phils Inc.",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "GenOSI, Inc.",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Leslies Corporation",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Mer-Nel's",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Mix Plant, Inc.",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Newly Weds Foods",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "New Zealand Creamery, Inc.",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Purechem Corporation-Ferna",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "RFM Corporation",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Universal Robina",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Zenith Foods Corporation",
+      "industry": "Produksiyon ng Pagkain"
+    },
+    {
+      "company": "Crossings",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Rustan's",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "SM Prime Holdings",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Ayala Malls",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Market! Market!",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Robinson's Malls",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Shangri-La Plaza",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Ever Gotesco Malls",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Uniwide",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Fair Mart",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Plaza Fair",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Fair Center",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Araneta Center",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Unimart",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Shopwise",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Pricesmart",
+      "industry": "Mga Merkansiang Heneral"
+    },
+    {
+      "company": "Manila Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "New World Renaissance",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Crowne Plaza Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Holiday Inn Galleria",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "The Heritage Hotel Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Manila Diamond Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Century Park Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Dusit Hotel Nikko",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "The Peninsula Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Mandarin Oriental Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Edsa Shangri-la Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Makati Shangri-La Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Traders Hotel Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Pan Pacific Hotel Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Hyatt Hotel and Casino Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Hyatt Regency Hotel Manila",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Sofitel Philippine Plaza",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Grand Boulevard Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Manila Pavilion Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Philippine Amusement and Gaming Corporation (Pagcor)",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Mactan Island Shangri-La Resort",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Plantation Bay Resort",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Cebu City Marriott Hotel",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Marco Polo Hotel Davao",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Waterfront Insular Hotel Davao",
+      "industry": "Mga Hotel, Kasino, at Resort"
+    },
+    {
+      "company": "Ayala Corporation",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "Benpres Holdings",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "First Philippine Holdings",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "JG Summit Holdings",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "San Miguel Corporation (SMC)",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "SM Prime Holdings",
+      "industry": "Mga Kompanyang Naghahawak"
+    },
+    {
+      "company": "Airfreight 2100",
+      "industry": "Mga Koreo, Pakete, and Dala-dalahan Hatid"
+    },
+    {
+      "company": "Johnny Air Cargo",
+      "industry": "Mga Koreo, Pakete, and Dala-dalahan Hatid"
+    },
+    {
+      "company": "ABS-CBN Broadcasting",
+      "industry": "Media"
+    },
+    {
+      "company": "Associated Broadcasting Company (ABC)",
+      "industry": "Media"
+    },
+    {
+      "company": "Business Mirror",
+      "industry": "Media"
+    },
+    {
+      "company": "Business World",
+      "industry": "Media"
+    },
+    {
+      "company": "GMA Network",
+      "industry": "Media"
+    },
+    {
+      "company": "Intercontinental Broadcasting Corporation (IBC)",
+      "industry": "Media"
+    },
+    {
+      "company": "Malaya",
+      "industry": "Media"
+    },
+    {
+      "company": "Manila Bulletin",
+      "industry": "Media"
+    },
+    {
+      "company": "Manila Standard Today",
+      "industry": "Media"
+    },
+    {
+      "company": "Manila Times",
+      "industry": "Media"
+    },
+    {
+      "company": "MTV Philippines",
+      "industry": "Media"
+    },
+    {
+      "company": "National Broadcasting Network (NBN)",
+      "industry": "Media"
+    },
+    {
+      "company": "Philippine Daily Inquirer",
+      "industry": "Media"
+    },
+    {
+      "company": "Philippine Star",
+      "industry": "Media"
+    },
+    {
+      "company": "Progressive Broadcasting Corporation (UNTV)",
+      "industry": "Media"
+    },
+    {
+      "company": "Radio Philippines Network (RPN)",
+      "industry": "Media"
+    },
+    {
+      "company": "Zoe Broadcasting Network",
+      "industry": "Media"
+    },
+    {
+      "company": "Ford Motor Company Philippines (Ford, Mazda)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Mitsubishi Motors Philippines Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Toyota Motor Philippines Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "General Motors Automobiles Philippines Corporation (Chevrolet)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Nissan Motor Philippines Incorporated",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Hyundai Asia Resources Incorporated",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Isuzu Philippines Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Viking Cars (Volvo)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "PGA Cars (Audi, Porsche)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Honda Cars Philippines Incorporated",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "CATS Motors (Mercedes Benz, Chrysler, Dodge, Jeep)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Universal Motors Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Columbian Motors Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "BMW Philippines Incorporated",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Jaguar Philippines Corporation (Jaguar, Land Rover)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "AutoFrance Philippines Incorporated (Peugeot)",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Francisco Motors Corporation",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Sarao Motor",
+      "industry": "Mga Sasakyan at Parte"
+    },
+    {
+      "company": "Interphil",
+      "industry": "Mga Parmasiyutiko"
+    },
+    {
+      "company": "Zuellig Pharma",
+      "industry": "Mga Parmasiyutiko"
+    },
+    {
+      "company": "Toby's",
+      "industry": "Mga Pamilihang Pampalakasan"
+    },
+    {
+      "company": "Olympic Gold",
+      "industry": "Mga Pamilihang Pampalakasan"
+    },
+    {
+      "company": "Converge ICT Solutions",
+      "industry": "Telekomunikasyon"
+    },
+    {
+      "company": "Globe Telecom",
+      "industry": "Telekomunikasyon"
+    },
+    {
+      "company": "Philippine Long Distance Telephone Company (PLDT)",
+      "industry": "Telekomunikasyon"
+    },
+    {
+      "company": "Digital Telecommunications Philippines (Digitel)",
+      "industry": "Telekomunikasyon"
+    },
+    {
+      "company": "Pilipino Telephone Corporation (Piltel)",
+      "industry": "Telekomunikasyon"
+    },
+    {
+      "company": "Fortune Tobacco",
+      "industry": "Tabako"
+    },
+    {
+      "company": "Banana Peel ( mga tsinelas )",
+      "industry": "Iba Pang Mga Uri ng Pamilihan"
+    },
+    {
+      "company": "Manila Electric ( Meralco )",
+      "industry": "Mga Kagamitan: Gas, Kuryente, Tubig"
+    },
+    {
+      "company": "Manila Water",
+      "industry": "Mga Kagamitan: Gas, Kuryente, Tubig"
+    },
+    {
+      "company": "Maynilad Water Services",
+      "industry": "Mga Kagamitan: Gas, Kuryente, Tubig"
+    }
+  ],
+  "meta": {
+    "title": "Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya - Free Download",
+    "description": "Talaan ng mga kompanya, bangko, airline, hotel at iba pang negosyong nakabase sa Pilipinas, nakagrupo ayon sa industriya. Contains 177 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya | ListBase",
+    "seo_description": "Download Mga Kompanyang Nakahimpil sa Pilipinas ayon sa Industriya — 177 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 177 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_kompanyang_nakahimpil_sa_Pilipinas"
+    ]
+  }
+}
