@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-21T02:19:27.664Z",
-  "total_datasets": 608,
-  "total_records": 455587,
+  "generated": "2026-12-21T02:19:39.826Z",
+  "total_datasets": 609,
+  "total_records": 455602,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -16965,6 +16965,32 @@
         "xlsx": {
           "name": "tl-mga-buwan-bilang-ng-araw-at-pinagmulan_TL.xlsx",
           "size": 7440
+        }
+      }
+    },
+    {
+      "id": "tl-mga-buwan-ng-kalendaryong-juliyano",
+      "name": "Mga Buwan ng Kalendaryong Juliyano at Haba ng mga Ito",
+      "category": "time",
+      "record_count": 15,
+      "columns": [
+        "roman_month",
+        "length_before_46_bc",
+        "length_in_46_bc",
+        "length_from_45_bc",
+        "tagalog_month"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kalendaryong_Juliyano",
+      "updated": "2026-12",
+      "size": 4834,
+      "files": {
+        "csv": {
+          "name": "tl-mga-buwan-ng-kalendaryong-juliyano_TL.csv",
+          "size": 872
+        },
+        "xlsx": {
+          "name": "tl-mga-buwan-ng-kalendaryong-juliyano_TL.xlsx",
+          "size": 7407
         }
       }
     },
