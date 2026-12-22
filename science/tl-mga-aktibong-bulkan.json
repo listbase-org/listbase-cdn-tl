@@ -1,0 +1,304 @@
+{
+  "id": "tl-mga-aktibong-bulkan",
+  "name": "Mga Aktibong Bulkan sa Pilipinas",
+  "title": "Mga Aktibong Bulkan sa Pilipinas",
+  "description": "Mga aktibong bulkan sa Pilipinas na may taas, koordinado, lalawigan, bilang ng pagputok at kasalukuyang kalagayan.",
+  "category": "science",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_aktibong_bulkan_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_aktibong_bulkan_sa_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "number"
+    },
+    {
+      "key": "elevation_ft",
+      "label": "Elevation Ft",
+      "type": "number"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "eruptions",
+      "label": "Eruptions",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Pangkat Ambalatungan",
+      "elevation_m": 2329,
+      "elevation_ft": 7641,
+      "coordinates": "17°18′40″N 121°06′13″E",
+      "province": "Kalinga",
+      "eruptions": 0,
+      "status": "Hindi tiyak kung pumutok noong 1952. May mga pagsingaw ( fyumarol at solfatara ) at mainit na bukal"
+    },
+    {
+      "name": "Babuyan Claro",
+      "elevation_m": 843,
+      "elevation_ft": 2766,
+      "coordinates": "19°31′23″N 121°56′24″E",
+      "province": "Cagayan",
+      "eruptions": 3,
+      "status": "May mga naiulat na pagputok noong 1831, 1860, at 1913. May mainit na bukal sa timog na bahagi"
+    },
+    {
+      "name": "Banahaw",
+      "elevation_m": 2169,
+      "elevation_ft": 7116,
+      "coordinates": "14°04′N 121°29′E",
+      "province": "Laguna , Quezon",
+      "eruptions": 4,
+      "status": "Hindi tiyak kung may pagputok na kasabay noong nagkaroon ng pagdaloy ng putik noong 1730, 1743, 1843, at 1909."
+    },
+    {
+      "name": "Biliran",
+      "elevation_m": 1340,
+      "elevation_ft": 4400,
+      "coordinates": "11°33′29″N 124°30′47″E",
+      "province": "Biliran",
+      "eruptions": 1,
+      "status": "May preatikong pagputok noong 1939. May pagsingaw at mainit na mga bukal"
+    },
+    {
+      "name": "Bulusan",
+      "elevation_m": 1565,
+      "elevation_ft": 5135,
+      "coordinates": "12°46′12″N 124°03′00″E",
+      "province": "Sorsogon",
+      "eruptions": 17,
+      "status": "May mga pagputok mula 1886 hanggang 2022. Tuloy-tuloy na minamanmanan"
+    },
+    {
+      "name": "Cabalian",
+      "elevation_m": 945,
+      "elevation_ft": 3100,
+      "coordinates": "10°17′13.2″N 125°13.25′0″E",
+      "province": "Southern Leyte",
+      "eruptions": 1,
+      "status": "Huling pumutok noong 1820 batay sa pagsukat ng radiocarbon ng deposito ng uson nito"
+    },
+    {
+      "name": "Cagua",
+      "elevation_m": 1160,
+      "elevation_ft": 3810,
+      "coordinates": "18°13′19″N 122°07′23″E",
+      "province": "Cagayan",
+      "eruptions": 1,
+      "status": "Pumutok noong 1860 at malakas na pagsingaw noong 1907. May mga mainit na bukal sa hilagang-kanluran at hilagang hilagang-silangang giliran"
+    },
+    {
+      "name": "Camiguin de Babuyanes",
+      "elevation_m": 712,
+      "elevation_ft": 2336,
+      "coordinates": "18°49′48″N 121°51′36″E",
+      "province": "Cagayan",
+      "eruptions": 1,
+      "status": "Naiulat na pumutok noong 1857. May pagsingaw at mainit na bukal"
+    },
+    {
+      "name": "Didicas",
+      "elevation_m": 843,
+      "elevation_ft": 2766,
+      "coordinates": "19°04′37″N 122°12′07″E",
+      "province": "Cagayan",
+      "eruptions": 6,
+      "status": "Pumutok noong 1773, 1856, 1900, 1952, 1969 at 1978. Nakalubog sa ilalim ng dagat ngunit lumitaw noong 1952 nang mabuo ang isang permanenteng isla"
+    },
+    {
+      "name": "Hibok-Hibok",
+      "elevation_m": 1332,
+      "elevation_ft": 4370,
+      "coordinates": "9°12′11″N 124°40′23″E",
+      "province": "Camiguin",
+      "eruptions": 5,
+      "status": "Pumutok noong 1827, 1862, 1871 at 1948–1952. Tuloy-tuloy na minamanmanan."
+    },
+    {
+      "name": "Iraya",
+      "elevation_m": 1009,
+      "elevation_ft": 3310,
+      "coordinates": "20°28′08″N 122°00′36″E",
+      "province": "Batanes",
+      "eruptions": 1,
+      "status": "Huling pumutok noong 1454. May serye ng mga paglindol noong 1998."
+    },
+    {
+      "name": "Iriga",
+      "elevation_m": 1143,
+      "elevation_ft": 3750,
+      "coordinates": "13°27′25″N 123°27′25″E",
+      "province": "Camarines Sur",
+      "eruptions": 0,
+      "status": "Ang napaulat na pagputok noong 1628 ay napatunayang hindi pala totoo"
+    },
+    {
+      "name": "Isarog",
+      "elevation_m": 1143,
+      "elevation_ft": 3750,
+      "coordinates": "13°39′29″N 123°22′48″E",
+      "province": "Camarines Sur",
+      "eruptions": 2,
+      "status": "Huling pumutok sa pagitan ng 3500 BCE ± 125 taon at 2374 BCE ± 87 taon batay sa pagsusukat ng radiocarbon."
+    },
+    {
+      "name": "Pangkat Jolo",
+      "elevation_m": 620,
+      "elevation_ft": 2030,
+      "coordinates": "6°00′47″N 121°03′25″E",
+      "province": "Sulu",
+      "eruptions": 0,
+      "status": "May pagputok sa ilalim ng dagat noong 1897. Kasama sa pangkat na ito ang bulkang Bud Dajo , isang sinderong apa o apang-baga ( cinder cone ) sa Isla ng Jolo , na nasa listahan ng PHIVOLCS."
+    },
+    {
+      "name": "Kanlaon",
+      "elevation_m": 2435,
+      "elevation_ft": 7989,
+      "coordinates": "10°24′43″N 123°07′55″E",
+      "province": "Negros Occidental , Negros Oriental",
+      "eruptions": 26,
+      "status": "Pumutok nang ilang beses mula 1886 hanggang 2006. May maliit na pagputok ng singaw noong Nobyembre 2015. Tuloy-tuloy na minamanmanan"
+    },
+    {
+      "name": "Leonard Kniaseff",
+      "elevation_m": 200,
+      "elevation_ft": 660,
+      "coordinates": "7°22′55″N 126°02′49″E",
+      "province": "Davao de Oro",
+      "eruptions": 1,
+      "status": "Huling pumutok noong taong 120 CE. Malakas ang mga mainit na bukal"
+    },
+    {
+      "name": "Makaturing",
+      "elevation_m": 1940,
+      "elevation_ft": 6360,
+      "coordinates": "7°38′49″N 124°19′12″E",
+      "province": "Lanao del Sur",
+      "eruptions": 2,
+      "status": "Pumutok noong 1865 at 1882. Ang mga naiulat na pagputok nito noong 1856 at 1858 ay pagputok pala ng bulkang Ragang"
+    },
+    {
+      "name": "Matutum",
+      "elevation_m": 2286,
+      "elevation_ft": 7500,
+      "coordinates": "6°22′N 125°04′E",
+      "province": "South Cotabato",
+      "eruptions": 0,
+      "status": "May pagsingaw noong Marso 7, 1911 ngunit di tiyak kung may pagputok. May mga mainit na bukal sa Akmoan at Linan."
+    },
+    {
+      "name": "Mayon",
+      "elevation_m": 2460,
+      "elevation_ft": 8070,
+      "coordinates": "13°15′25″N 123°41′06″E",
+      "province": "Albay",
+      "eruptions": 54,
+      "status": "Ilang beses nang pumutok mula 1616 hanggang 2023. Tuloy-tuloy na minamanmanan."
+    },
+    {
+      "name": "Mélébingóy",
+      "elevation_m": 1784,
+      "elevation_ft": 5853,
+      "coordinates": "6°06′47″N 124°53′31″E",
+      "province": "South Cotabato",
+      "eruptions": 1,
+      "status": "Pumutok noong Enero 4, 1641 at bumuo ng kaldera"
+    },
+    {
+      "name": "Musuan",
+      "elevation_m": 646,
+      "elevation_ft": 2119,
+      "coordinates": "7°52′37″N 125°04′05″E",
+      "province": "Bukidnon",
+      "eruptions": 2,
+      "status": "May mga pagputok noong 1866 at 1867. May malakas na serye ng paglindol noong 1976."
+    },
+    {
+      "name": "Pinatubo",
+      "elevation_m": 1445,
+      "elevation_ft": 4741,
+      "coordinates": "15°08′N 120°21′E",
+      "province": "Zambales , Tarlac , Pampanga",
+      "eruptions": 4,
+      "status": "Muling pumutok noong 1991 na nagdulot sa ikalawang pinakamalaking pagputok ng bulkan sa ika-20 siglo . Sinundan ng mahihinang pagputok noong 1992 at 1993. Tuloy-tuloy na minamanmanan."
+    },
+    {
+      "name": "Ragang",
+      "elevation_m": 2815,
+      "elevation_ft": 9236,
+      "coordinates": "7°42′N 124°30′E",
+      "province": "Lanao del Sur , Cotabato",
+      "eruptions": 7,
+      "status": "Ilang beses na pumutok noong 1765 hanggang 1873. Di tiyak kung pumutok noong 1915 at 1916."
+    },
+    {
+      "name": "Bulkanikong Parang ng San Pablo ( San Pablo Volcanic Field )",
+      "elevation_m": 1090,
+      "elevation_ft": 3580,
+      "coordinates": "14°07′N 121°18′E",
+      "province": "Laguna , Batangas",
+      "eruptions": 0,
+      "status": "Ang huling pagputok noong taong 1350 CE +/- 100 taon ay bumuo sa Lawa ng Sampaloc"
+    },
+    {
+      "name": "Smith",
+      "elevation_m": 688,
+      "elevation_ft": 2257,
+      "coordinates": "19°32′02″N 121°55′01″E",
+      "province": "Cagayan",
+      "eruptions": 6,
+      "status": "Ilang beses pumutok sa pagitan ng 1652 hanggang 1924. Itinuturing na kasama ito ng Babuyan Claro sa GVP"
+    },
+    {
+      "name": "Taal",
+      "elevation_m": 311,
+      "elevation_ft": 1020,
+      "coordinates": "14°00′07″N 120°59′35″E",
+      "province": "Batangas",
+      "eruptions": 38,
+      "status": "Ilang beses nang pumutok mula pa noong 1572 hanggang sa kasalukuyan. Tuloy-tuloy na minamanmanan"
+    },
+    {
+      "name": "Di pa napapangalanang bulkan ( Ibugos )",
+      "elevation_m": -24,
+      "elevation_ft": -79,
+      "coordinates": "20°20′N 121°45′E",
+      "province": "Batanes",
+      "eruptions": 3,
+      "status": "Pumutok sa ilalim ng dagat noong 1773, 1850, at 1854."
+    }
+  ],
+  "meta": {
+    "title": "Mga Aktibong Bulkan sa Pilipinas - Free Download",
+    "description": "Mga aktibong bulkan sa Pilipinas na may taas, koordinado, lalawigan, bilang ng pagputok at kasalukuyang kalagayan. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Aktibong Bulkan sa Pilipinas | ListBase",
+    "seo_description": "Download Mga Aktibong Bulkan sa Pilipinas — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_aktibong_bulkan_sa_Pilipinas"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-22T02:13:34.524Z",
-  "total_datasets": 611,
-  "total_records": 455672,
+  "generated": "2026-12-22T02:13:37.842Z",
+  "total_datasets": 612,
+  "total_records": 455699,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -16064,6 +16064,34 @@
         "xlsx": {
           "name": "tl-malalakas-na-lindol-sa-pilipinas-mula-2001_TL.xlsx",
           "size": 8076
+        }
+      }
+    },
+    {
+      "id": "tl-mga-aktibong-bulkan",
+      "name": "Mga Aktibong Bulkan sa Pilipinas",
+      "category": "science",
+      "record_count": 27,
+      "columns": [
+        "name",
+        "elevation_m",
+        "elevation_ft",
+        "coordinates",
+        "province",
+        "eruptions",
+        "status"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_aktibong_bulkan_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 10615,
+      "files": {
+        "csv": {
+          "name": "tl-mga-aktibong-bulkan_TL.csv",
+          "size": 4935
+        },
+        "xlsx": {
+          "name": "tl-mga-aktibong-bulkan_TL.xlsx",
+          "size": 9603
         }
       }
     },
