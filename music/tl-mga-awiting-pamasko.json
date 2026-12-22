@@ -1,0 +1,226 @@
+{
+  "id": "tl-mga-awiting-pamasko",
+  "name": "Mga Awiting Pamasko",
+  "title": "Mga Awiting Pamasko",
+  "description": "Mga awiting Pamasko sa Tagalog, Ingles at Kastila na tanyag sa Pilipinas, kasama ang mang-aawit at taon kung nakasaad sa pinagmulan.",
+  "category": "music",
+  "source": "https://tl.wikipedia.org/wiki/Awiting_Pamasko",
+  "source_url": "https://tl.wikipedia.org/wiki/Awiting_Pamasko",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "performer_year",
+      "label": "Performer Year",
+      "type": "string"
+    },
+    {
+      "key": "language_group",
+      "label": "Language Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "song": "¿Dónde Está Santa Claus?",
+      "performer_year": "Augie Rios (1958), Guster (2004)",
+      "language_group": "Pamaskong Kastila"
+    },
+    {
+      "song": "Feliz Navidad",
+      "performer_year": "Jose Feliciano (1970), Boney M. (1981)",
+      "language_group": "Pamaskong Kastila"
+    },
+    {
+      "song": "Ang Pasko ay Sumapit",
+      "performer_year": "",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Bituin",
+      "performer_year": "Bukas Palad (1999)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Boom Tarat Tarat (Pasko Na)",
+      "performer_year": "Willie Revillame (2006)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Dahil sa Pasko",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Diwa ng Pasko",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Himig Pasko",
+      "performer_year": "Mabuhay Singers , APO Hiking Society (1981), Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Labingdalawang Araw ng Pasko",
+      "performer_year": "Fred Panopio (1975)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "MaGMAhalan Tayo Ngayong Pasko",
+      "performer_year": "Alden Richards (2015)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Merry Christmas Ninong Ko",
+      "performer_year": "Danilo Santos (1969)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Miss Kita Kung Christmas",
+      "performer_year": "Susan Fuentes (1990), Sharon Cuneta (1990)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Noche Buena",
+      "performer_year": "Marco Sison (1981)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pamasko Diyes Sentimos",
+      "performer_year": "Ama Sisters (1969)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko ang Damdamin",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko Blues",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko Na Naman",
+      "performer_year": "Janet Basco (1981)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko Na Naman Kaibigan",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko Na, Sinta Ko",
+      "performer_year": "Gary Valenciano (1986), Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko sa Bisaya",
+      "performer_year": "Ama Sisters (1966)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Pasko sa Pinas",
+      "performer_year": "Yeng Constantino (2006)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Paskong Dakila",
+      "performer_year": "Danilo Santos (1966)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Sa Araw ng Pasko",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Star ng Pasko",
+      "performer_year": "ABS-CBN (2009)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Tuloy Na Tuloy Pa Rin ang Pasko",
+      "performer_year": "APO Hiking Society (1990)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "Tuwing Pasko",
+      "performer_year": "Freddie Aguilar (1994)",
+      "language_group": "Pamaskong Tagalog"
+    },
+    {
+      "song": "A Perfect Christmas",
+      "performer_year": "Jose Mari Chan (1990)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "All I Want for Christmas Is You",
+      "performer_year": "Mariah Carey (1994)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Christmas in Our Hearts",
+      "performer_year": "Jose Mari Chan (1990)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Christmas Won't Be The Same Without You",
+      "performer_year": "Martin Nievera (1988)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "I'll Be Home for Christmas",
+      "performer_year": "Bing Crosby (1943)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "It's the Most Wonderful Time of the Year",
+      "performer_year": "Andy Williams (1963)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Little Christmas Tree",
+      "performer_year": "Jose Mari Chan (1990)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Mary's Boy Child",
+      "performer_year": "Harry Belafonte (1956)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Mary's Boy Child – Oh My Lord",
+      "performer_year": "Boney M. (1978)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "White Christmas",
+      "performer_year": "Bing Crosby (1942)",
+      "language_group": "Pamaskong Ingles"
+    },
+    {
+      "song": "Your Christmas Girl",
+      "performer_year": "Sarah Geronimo (2009)",
+      "language_group": "Pamaskong Ingles"
+    }
+  ],
+  "meta": {
+    "title": "Mga Awiting Pamasko - Free Download",
+    "description": "Mga awiting Pamasko sa Tagalog, Ingles at Kastila na tanyag sa Pilipinas, kasama ang mang-aawit at taon kung nakasaad sa pinagmulan. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Awiting Pamasko | ListBase",
+    "seo_description": "Download Mga Awiting Pamasko — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Awiting_Pamasko"
+    ]
+  }
+}

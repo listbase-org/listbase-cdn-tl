@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-21T02:19:50.478Z",
-  "total_datasets": 610,
-  "total_records": 455635,
+  "generated": "2026-12-22T02:13:34.524Z",
+  "total_datasets": 611,
+  "total_records": 455672,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -7443,6 +7443,30 @@
         "xlsx": {
           "name": "tl-mga-awit-ng-metro-manila-popular-music-festival_TL.xlsx",
           "size": 12336
+        }
+      }
+    },
+    {
+      "id": "tl-mga-awiting-pamasko",
+      "name": "Mga Awiting Pamasko",
+      "category": "music",
+      "record_count": 37,
+      "columns": [
+        "song",
+        "performer_year",
+        "language_group"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Awiting_Pamasko",
+      "updated": "2026-12",
+      "size": 6818,
+      "files": {
+        "csv": {
+          "name": "tl-mga-awiting-pamasko_TL.csv",
+          "size": 2594
+        },
+        "xlsx": {
+          "name": "tl-mga-awiting-pamasko_TL.xlsx",
+          "size": 8151
         }
       }
     },
