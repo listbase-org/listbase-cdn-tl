@@ -1,0 +1,3386 @@
+{
+  "id": "tl-mga-himpilan-ng-radyo-sa-pilipinas",
+  "name": "Mga Himpilan ng Radyo sa Pilipinas",
+  "title": "Mga Himpilan ng Radyo sa Pilipinas",
+  "description": "Mga himpilan ng radyong AM at FM sa iba't ibang lalawigan ng Pilipinas, na may frequency, call sign, tatak, kumpanya, lakas at sinasaklaw na lugar.",
+  "category": "tech",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_radyo_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_radyo_sa_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 332,
+  "columns": [
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "frequency",
+      "label": "Frequency",
+      "type": "string"
+    },
+    {
+      "key": "call_sign",
+      "label": "Call Sign",
+      "type": "string"
+    },
+    {
+      "key": "brand",
+      "label": "Brand",
+      "type": "string"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "power",
+      "label": "Power",
+      "type": "string"
+    },
+    {
+      "key": "coverage",
+      "label": "Coverage",
+      "type": "string"
+    },
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "province": "Batanes",
+      "frequency": "1134 AM",
+      "call_sign": "DWPT",
+      "brand": "DWPT Radyo ng Bayan 1134",
+      "company": "",
+      "power": "5 kW",
+      "coverage": "Basco, Batanes",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "612 AM",
+      "call_sign": "DZTG",
+      "brand": "DZTG Radyo Ronda 621",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "684 AM",
+      "call_sign": "DZCV",
+      "brand": "DZCV Radyo Sanggunian 684",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "729 AM",
+      "call_sign": "DWPE",
+      "brand": "DWPE Radyo ng Bayan 729",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "765 AM",
+      "call_sign": "DZYT",
+      "brand": "DZYT Sonshine Radio 765",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "891 AM",
+      "call_sign": "DZGR",
+      "brand": "Bombo Radyo Tuguegarao",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "963 AM",
+      "call_sign": "DZHR",
+      "brand": "DZRH Nationwide",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "711 AM",
+      "call_sign": "DZYI",
+      "brand": "DZYI Sonshine Radio 711",
+      "company": "",
+      "power": "",
+      "coverage": "Ilagan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "801 AM",
+      "call_sign": "DZNC",
+      "brand": "Bombo Radyo Isabela",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "828 AM",
+      "call_sign": "DWRH",
+      "brand": "DZRH Nationwide",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "864 AM",
+      "call_sign": "DWSI",
+      "brand": "DWSI Sonshine Radio 864",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "981 AM",
+      "call_sign": "DWRS",
+      "brand": "DWRS Radyo Pilipino 981",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "1107 AM",
+      "call_sign": "DWDY",
+      "brand": "DWDY 1107",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "frequency": "819 AM",
+      "call_sign": "DWMG",
+      "brand": "AM 819 DWMG",
+      "company": "",
+      "power": "",
+      "coverage": "Bayombong, Nueva Vizcaya",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "frequency": "1233 AM",
+      "call_sign": "DWRV",
+      "brand": "DWRV 1233 Radyo Veritas",
+      "company": "Global Broadcasting System (affiliate: Century Broadcasting Network & Catholic Media Network)",
+      "power": "",
+      "coverage": "Bayombong, Nueva Vizcaya",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Quirino",
+      "frequency": "Walang Himpilang AM sa Quirino",
+      "call_sign": "Walang Himpilang AM sa Quirino",
+      "brand": "Walang Himpilang AM sa Quirino",
+      "company": "Walang Himpilang AM sa Quirino",
+      "power": "Walang Himpilang AM sa Quirino",
+      "coverage": "Walang Himpilang AM sa Quirino",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Batanes",
+      "frequency": "95.7 FM",
+      "call_sign": "DZYV",
+      "brand": "Radyo Yvatan",
+      "company": "Yvatan Media System - Countryside Radio Network",
+      "power": "",
+      "coverage": "Basco, Batanes",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Batanes",
+      "frequency": "103.7 FM",
+      "call_sign": "DWBT",
+      "brand": "Radyo Natin 103.7 - Basco",
+      "company": "",
+      "power": "",
+      "coverage": "Basco, Batanes",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "89.3 FM",
+      "call_sign": "DWWQ",
+      "brand": "Barangay 89.3 Tuguegarao",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "90.1 FM",
+      "call_sign": "DWRC",
+      "brand": "DWRC Radyo Cagayano 90.1",
+      "company": "",
+      "power": "",
+      "coverage": "Baggao, Cagayan",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "91.7 FM",
+      "call_sign": "DWCK",
+      "brand": "91.7 Magik FM",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "92.5 FM",
+      "call_sign": "DWYA",
+      "brand": "Bay Radio 92.5",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "93.3 FM",
+      "call_sign": "DWIC",
+      "brand": "93.3 Star FM",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "94.1 FM",
+      "call_sign": "DWMN",
+      "brand": "94.1 Love Radio",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "96.5 FM",
+      "call_sign": "DWRJ",
+      "brand": "RJ 100 Tuguegarao",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "98.1 FM",
+      "call_sign": "DWVY-FM",
+      "brand": "Valley 98 Tuguegarao",
+      "company": "Valley Broadcast Service",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "98.9 FM",
+      "call_sign": "DZVY-FM",
+      "brand": "Valley 98 Aparri",
+      "company": "Valley Broadcast Service",
+      "power": "",
+      "coverage": "Aparri, Cagayan",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "100.5 FM",
+      "call_sign": "DWXY",
+      "brand": "100.5 Big Sound FM",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "101.1 FM",
+      "call_sign": "DWCY",
+      "brand": "Radyo Natin 101.1 Claveria",
+      "company": "",
+      "power": "",
+      "coverage": "Claveria, Cagayan",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "101.5 FM",
+      "call_sign": "DWGN",
+      "brand": "Radyo Maria 101.5 Tuguegarao",
+      "company": "",
+      "power": "",
+      "coverage": "Tuguegarao City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "102.1 FM",
+      "call_sign": "DWWW",
+      "brand": "Radyo Natin 102.1 - Aparri",
+      "company": "",
+      "power": "",
+      "coverage": "Aparri, Cagayan",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Cagayan",
+      "frequency": "103.3 FM",
+      "call_sign": "DWGN",
+      "brand": "Radyo Natin 103.3 - Gattaran",
+      "company": "",
+      "power": "",
+      "coverage": "Gattaran, Cagayan",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "88.5 FM",
+      "call_sign": "DWND",
+      "brand": "88dot5 DWND",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "89.7 FM",
+      "call_sign": "DWHI",
+      "brand": "89.7 Yes! FM - Cauayan",
+      "company": "",
+      "power": "",
+      "coverage": "Ilagan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "92.5 FM",
+      "call_sign": "DWHT",
+      "brand": "Hot 92.5 FM",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "92.9 FM",
+      "call_sign": "DWYI",
+      "brand": "Bay Radio 92.9",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "93.7 FM",
+      "call_sign": "DWTR",
+      "brand": "93.7 Hot FM",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "94.5 FM",
+      "call_sign": "DWIP",
+      "brand": "94.5 Love Radio",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "95.3 FM",
+      "call_sign": "DWWC",
+      "brand": "95.3 Big Sound FM",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "96.1 FM",
+      "call_sign": "DWIT",
+      "brand": "96.1 Star FM",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "97.7 FM",
+      "call_sign": "DWMX",
+      "brand": "97.7 Mix-FM",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "99.3 FM",
+      "call_sign": "DWKB",
+      "brand": "99.3 Light FM",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "101.7 FM",
+      "call_sign": "DWYE",
+      "brand": "101.7 Hot FM - Cauayan",
+      "company": "",
+      "power": "",
+      "coverage": "Cauayan City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Isabela",
+      "frequency": "102.1 FM",
+      "call_sign": "DWGN",
+      "brand": "Radyo Maria 102.1 Isabela",
+      "company": "",
+      "power": "",
+      "coverage": "Santiago City",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "frequency": "90.1 FM",
+      "call_sign": "DZRV",
+      "brand": "90.1 Spirit FM",
+      "company": "",
+      "power": "",
+      "coverage": "Bayombong, Nueva Vizcaya",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "frequency": "104.5 FM",
+      "call_sign": "DWGL",
+      "brand": "104.5 Radyo Natin FM - Bayombong",
+      "company": "",
+      "power": "",
+      "coverage": "Bayombong, Nueva Vizcaya",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Nueva Vizcaya",
+      "frequency": "101.3 FM",
+      "call_sign": "DWDC",
+      "brand": "101.3 Big Sound FM",
+      "company": "",
+      "power": "",
+      "coverage": "Solano, Nueva Vizcaya",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Quirino",
+      "frequency": "101.7 FM",
+      "call_sign": "DZVJ",
+      "brand": "Radyo Natin 101.7 - Maddela",
+      "company": "",
+      "power": "",
+      "coverage": "Maddela, Quirino",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Quirino",
+      "frequency": "103.3 FM",
+      "call_sign": "DZQY",
+      "brand": "Radyo Quirino",
+      "company": "Quirino Community Media Service - Countryside Radio Network",
+      "power": "",
+      "coverage": "Maddela, Quirino",
+      "section": "Lambak Cagayan (Rehiyon 2)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "693 AM",
+      "call_sign": "DYKX",
+      "brand": "DZRH Kalibo",
+      "company": "Manila Broadcasting Company",
+      "power": "1 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "1107 AM",
+      "call_sign": "DYIN",
+      "brand": "Bombo Radyo Kalibo",
+      "company": "Bombo Radyo Philippines",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "1161 AM",
+      "call_sign": "DYKR",
+      "brand": "RMN Kalibo",
+      "company": "Radio Mindanao Network",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "1251 AM",
+      "call_sign": "DYRG-AM",
+      "brand": "Radyo Budyong Kalibo",
+      "company": "Intercontinental Broadcasting Corporation",
+      "power": "1 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Antique",
+      "frequency": "801 AM",
+      "call_sign": "DYKA",
+      "brand": "DYKA 801 Antique",
+      "company": "Radio Veritas-Global Broadcasting Corporation & Catholic Media Network",
+      "power": "2 KW",
+      "coverage": "San Jose, Antique",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Capiz",
+      "frequency": "657 AM",
+      "call_sign": "DYVR-AM",
+      "brand": "DYVR RMN News Roxas 657",
+      "company": "Radio Mindanao Network",
+      "power": "5 KW",
+      "coverage": "Roxas, Capiz",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Capiz",
+      "frequency": "900 AM",
+      "call_sign": "DYOW-AM",
+      "brand": "Bombo Radyo Roxas",
+      "company": "Bombo Radyo Philippines",
+      "power": "5 KW",
+      "coverage": "Roxas, Capiz",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Capiz",
+      "frequency": "1296 AM",
+      "call_sign": "DYJJ-AM",
+      "brand": "Radyo Budyong Roxas",
+      "company": "Intercontinental Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Roxas, Capiz",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Iloilo (maliban sa Lungsod ng Iloilo)",
+      "frequency": "873 AM",
+      "call_sign": "DYUP-AM",
+      "brand": "DYUP-AM",
+      "company": "University of the Philippines Visayas",
+      "power": "1 KW",
+      "coverage": "Miagao, Iloilo",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "585 AM",
+      "call_sign": "DYLL",
+      "brand": "Radyo ng Bayan Iloilo",
+      "company": "Philippine Broadcasting Service",
+      "power": "1 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "720 AM",
+      "call_sign": "DYOK",
+      "brand": "Aksyon Radyo Iloilo",
+      "company": "Pacific Broadcasting Systems",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "774 AM",
+      "call_sign": "DYRI",
+      "brand": "RMN News Iloilo 774",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "837 AM",
+      "call_sign": "DYFM",
+      "brand": "Bombo Radyo Iloilo",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "981 AM",
+      "call_sign": "DYBQ",
+      "brand": "Radyo Budyong Iloilo",
+      "company": "Intercontinental Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "1053 AM",
+      "call_sign": "DYSA",
+      "brand": "DYSA-AM 1053 ADG radio",
+      "company": "Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "1152 AM",
+      "call_sign": "DYRJ",
+      "brand": "DYRJ 1152",
+      "company": "Rajah Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "1323 AM",
+      "call_sign": "DYSI",
+      "brand": "Super Radyo DYSI Iloilo",
+      "company": "GMA Network Inc.",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "1485 AM",
+      "call_sign": "DYDH-AM",
+      "brand": "DZRH Iloilo",
+      "company": "Manila Broadcasting Company",
+      "power": "1 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "90.7 FM",
+      "call_sign": "DYQM",
+      "brand": "DYQM",
+      "company": "",
+      "power": "1 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "91.1 FM",
+      "call_sign": "DYYS",
+      "brand": "Yes FM Boracay",
+      "company": "Pacific Broadcasting Systems",
+      "power": "5 KW",
+      "coverage": "Boracay Island , Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "92.9 FM",
+      "call_sign": "DYRU",
+      "brand": "Barangay 92.9",
+      "company": "",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "93.5 FM",
+      "call_sign": "DYRK",
+      "brand": "93.5 Easy Rock Boracay",
+      "company": "Cebu Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Boracay Island , Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "97.3 FM",
+      "call_sign": "DYKP",
+      "brand": "97.3 Boracay Beach Radio",
+      "company": "Dream FM Network",
+      "power": "5 KW",
+      "coverage": "Boracay Island , Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "98.5 FM",
+      "call_sign": "DYSM",
+      "brand": "Hot FM 98.5 Kalibo",
+      "company": "",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "99.3 FM",
+      "call_sign": "DYYK",
+      "brand": "Brigada News FM Kalibo",
+      "company": "",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "100.1 FM",
+      "call_sign": "DYKL",
+      "brand": "Love Radio 100.1 Kalibo",
+      "company": "",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "104.1 FM",
+      "call_sign": "DYDJ",
+      "brand": "Mix FM Kalibo",
+      "company": "",
+      "power": "1 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "106.1 FM",
+      "call_sign": "DYJV",
+      "brand": "Radio Boracay 106.1/RB106",
+      "company": "One Media Boracay Inc.",
+      "power": "2 KW",
+      "coverage": "Boracay Island , Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Aklan",
+      "frequency": "107.7 FM",
+      "call_sign": "DYYK",
+      "brand": "Energy FM 107.7 Kalibo",
+      "company": "",
+      "power": "5 KW",
+      "coverage": "Kalibo, Aklan",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Antique",
+      "frequency": "91.7 FM",
+      "call_sign": "DYRS",
+      "brand": "Radyo Natin San Jose",
+      "company": "Radyo Natin Network",
+      "power": "5 KW",
+      "coverage": "San Jose, Antique",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Antique",
+      "frequency": "94.1 FM",
+      "call_sign": "DYKA",
+      "brand": "Spirit FM 94.1 Antique",
+      "company": "Radio Veritas-Global Broadcasting Corporation & Catholic Media Network",
+      "power": "2 KW",
+      "coverage": "San Jose, Antique",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Antique",
+      "frequency": "101.1 FM",
+      "call_sign": "DYRA",
+      "brand": "Radyo Natin Culasi",
+      "company": "Radyo Natin Network",
+      "power": "5 KW",
+      "coverage": "Culasi, Antique",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Antique",
+      "frequency": "106.9 FM",
+      "call_sign": "DYJJ",
+      "brand": "106.9 Hot FM Hamtic",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Hamtic, Antique",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Capiz",
+      "frequency": "105.7 FM",
+      "call_sign": "DYML",
+      "brand": "Love Radio",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Roxas, Capiz",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Iloilo (maliban sa Lungsod ng Iloilo)",
+      "frequency": "94.7 FM",
+      "call_sign": "DYMI",
+      "brand": "Shine Radio Calinog",
+      "company": "Radio Veritas-Global Broadcasting Corporation & Catholic Media Network",
+      "power": "2 KW",
+      "coverage": "Calinog, Iloilo",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Iloilo (maliban sa Lungsod ng Iloilo)",
+      "frequency": "102.7 FM",
+      "call_sign": "DYUP",
+      "brand": "102.7 UPV Radio",
+      "company": "University of the Philippines Visayas",
+      "power": "1 KW",
+      "coverage": "Miagao, Iloilo",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Iloilo (maliban sa Lungsod ng Iloilo)",
+      "frequency": "106.7 FM",
+      "call_sign": "DYIS",
+      "brand": "DYIS 106.7 Radyo Ugyon",
+      "company": "Philippine Broadcasting Service",
+      "power": "1 KW",
+      "coverage": "Santa Barbara, Iloilo",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "88.7 FM",
+      "call_sign": "DYKU",
+      "brand": "Mellow 887",
+      "company": "FBS Radio Network, Inc.",
+      "power": "1 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "89.5 FM",
+      "call_sign": "DYQN",
+      "brand": "89.5 Home Radio Iloilo",
+      "company": "Aliw Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "91.1 FM",
+      "call_sign": "DYMC",
+      "brand": "MOR 91.1 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "2 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "92.3 FM",
+      "call_sign": "DYST",
+      "brand": "92.3 Easy RocK",
+      "company": "RVV Broadcast Ventures & Pacific Broadcasting Systems",
+      "power": "5 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "92.7 FM",
+      "call_sign": "DYWT",
+      "brand": "Wild-FM 92.7",
+      "company": "UM Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "93.5 FM",
+      "call_sign": "DYMK",
+      "brand": "Barangay 93.5",
+      "company": "Asian-Pacific Broadcasting Company",
+      "power": "30 KW",
+      "coverage": "Iloilo , Capiz , Aklan , Antique , Negros , Guimaras",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "95.1 FM",
+      "call_sign": "DYIC",
+      "brand": "95.1 iFM Iloilo",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "97.5 FM",
+      "call_sign": "DYMB",
+      "brand": "Love Radio Iloilo",
+      "company": "RVV Broadcast Ventures & Manila Broadcasting Company",
+      "power": "8 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "98.3 FM",
+      "call_sign": "DYNJ",
+      "brand": "RJ 100 Nationwide",
+      "company": "Rajah Broadcasting Network",
+      "power": "2 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "99.5 FM",
+      "call_sign": "DYRF",
+      "brand": "Star FM Iloilo",
+      "company": "Bombo Radyo Philippines; Consolidated Broadcasting System",
+      "power": "5 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "100.7 FM",
+      "call_sign": "DYOZ",
+      "brand": "Z100 University",
+      "company": "San Agustin Broadcasting Corp. & Catholic Media Network",
+      "power": "6 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "101.9 FM",
+      "call_sign": "Pending Application (P.A.)",
+      "brand": "Hope 101.9",
+      "company": "Adventist Radio Network",
+      "power": "8 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "104.7 FM",
+      "call_sign": "Pending Unit (P.U.)",
+      "brand": "Power Radio 104.7",
+      "company": "Multipoint Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Iloilo",
+      "frequency": "107.9 FM",
+      "call_sign": "DYNY",
+      "brand": "107.9 Win Radio Iloilo",
+      "company": "Progressive Broadcasting Corporation",
+      "power": "15 KW",
+      "coverage": "Iloilo City",
+      "section": "Kanlurang Visayas (Rehiyon 6)"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "630 AM",
+      "call_sign": "DYWB",
+      "brand": "Bombo Radyo Bacolod",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "684 AM",
+      "call_sign": "DYEZ",
+      "brand": "Aksyon Radyo Bacolod",
+      "company": "Pacific Broadcasting Systems",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "747 AM",
+      "call_sign": "DYHB",
+      "brand": "DYHB 747 RMN Bacolod",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1035 AM",
+      "call_sign": "DYRL",
+      "brand": "Abyan Radyo",
+      "company": "Radio Corporation of the Philippines",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1080 AM",
+      "call_sign": "DYBH",
+      "brand": "DZRH Bacolod",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1143 AM",
+      "call_sign": "DYAF",
+      "brand": "Veritas 1143 Radyo Totoo Bacolod",
+      "company": "Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1179 AM",
+      "call_sign": "DYSB-AM",
+      "brand": "Super Radyo DYSB Bacolod",
+      "company": "GMA Network Inc.",
+      "power": "1 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1233 AM",
+      "call_sign": "DYVS",
+      "brand": "1233 DYVS Sweet Voice of Salvation",
+      "company": "Far East Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "1404 AM",
+      "call_sign": "DYKB",
+      "brand": "Radyo Ronda DYKB",
+      "company": "Radio Philippines Network /Nine Media Corporation",
+      "power": "1 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "90.3 FM",
+      "call_sign": "DYCP",
+      "brand": "Mom's Radio",
+      "company": "Southern Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "91.9 FM",
+      "call_sign": "DYKS",
+      "brand": "Love Radio Bacolod",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "94.3 FM",
+      "call_sign": "DYHT",
+      "brand": "94.3 iFM Bacolod",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "95.9 FM",
+      "call_sign": "DYIF",
+      "brand": "95.9 Star FM",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "96.7 FM",
+      "call_sign": "DYKR",
+      "brand": "W Rock 96.7",
+      "company": "Exodus Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "99.1 FM",
+      "call_sign": "DYBM",
+      "brand": "Crossover 99.1",
+      "company": "Mareco Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "99.9 FM",
+      "call_sign": "DYJR",
+      "brand": "RJ 100 Nationwide",
+      "company": "Rajah Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "101.5 FM",
+      "call_sign": "DYOO",
+      "brand": "MOR 101.5 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "102.3 FM",
+      "call_sign": "DYBC",
+      "brand": "Radyo5 102.3 News FM Bacolod",
+      "company": "Nation Broadcasting Corporation & TV5",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "103.1 FM",
+      "call_sign": "DYMG",
+      "brand": "Radyo Kumando Bacolod",
+      "company": "Westwind Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "105.5 FM",
+      "call_sign": "DYMY",
+      "brand": "Easy Rock Bacolod",
+      "company": "Cebu Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "106.3 FM",
+      "call_sign": "DYBE",
+      "brand": "Magic 106.3 Bacolod",
+      "company": "Quest Broadcasting Inc.",
+      "power": "5 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "Lungsod ng Bacolod",
+      "frequency": "107.1 FM",
+      "call_sign": "DYEN",
+      "brand": "Barangay 107.1 Bacolod",
+      "company": "GMA Network Inc.",
+      "power": "10 KW",
+      "coverage": "Bacolod",
+      "section": "Negros Occidental"
+    },
+    {
+      "province": "",
+      "frequency": "1071 AM kHz",
+      "call_sign": "DYXT",
+      "brand": "DYXT-AM",
+      "company": "Universal Broadcasting System",
+      "power": "",
+      "coverage": "Tagbilaran",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "1116 AM kHz",
+      "call_sign": "DYTR",
+      "brand": "Tagbilaran Radio 1116 - DYTR",
+      "company": "Community Media Network, Inc. (Tagbilaran Broadcasting Corp.)",
+      "power": "",
+      "coverage": "Tagbilaran",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "1161 AM kHz",
+      "call_sign": "DYTR",
+      "brand": "DYRD-AM",
+      "company": "Bohol Chronicle Radio",
+      "power": "",
+      "coverage": "Tagbilaran",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "1422 AM kHz",
+      "call_sign": "DYZD",
+      "brand": "",
+      "company": "Bohol Chronicle Radio Corp.",
+      "power": "",
+      "coverage": "",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "91.1 FM MHz",
+      "call_sign": "DYTR",
+      "brand": "True Radio 911FM",
+      "company": "Community Media Network, Inc. (Tagbilaran Broadcasting Corp.)",
+      "power": "",
+      "coverage": "Tagbilaran",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "98.1 FM MHz",
+      "call_sign": "DYAL",
+      "brand": "Hot FM Jagna",
+      "company": "Manila Broadcasting Company",
+      "power": "",
+      "coverage": "Jagna, Bohol",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "102.3 FM MHz",
+      "call_sign": "DYRD",
+      "brand": "Kiss FM Bohol RD102",
+      "company": "Bohol Chronicle Radio",
+      "power": "",
+      "coverage": "Tagbilaran",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "102.3 FM MHz",
+      "call_sign": "DYZT",
+      "brand": "",
+      "company": "Manila Broadcasting Company",
+      "power": "",
+      "coverage": "",
+      "section": "Bohol"
+    },
+    {
+      "province": "",
+      "frequency": "103.9 FM MHz",
+      "call_sign": "DYDL",
+      "brand": "",
+      "company": "PEC Broadcasting Corporation",
+      "power": "",
+      "coverage": "",
+      "section": "Bohol"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "540 AM",
+      "call_sign": "DYRB",
+      "brand": "DYRB 540 Radyo Asenso",
+      "company": "Radio Corporation of the Philippines",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "576 AM",
+      "call_sign": "DYMR",
+      "brand": "DYMR 576 Radyo ng Bayan",
+      "company": "Philippine Broadcasting Service",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "612 AM",
+      "call_sign": "DYHP",
+      "brand": "DYHP 612 RMN Cebu",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "648 AM",
+      "call_sign": "DYRC",
+      "brand": "DYRC 648 Radyo Cebu",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "675 AM",
+      "call_sign": "DYKC",
+      "brand": "DYKC 675 Kusog Cebu",
+      "company": "Radio Philippines Network",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "765 AM",
+      "call_sign": "DYAR",
+      "brand": "DYAR 765 Sonshine Radio",
+      "company": "Sonshine Media Network International",
+      "power": "5 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "909 AM",
+      "call_sign": "DYLA",
+      "brand": "DYLA-AM 909 kHz",
+      "company": "Vimcontu Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "963 AM",
+      "call_sign": "DYMF",
+      "brand": "DYMF 963 Bombo Radyo",
+      "company": "Bombo Radyo Philippines & People's Broadcasting Service, Inc.",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "999 AM",
+      "call_sign": "DYSS",
+      "brand": "DYSS 999 Super Radyo",
+      "company": "GMA Network",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1152 AM",
+      "call_sign": "DYCM",
+      "brand": "Bag-ong Adlaw DYCM 1152",
+      "company": "Makati Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1215 AM",
+      "call_sign": "DYRF",
+      "brand": "DYRF 1215 Radio Fuerza",
+      "company": "Word Broadcasting Corporation &Catholic Media Network",
+      "power": "12 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1260 AM",
+      "call_sign": "DYDD",
+      "brand": "DYDD 1260 El-Nuevo Bantay Radyo",
+      "company": "SIAM Broadcasting Network & Bantay Radyo",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1332 AM",
+      "call_sign": "DYFX",
+      "brand": "DYFX Radyo Agila 1332 Cebu",
+      "company": "Eagle Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1395 AM",
+      "call_sign": "DYXR",
+      "brand": "DZRH Cebu",
+      "company": "Manila Broadcasting Company & RH Broadcasting, Inc.",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1512 AM",
+      "call_sign": "DYAB",
+      "brand": "DYAB 1512 Radyo Patrol",
+      "company": "ABS-CBN Corporation",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "1584 AM",
+      "call_sign": "DYAY",
+      "brand": "DYAY 1584 kHz",
+      "company": "Hiligaynon Broadcast Group",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "88.3 FM",
+      "call_sign": "DYAP-FM",
+      "brand": "DYAP 88.3",
+      "company": "Southern Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "89.1 FM",
+      "call_sign": "DYDW-FM",
+      "brand": "Power 89.1",
+      "company": "Word Broadcasting Corporation &Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "89.9 FM",
+      "call_sign": "DYKI",
+      "brand": "Smooth FM 89.9",
+      "company": "Primax Broadcasting Network",
+      "power": "20 KW",
+      "coverage": "Metro Cebu",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "90.7 FM",
+      "call_sign": "DYAC",
+      "brand": "90.7 Crossover Cebu",
+      "company": "Mareco Broadcasting Network, Inc.",
+      "power": "5 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "91.5 FM",
+      "call_sign": "DYHR",
+      "brand": "91.5 Yes! FM Cebu",
+      "company": "Pacific Broadcasting Systems & Manila Broadcasting Company",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "92.3 FM",
+      "call_sign": "DYBN",
+      "brand": "Magic 92.3 Cebu",
+      "company": "Quest Broadcasting Inc.",
+      "power": "20 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "93.1 FM",
+      "call_sign": "DYWF",
+      "brand": "93.1 Brigada News FM",
+      "company": "Brigada Mass Media Corporation",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "93.9 FM",
+      "call_sign": "DYXL",
+      "brand": "93.9 iFM Cebu",
+      "company": "Radio Mindanao Network",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "94.7 FM",
+      "call_sign": "DYKT",
+      "brand": "94.7 Energy FM Cebu",
+      "company": "Ultrasonic Broadcasting System Inc.",
+      "power": "20 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "95.5 FM",
+      "call_sign": "DYMX",
+      "brand": "95.5 Star FM",
+      "company": "Bombo Radyo Philippines & Consolidated Broadcasting System",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "96.3 FM",
+      "call_sign": "DYRK",
+      "brand": "96.3 WRock Cebu",
+      "company": "Exodus Broadcasting Company",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "97.1 FM",
+      "call_sign": "DYLS",
+      "brand": "MOR 97.1 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "97.9 FM",
+      "call_sign": "DYBU-FM",
+      "brand": "97.9 Love Radio Cebu",
+      "company": "Manila Broadcasting Company",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "98.7 FM",
+      "call_sign": "DYFR",
+      "brand": "98.7 DYFR The Life-Changing Radio",
+      "company": "Far East Broadcasting Company",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "99.5 FM",
+      "call_sign": "DYRT",
+      "brand": "Barangay RT 99.5",
+      "company": "GMA Network, Inc.",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "100.3 FM",
+      "call_sign": "DYRJ",
+      "brand": "RJFM 100.3 Cebu",
+      "company": "Rajah Broadcasting Network",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "101.1 FM",
+      "call_sign": "DYIO",
+      "brand": "Y101 Cebu",
+      "company": "Trans-Radio Broadcasting Corp. & GVM Radio/TV Corporation",
+      "power": "20 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "101.9 FM",
+      "call_sign": "DYNC",
+      "brand": "Radyo5 101.9 News FM Cebu",
+      "company": "Nation Broadcasting Corporation & TV5 Network Inc.",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "102.7 FM",
+      "call_sign": "DYTC",
+      "brand": "102.7 Easy Rock Cebu",
+      "company": "Cebu Broadcasting Company",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "103.5 FM",
+      "call_sign": "DYCD",
+      "brand": "103.5 Retro Cebu",
+      "company": "Ditan Communications",
+      "power": "25 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "105.1 FM",
+      "call_sign": "DYUR",
+      "brand": "Oomph Radio 105.1",
+      "company": "Ultimate Entertainment /Viva Live",
+      "power": "10 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "105.9 FM",
+      "call_sign": "DYBT",
+      "brand": "Monster Radio BT 105.9",
+      "company": "Audiovisual Communicators Inc.",
+      "power": "20 kW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "106.7 FM",
+      "call_sign": "DYQC",
+      "brand": "106.7 Home Radio Cebu",
+      "company": "Aliw Broadcasting Corporation",
+      "power": "25 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "Lungsod ng Cebu",
+      "frequency": "107.5 FM",
+      "call_sign": "DYNU",
+      "brand": "107.5 Win Radio Cebu",
+      "company": "Progressive Broadcasting Corporation",
+      "power": "30 KW",
+      "coverage": "Cebu City",
+      "section": "Cebu"
+    },
+    {
+      "province": "",
+      "frequency": "801 kHz",
+      "call_sign": "DYWC",
+      "brand": "",
+      "company": "Franciscan Broadcasting Corp./Diyosesis ng Dumaguete",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "891 kHz",
+      "call_sign": "DYSR",
+      "brand": "",
+      "company": "Nat'l Council of Churches Inc.",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "1134 kHz",
+      "call_sign": "DYRM",
+      "brand": "",
+      "company": "Philippine Radio Corporation",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "1458 kHz",
+      "call_sign": "DYZZ",
+      "brand": "",
+      "company": "Sarraga Integrated and Mngmt., Corp",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "90.5 FM kHz",
+      "call_sign": "DYRL",
+      "brand": "Like Radio",
+      "company": "Capitol Broadcasting Center",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "91.7 FM kHz",
+      "call_sign": "DYGB",
+      "brand": "91.7 iFM Dumaguete",
+      "company": "Gold Label Broadcasting System, Inc. ( Radio Mindanao Network )",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "92.1 FM kHz",
+      "call_sign": "DYSK",
+      "brand": "",
+      "company": "Manila Broadcasting Company",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "93.7 FM kHz",
+      "call_sign": "DYMD",
+      "brand": "93.7 Energy FM Dumaguete",
+      "company": "Ultrasonic Broadcasting System",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "95.1 FM kHz",
+      "call_sign": "DYSR",
+      "brand": "Magic 95.1 / Silliman Radio",
+      "company": "National Council of Churches in the Phils. (Big Buzz Ventures / Silliman University /Quest Broadcasting Inc.)",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "96.7 FM kHz",
+      "call_sign": "DYEM",
+      "brand": "Bai Radio",
+      "company": "Emmanuel Dejaesco (Negros Chronicle)",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "101.3 FM kHz",
+      "call_sign": "DYFU",
+      "brand": "G101 / Greyhound 101",
+      "company": "Vicente & Sofia Sinco ( Foundation University )",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "105.5 FM kHz",
+      "call_sign": "DYSJ",
+      "brand": "",
+      "company": "Manila Broadcasting Company",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "105.7 FM kHz",
+      "call_sign": "DYSJ",
+      "brand": "",
+      "company": "Manila Broadcasting Company",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "106.3 FM kHz",
+      "call_sign": "DYYD",
+      "brand": "Yes! FM Dumaguete",
+      "company": "Cebu Broadcasting Company ( Pacific Broadcasting Systems )",
+      "power": "",
+      "coverage": "Dumaguete",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "107.5 FM kHz",
+      "call_sign": "DYYD",
+      "brand": "",
+      "company": "Negros Broadcasting & Publishing Corp.",
+      "power": "",
+      "coverage": "",
+      "section": "Negros Oriental"
+    },
+    {
+      "province": "",
+      "frequency": "106.9 FM MHz",
+      "call_sign": "DYWS",
+      "brand": "",
+      "company": "",
+      "power": "",
+      "coverage": "",
+      "section": "Siquijor"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "540 AM",
+      "call_sign": "DYDW",
+      "brand": "Radyo Diwa Tacloban",
+      "company": "Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "711 AM",
+      "call_sign": "DYBR",
+      "brand": "Apple Radio 711 Tacloban",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "819 AM",
+      "call_sign": "DYVL",
+      "brand": "Aksyon Radyo 819 Tacloban",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "990 AM",
+      "call_sign": "DYTH-AM",
+      "brand": "DZRH 990 Tacloban",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "1040 AM",
+      "call_sign": "DYCT",
+      "brand": "Radyo ng Bayan Tacloban",
+      "company": "Philippine Broadcasting Service",
+      "power": "5 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Leyte (maliban sa lungsod ng Tacloban)",
+      "frequency": "90.3 FM",
+      "call_sign": "DYAJ",
+      "brand": "Power 90.3 Ormoc",
+      "company": "Catholic Media Network",
+      "power": "5 KW",
+      "coverage": "Ormoc",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Leyte (maliban sa lungsod ng Tacloban)",
+      "frequency": "102.9 FM",
+      "call_sign": "DYSA",
+      "brand": "Radyo Natin Baybay",
+      "company": "Manila Broadcasting Company",
+      "power": "1 KW",
+      "coverage": "Baybay City",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Leyte (maliban sa lungsod ng Tacloban)",
+      "frequency": "104.7 FM",
+      "call_sign": "DYDC",
+      "brand": "DYDC FM 104.7",
+      "company": "Visayas State University",
+      "power": "10 KW",
+      "coverage": "Baybay City",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Leyte (maliban sa lungsod ng Tacloban)",
+      "frequency": "107.1 FM",
+      "call_sign": "DYXC",
+      "brand": "Hot FM 107.1",
+      "company": "Manila Broadcasting Company",
+      "power": "1 KW",
+      "coverage": "Ormoc",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "91.1 FM",
+      "call_sign": "DYTM",
+      "brand": "91.1 Love Radio Tacloban",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "93.5 FM",
+      "call_sign": "DYTY",
+      "brand": "Brigada News FM Tacloban",
+      "company": "Brigada Mass Media Corporation",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "94.3 FM",
+      "call_sign": "DYTC-FM",
+      "brand": "MOR 94.3 Tacloban",
+      "company": "ABS-CBN Corporation",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "95.1 FM",
+      "call_sign": "DYTX",
+      "brand": "Bombo Radyo Tacloban",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "97.5 FM",
+      "call_sign": "DYOU",
+      "brand": "Barangay 97.5 Tacloban",
+      "company": "GMA Network, Inc.",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Lungsod ng Tacloban",
+      "frequency": "99.1 FM",
+      "call_sign": "DYXY",
+      "brand": "99.1 iFM Tacloban",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Tacloban",
+      "section": "Silangang Visayas (Rehiyon 8)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "1053 kHz",
+      "call_sign": "DXKD-AM",
+      "brand": "Radyo Ronda",
+      "company": "Radio Philippines Network",
+      "power": "10 KW",
+      "coverage": "Dipolog , Dapitan (Primary), Northwest Zamboanga (Secondary)",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "1350 kHz",
+      "call_sign": "DXXY-AM",
+      "brand": "Super Radyo",
+      "company": "GMA Network Inc.",
+      "power": "10 KW",
+      "coverage": "Hindi Aktibo",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "603 kHz",
+      "call_sign": "DXPR-AM",
+      "brand": "Radyo Mo Nationwide",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "756 kHz",
+      "call_sign": "DXBZ-AM",
+      "brand": "Radyo Bagting",
+      "company": "Baganian Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "1377 kHz",
+      "call_sign": "DXKP-AM",
+      "brand": "Radyo Ronda",
+      "company": "Radio Philippines Network (RPN)",
+      "power": "10 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "1566 kHz",
+      "call_sign": "DXID-AM",
+      "brand": "Radyo Islam",
+      "company": "Association of Islamic Development Cooperative",
+      "power": "10 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "855 AM",
+      "call_sign": "DXZH-AM",
+      "brand": "DZRH 855 Zamboanga",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "900 AM",
+      "call_sign": "DXRZ-AM",
+      "brand": "DXRZ 900 RMN Zamboanga",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "963 AM",
+      "call_sign": "DXYZ-AM",
+      "brand": "Sonshine Radio Zamboanga",
+      "company": "Sonshine Media Network International",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1008 AM",
+      "call_sign": "DXXX-AM",
+      "brand": "Radyo Ronda Zamboanga",
+      "company": "Radio Philippines Network ; Nine Media Corporation & Aliw Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1044 AM",
+      "call_sign": "DXLL-AM",
+      "brand": "Mango Radio",
+      "company": "RT Broadcast Specialists",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1116 AM",
+      "call_sign": "DXAS-AM",
+      "brand": "1116 DXAS Your Community Radio",
+      "company": "Far East Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1170 AM",
+      "call_sign": "DXMR-AM",
+      "brand": "Radyo ng Bayan Zamboanga",
+      "company": "Philippine Broadcasting Service",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1287 AM",
+      "call_sign": "DXRC-AM",
+      "brand": "Super Radyo DXRC 1287 Zamboanga",
+      "company": "GMA Network",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "1467 AM",
+      "call_sign": "DXVP-AM",
+      "brand": "El Radyo Verdadero",
+      "company": "Roman Catholic Archdiocese of Zamboanga Broadcasting Network (RCA-ZBN); Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "88.9 FM",
+      "call_sign": "DXFL-FM",
+      "brand": "First Love Radio",
+      "company": "First Love Broadcasting Network Inc.",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "92.5 FM",
+      "call_sign": "DXAA-FM",
+      "brand": "Intelligent Radio",
+      "company": "ABC Broadcasting System Inc.",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "93.3 FM",
+      "call_sign": "DXFB-FM",
+      "brand": "93.3 Star FM",
+      "company": "Bombo Radyo Philippines; Consolidated Broadcasting System",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "94.1 FM",
+      "call_sign": "DXZZ-FM",
+      "brand": "94.1 iFM Dipolog",
+      "company": "Radio Mindanao Network",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "100.5 FM",
+      "call_sign": "DXHD-FM",
+      "brand": "Hot FM Dipolog",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "102.5 FM",
+      "call_sign": "DXCL-FM",
+      "brand": "MIX-FM Dipolog 102.5",
+      "company": "IDDES BROADCAST GROUP",
+      "power": "1 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Norte",
+      "frequency": "103.7 FM",
+      "call_sign": "DXRU-FM",
+      "brand": "Energy-FM Dipolog",
+      "company": "Ultrasonic Broadcasting System",
+      "power": "5 KW",
+      "coverage": "Dipolog , Dapitan",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "88.7 FM",
+      "call_sign": "DXLC-FM",
+      "brand": "",
+      "company": "The Loud Cry Ministries of the Seventh-day Adventist",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "91.1 FM",
+      "call_sign": "DXKV-FM",
+      "brand": "Voice Radio",
+      "company": "Kaissar Broadcasting Corp.",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "91.9 FM",
+      "call_sign": "DXMD-FM",
+      "brand": "YES! FM",
+      "company": "Pacific Broadcasting Systems",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "94.1 FM",
+      "call_sign": "DXLN-FM",
+      "brand": "Real Radio",
+      "company": "MIT-RTVN",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "104.7 FM",
+      "call_sign": "DXZS-FM",
+      "brand": "ZFM 104.7",
+      "company": "Zamboanga Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "106.3 FM",
+      "call_sign": "DXCA-FM",
+      "brand": "Bell FM",
+      "company": "Baganian Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Zamboanga del Sur",
+      "frequency": "107.9 FM",
+      "call_sign": "DXGM-FM",
+      "brand": "Hope Radio",
+      "company": "Gateway UHF Broadcasting",
+      "power": "5 KW",
+      "coverage": "Pagadian",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "89.9 FM",
+      "call_sign": "DXBY",
+      "brand": "89.9 Brigada News FM",
+      "company": "Brigada Mass Media Corporation",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "91.5 FM",
+      "call_sign": "DXKZ",
+      "brand": "91.5 Mango Radio",
+      "company": "RT Broadcast Specialists",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "93.9 FM",
+      "call_sign": "DXCB",
+      "brand": "93.9 Star FM",
+      "company": "Bombo Radyo Philippines; Consolidated Broadcasting System",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "94.7 FM",
+      "call_sign": "DXZQ",
+      "brand": "94.7 Easy Rock",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "95.5 FM",
+      "call_sign": "DXEL",
+      "brand": "Magic 95.5 Zamboanga",
+      "company": "Golden Broadcast Professionals /Quest Broadcasting Inc.",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "96.3 FM",
+      "call_sign": "DXWR",
+      "brand": "96.3 iFM Zamboanga",
+      "company": "Radio Mindanao Network",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "97.9 FM",
+      "call_sign": "DXCM",
+      "brand": "97.9 Love Radio Zamboanga",
+      "company": "Manila Broadcasting Company & Cebu Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "98.7 FM",
+      "call_sign": "DXFH",
+      "brand": "MOR 98.7 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "102.7 FM",
+      "call_sign": "DXHT",
+      "brand": "102.7 Yes! FM Zamboanga",
+      "company": "Pacific Broadcasting Systems",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Zamboanga",
+      "frequency": "103.5 FM",
+      "call_sign": "DXUE",
+      "brand": "OOMPH! Radio",
+      "company": "Ultimate Entertainment / Viva Live",
+      "power": "5 KW",
+      "coverage": "Zamboanga City",
+      "section": "Tangway ng Zamboanga (Rehiyon 9)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "576 AM",
+      "call_sign": "DXMF",
+      "brand": "Bombo Radyo Davao",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "621 AM",
+      "call_sign": "DXDC",
+      "brand": "DXDC 621 RMN Davao",
+      "company": "Radio Mindanao Network",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "711 AM",
+      "call_sign": "DXRD",
+      "brand": "Sonshine Radio Davao",
+      "company": "Sonshine Media Network International",
+      "power": "15 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "783 AM",
+      "call_sign": "DXRA",
+      "brand": "Radyo Ni Juan 783 Khz",
+      "company": "Rizal Memorial Colleges Broadcasting Corporation",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "819 AM",
+      "call_sign": "DXUM",
+      "brand": "Radyo Ukay 819 Khz",
+      "company": "UM Broadcasting Network",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "855 AM",
+      "call_sign": "DXGO",
+      "brand": "Aksyon Radyo Davao 855 Khz",
+      "company": "Manila Broadcasting Company",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "900 AM",
+      "call_sign": "DXIP",
+      "brand": "El-Nuevo Bantay Radyo Davao",
+      "company": "Southern Broadcasting Network /Bantay Radyo",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "981 AM",
+      "call_sign": "DXOW",
+      "brand": "Radyo Asenso Davao 981 Khz",
+      "company": "Radio Corporation of the Philippines",
+      "power": "20 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1017 AM",
+      "call_sign": "DXAM",
+      "brand": "Radyo Rapido Diyes Disisyete (Rapid Radio)",
+      "company": "Kalayaan Broadcasting System",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1125 AM",
+      "call_sign": "DXGM",
+      "brand": "Super Radyo Davao",
+      "company": "GMA Network",
+      "power": "11 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1197 AM",
+      "call_sign": "DXFE",
+      "brand": "1197 DXFE The Good News Radio",
+      "company": "Far East Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1224 AM",
+      "call_sign": "DXED",
+      "brand": "Radyo Agila Davao",
+      "company": "Eagle Broadcasting Corporation",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1260 AM",
+      "call_sign": "DXRF",
+      "brand": "DZRH Nationwide Davao",
+      "company": "Manila Broadcasting Company / RH Broadcasting, Inc.",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1296 AM",
+      "call_sign": "DXAB",
+      "brand": "Radyo Patrol Davao",
+      "company": "ABS-CBN Corporation",
+      "power": "10 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "1404 AM",
+      "call_sign": "DXAQ",
+      "brand": "Kingdom Radio",
+      "company": "Sonshine Media Network International",
+      "power": "15 kW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "88.3 FM",
+      "call_sign": "DXDR",
+      "brand": "88.3 Energy FM Davao",
+      "company": "Ultrasonic Broadcasting System Inc.",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "89.1 FM",
+      "call_sign": "DXBE",
+      "brand": "Magic 89.1 Davao",
+      "company": "Quest Broadcasting Inc.",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "89.9 FM",
+      "call_sign": "DXGN",
+      "brand": "89.9 Spirit FM",
+      "company": "Global Broadcasting Systems (Roman Catholic Archdiocese of Davao)",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "90.7 FM",
+      "call_sign": "DXBM",
+      "brand": "90.7 Love Radio Davao",
+      "company": "Manila Broadcasting Company",
+      "power": "20 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "91.5 FM",
+      "call_sign": "DXKX",
+      "brand": "91.5 Brigada News FM",
+      "company": "Brigada Mass Media Corporation",
+      "power": "10 KW",
+      "coverage": "Metro Davao",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "92.3 FM",
+      "call_sign": "DXWT",
+      "brand": "Wild 92.3 WT",
+      "company": "UM Broadcasting Network",
+      "power": "20 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "93.1 FM",
+      "call_sign": "DXLR",
+      "brand": "93.1 Crossover Davao",
+      "company": "Mareco Broadcasting Network, Inc.",
+      "power": "5 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "93.9 FM",
+      "call_sign": "DXXL",
+      "brand": "93.9 iFM Davao",
+      "company": "Radio Mindanao Network",
+      "power": "20 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "94.7 FM",
+      "call_sign": "DXLL",
+      "brand": "94.7 One Radio",
+      "company": "FBS Radio Network Inc. / Rizal Memorial Colleges Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "95.5 FM",
+      "call_sign": "DXKR",
+      "brand": "95.5 Classic Hit Radio",
+      "company": "ACWS - United Broadcasting Network / UM Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "96.3 FM",
+      "call_sign": "DXFX",
+      "brand": "96.3 Star FM",
+      "company": "Bombo Radyo Philippines / Consolidated Broadcasting System, Inc.",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "97.1 FM",
+      "call_sign": "DXUR",
+      "brand": "Oomph! Radio 97.1",
+      "company": "Ultimate Entertainment /Viva Live",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "97.9 FM",
+      "call_sign": "DXSS",
+      "brand": "97.9 Mom's Radio",
+      "company": "Southern Broadcasting Network",
+      "power": "20 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "98.7 FM",
+      "call_sign": "DXQM",
+      "brand": "98.7 Home Radio Davao",
+      "company": "Aliw Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Metro Davao",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "99.5 FM",
+      "call_sign": "DXBT",
+      "brand": "Monster Radio BT 99.5",
+      "company": "Audiovisual Communicators, Inc.",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "100.3 FM",
+      "call_sign": "DXDJ",
+      "brand": "RJFM 100.3 Davao",
+      "company": "Rajah Broadcasting Network",
+      "power": "20 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "101.1 FM",
+      "call_sign": "DXRR",
+      "brand": "MOR 101.1 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "101.9 FM",
+      "call_sign": "DXFM",
+      "brand": "Radyo5 101.9 News FM Davao",
+      "company": "Nation Broadcasting Corporation",
+      "power": "25 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "103.5 FM",
+      "call_sign": "DXRV",
+      "brand": "Barangay 103.5 Nindota-ah! Davao",
+      "company": "GMA Network",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "104.3FM",
+      "call_sign": "DXMA",
+      "brand": "104.3 The Edge Radio Davao FM",
+      "company": "United Christian Broadcasters",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "105.1 FM",
+      "call_sign": "DXYS",
+      "brand": "105.1 Easy Rock Davao",
+      "company": "Manila Broadcasting Company & Cebu Broadcasting Company",
+      "power": "25 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "105.9 FM",
+      "call_sign": "DXMX",
+      "brand": "105.9 Balita FM",
+      "company": "Oriental Mindoro Management Resources Corporation & Real Radio Network",
+      "power": "10 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "Lungsod ng Davao",
+      "frequency": "107.5 FM",
+      "call_sign": "DXNU",
+      "brand": "107.5 Win Radio Davao",
+      "company": "Progressive Broadcasting Corporation / One Radio Management",
+      "power": "25 KW",
+      "coverage": "Davao City",
+      "section": "Rehiyon ng Davao (Rehiyon 11)"
+    },
+    {
+      "province": "South Cotabato (maliban sa Lungsod ng General Santos)",
+      "frequency": "639 kHz",
+      "call_sign": "DXKR",
+      "brand": "RMN Koronadal",
+      "company": "Radio Mindanao Network",
+      "power": "3 KW",
+      "coverage": "Koronadal City",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "South Cotabato (maliban sa Lungsod ng General Santos)",
+      "frequency": "963 kHz",
+      "call_sign": "DXOM",
+      "brand": "DXOM Radyo Bida",
+      "company": "Notre Dame Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Koronadal City",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "South Cotabato (maliban sa Lungsod ng General Santos)",
+      "frequency": "1026 kHz",
+      "call_sign": "DXMC",
+      "brand": "Bombo Radyo Koronadal",
+      "company": "Bombo Radyo Philippines",
+      "power": "5 KW",
+      "coverage": "Koronadal City",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "540 kHz",
+      "call_sign": "DXGH",
+      "brand": "DZRH General Santos",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "585 kHz",
+      "call_sign": "DXCP",
+      "brand": "Radyo Totoo General Santos",
+      "company": "Catholic Media Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "793 kHz",
+      "call_sign": "DXDX",
+      "brand": "Radyo Ronda General Santos",
+      "company": "Radio Philippines Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "765 kHz",
+      "call_sign": "DXGS",
+      "brand": "Radyo Asenso General Santos",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "801 kHz",
+      "call_sign": "DXES",
+      "brand": "Bombo Radyo General Santos",
+      "company": "Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "837 kHz",
+      "call_sign": "DXRE",
+      "brand": "Sonshine Radio General Santos",
+      "company": "Sonshine Media Network International",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "927 kHz",
+      "call_sign": "DXMD",
+      "brand": "RMN General Santos",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "1107 kHz",
+      "call_sign": "DXBB",
+      "brand": "Radyo Alerto",
+      "company": "Soccsksargen Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "South Cotabato (maliban sa Lungsod ng General Santos)",
+      "frequency": "91.7 FM",
+      "call_sign": "DXOM",
+      "brand": "Happy FM 91.7 Koronadal",
+      "company": "Notre Dame Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Koronadal City",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "South Cotabato (maliban sa Lungsod ng General Santos)",
+      "frequency": "100.1 FM",
+      "call_sign": "DXME",
+      "brand": "E100.1 Love Radio",
+      "company": "Manila Broadcasting Company",
+      "power": "5 KW",
+      "coverage": "Koronadal City",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "89.5 FM",
+      "call_sign": "DXYM",
+      "brand": "89.5 Brigada News FM",
+      "company": "Brigada Mass Media Corporation",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "91.1 FM",
+      "call_sign": "DXEP",
+      "brand": "91.1 Kee's FM",
+      "company": "Soccsksargen Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "91.9 FM",
+      "call_sign": "DXCK",
+      "brand": "91.9 iFM General Santos",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "92.7 FM",
+      "call_sign": "DXBC",
+      "brand": "MOR 92.7 General Santos",
+      "company": "ABS-CBN Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "94.3 FM",
+      "call_sign": "DXTS",
+      "brand": "94.3 Yes! FM General Santos",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "97.5 FM",
+      "call_sign": "DXVI",
+      "brand": "Radyo5 97.5 News FM",
+      "company": "Nation Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "98.3 FM",
+      "call_sign": "DXQS",
+      "brand": "98.3 Home Radio General Santos",
+      "company": "Aliw Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "Lungsod ng General Santos",
+      "frequency": "99.1 FM",
+      "call_sign": "DXRT",
+      "brand": "Wild FM 99.1",
+      "company": "UM Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "General Santos",
+      "section": "SOCCSKSARGEN (Rehiyon 12)"
+    },
+    {
+      "province": "",
+      "frequency": "94.3 MHz",
+      "call_sign": "DXJR",
+      "brand": "DXJR 94.3 Power Radio",
+      "company": "JR Media Resource and Development",
+      "power": "",
+      "coverage": "Midsayap, Cotabato",
+      "section": "Cotabato"
+    },
+    {
+      "province": "",
+      "frequency": "96.1 MHz",
+      "call_sign": "DXVM",
+      "brand": "Muews Radio Midsayap",
+      "company": "Sagay Broadcasting Corporation",
+      "power": "",
+      "coverage": "Midsayap, Cotabato",
+      "section": "Cotabato"
+    },
+    {
+      "province": "",
+      "frequency": "103.3 MHz",
+      "call_sign": "DXDN",
+      "brand": "Kiss FM Midsayap",
+      "company": "Rizal Memorial Colleges Broadcasting Corporation",
+      "power": "",
+      "coverage": "Midsayap, Cotabato",
+      "section": "Cotabato"
+    },
+    {
+      "province": "",
+      "frequency": "104.1 MHz",
+      "call_sign": "DXMA",
+      "brand": "Wow Radio 104.1",
+      "company": "Polytechnic Foundation of Cotabato and Asia, Inc.",
+      "power": "",
+      "coverage": "Midsayap, Cotabato",
+      "section": "Cotabato"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "693",
+      "call_sign": "DXBC",
+      "brand": "RMN Butuan",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "756",
+      "call_sign": "DXJM",
+      "brand": "Radyo Asenso",
+      "company": "ThunderSouth Media",
+      "power": "10 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "792",
+      "call_sign": "DXBN",
+      "brand": "Radyo ng Bayan",
+      "company": "Philippine Broadcasting Service",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "981",
+      "call_sign": "DXBR",
+      "brand": "Bombo Radyo Butuan",
+      "company": "Consolidated Broadcasting System - Bombo Radyo Philippines",
+      "power": "10 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "1323",
+      "call_sign": "DXHR",
+      "brand": "Hope Radio",
+      "company": "Gateway UHF Broadcasting",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "88.7",
+      "call_sign": "DXGL",
+      "brand": "Real Radio",
+      "company": "PEC Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "90.1",
+      "call_sign": "DXKA",
+      "brand": "KA 90 Lite & Easy",
+      "company": "Kaissar Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "93.5",
+      "call_sign": "DXIM",
+      "brand": "Hope FM",
+      "company": "Gateway UHF Broadcasting",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "95.1",
+      "call_sign": "DXMB",
+      "brand": "Love Radio Butuan",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "97.5",
+      "call_sign": "DXMK",
+      "brand": "Magik FM",
+      "company": "Century Communications Company",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "98.5",
+      "call_sign": "DXBB",
+      "brand": "Wild FM",
+      "company": "UM Broadcasting Network",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "100.7",
+      "call_sign": "DXXX",
+      "brand": "I FM",
+      "company": "Radio Mindanao Network",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "102.3",
+      "call_sign": "DXNS",
+      "brand": "Bee FM",
+      "company": "Northern Mindanao Broadcasting Corporation",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "103.1",
+      "call_sign": "DXAM",
+      "brand": "Sunny 103.1",
+      "company": "Almont and Blue Waters Group of Companies",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "103.9",
+      "call_sign": "DXAP",
+      "brand": "Radyo Trumpeta",
+      "company": "Norbert Pagaspas",
+      "power": "5 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Lungsod ng Butuan",
+      "frequency": "107.8",
+      "call_sign": "DXPF",
+      "brand": "Power FM",
+      "company": "Philippine Information Agency",
+      "power": "1 KW",
+      "coverage": "Butuan City",
+      "section": "Caraga (Rehiyon 13)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "729 kHz",
+      "call_sign": "DXMY-AM",
+      "brand": "Radyo Mo Nationwide",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "882 kHz",
+      "call_sign": "DXMS-AM",
+      "brand": "DXMS-AM Radyo Bida 882 kHz",
+      "company": "Notre Dame Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "945 kHz",
+      "call_sign": "DXRO-AM",
+      "brand": "DXRO 945 Sonshine Radio Cotabato",
+      "company": "Sonshine Media Network International",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "1089 kHz",
+      "call_sign": "DXCM-AM",
+      "brand": "DXCM 1089 Radyo Ukay",
+      "company": "UM Broadcasting Network",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "89.3 MHz",
+      "call_sign": "DXYC-FM",
+      "brand": "89.3 Brigada News FM",
+      "company": "Brigada Mass Media Corporation",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "90.9 MHz",
+      "call_sign": "DXCC-FM",
+      "brand": "90.9 iFM Cotabato",
+      "company": "Radio Mindanao Network",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "92.7 MHz",
+      "call_sign": "DXOL-FM",
+      "brand": "92.7 Happy FM Cotabato",
+      "company": "Notre Dame Broadcasting Corporation",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "93.7 MHz",
+      "call_sign": "DXFD-FM",
+      "brand": "93.7 Star FM",
+      "company": "Bombo Radyo Philippines; Consolidated Broadcasting System",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "95.1 MHz",
+      "call_sign": "DXPS-FM",
+      "brand": "MOR 95.1 For Life!",
+      "company": "ABS-CBN Corporation",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "95.9 MHz",
+      "call_sign": "DXTC-FM",
+      "brand": "95.9 Radyo Natin Cotabato",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "102.7 MHz",
+      "call_sign": "DXVC-FM",
+      "brand": "102.7 Love Radio Cotabato",
+      "company": "Manila Broadcasting Company",
+      "power": "10 KW",
+      "coverage": "Cotabato City",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    },
+    {
+      "province": "Maguindanao",
+      "frequency": "105.5 MHz",
+      "call_sign": "DXUP",
+      "brand": "105.5 Upi for Peace",
+      "company": "Philippine Broadcasting Service",
+      "power": "3 KW",
+      "coverage": "Upi, Maguindanao",
+      "section": "Awtonomong Rehiyon sa Muslim Mindanao (ARMM)"
+    }
+  ],
+  "meta": {
+    "title": "Mga Himpilan ng Radyo sa Pilipinas - Free Download",
+    "description": "Mga himpilan ng radyong AM at FM sa iba't ibang lalawigan ng Pilipinas, na may frequency, call sign, tatak, kumpanya, lakas at sinasaklaw na lugar. Contains 332 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Himpilan ng Radyo sa Pilipinas | ListBase",
+    "seo_description": "Download Mga Himpilan ng Radyo sa Pilipinas — 332 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 332 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_radyo_sa_Pilipinas"
+    ]
+  }
+}

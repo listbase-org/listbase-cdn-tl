@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-22T02:13:37.842Z",
-  "total_datasets": 612,
-  "total_records": 455699,
+  "generated": "2026-12-22T02:13:40.616Z",
+  "total_datasets": 613,
+  "total_records": 456031,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -16956,6 +16956,35 @@
         "xlsx": {
           "name": "tl-mga-himpilan-ng-gma-network_TL.xlsx",
           "size": 10560
+        }
+      }
+    },
+    {
+      "id": "tl-mga-himpilan-ng-radyo-sa-pilipinas",
+      "name": "Mga Himpilan ng Radyo sa Pilipinas",
+      "category": "tech",
+      "record_count": 332,
+      "columns": [
+        "province",
+        "frequency",
+        "call_sign",
+        "brand",
+        "company",
+        "power",
+        "coverage",
+        "section"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_radyo_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 98953,
+      "files": {
+        "csv": {
+          "name": "tl-mga-himpilan-ng-radyo-sa-pilipinas_TL.csv",
+          "size": 44541
+        },
+        "xlsx": {
+          "name": "tl-mga-himpilan-ng-radyo-sa-pilipinas_TL.xlsx",
+          "size": 24454
         }
       }
     },
