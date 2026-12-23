@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-23T02:36:16.892Z",
-  "total_datasets": 615,
-  "total_records": 456085,
+  "generated": "2026-12-23T02:36:26.123Z",
+  "total_datasets": 616,
+  "total_records": 456105,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -16757,6 +16757,31 @@
         "xlsx": {
           "name": "tl-mga-punong-abala-ng-palarong-pambansa_TL.xlsx",
           "size": 9252
+        }
+      }
+    },
+    {
+      "id": "tl-mga-rehiyonal-na-asosasyong-pang-atletika-palarong-pambansa",
+      "name": "Mga Rehiyonal na Asosyasyong Pang-atletika ng Palarong Pambansa",
+      "category": "sports",
+      "record_count": 20,
+      "columns": [
+        "kodigo",
+        "rehiyon",
+        "pangalan",
+        "mga_tala"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4698,
+      "files": {
+        "csv": {
+          "name": "tl-mga-rehiyonal-na-asosasyong-pang-atletika-palarong-pambansa_TL.csv",
+          "size": 1424
+        },
+        "xlsx": {
+          "name": "tl-mga-rehiyonal-na-asosasyong-pang-atletika-palarong-pambansa_TL.xlsx",
+          "size": 7663
         }
       }
     },
