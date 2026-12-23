@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-23T02:36:07.197Z",
-  "total_datasets": 614,
-  "total_records": 456077,
+  "generated": "2026-12-23T02:36:16.892Z",
+  "total_datasets": 615,
+  "total_records": 456085,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -16602,6 +16602,33 @@
         "xlsx": {
           "name": "tl-mga-kampeon-ng-pba_TL.xlsx",
           "size": 12103
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kasaping-pamantasan-ng-uaap",
+      "name": "Mga Kasaping Pamantasan ng UAAP",
+      "category": "sports",
+      "record_count": 8,
+      "columns": [
+        "pamantasan_unibersidad",
+        "koponan_panlalaki",
+        "koponan_mataas_na_paaralan",
+        "koponan_pambabae",
+        "kaaniban",
+        "taong_sumali"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4022,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kasaping-pamantasan-ng-uaap_TL.csv",
+          "size": 938
+        },
+        "xlsx": {
+          "name": "tl-mga-kasaping-pamantasan-ng-uaap_TL.xlsx",
+          "size": 7365
         }
       }
     },
