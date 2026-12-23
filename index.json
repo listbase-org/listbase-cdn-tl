@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-22T02:13:40.616Z",
-  "total_datasets": 613,
-  "total_records": 456031,
+  "generated": "2026-12-23T02:36:07.197Z",
+  "total_datasets": 614,
+  "total_records": 456077,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -16550,6 +16550,30 @@
         "xlsx": {
           "name": "tl-medalya-ng-pilipinas-sea-games-2019_TL.xlsx",
           "size": 26400
+        }
+      }
+    },
+    {
+      "id": "tl-mga-dausan-ng-sea-games-2019",
+      "name": "Mga Dausan ng Palaro ng Timog-Silangang Asya 2019",
+      "category": "sports",
+      "record_count": 46,
+      "columns": [
+        "lungsod_munisipalidad",
+        "dausan",
+        "isports"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7790,
+      "files": {
+        "csv": {
+          "name": "tl-mga-dausan-ng-sea-games-2019_TL.csv",
+          "size": 2731
+        },
+        "xlsx": {
+          "name": "tl-mga-dausan-ng-sea-games-2019_TL.xlsx",
+          "size": 8677
         }
       }
     },
