@@ -1,0 +1,727 @@
+{
+  "id": "tl-mga-liwasang-bayan-ng-pilipinas",
+  "name": "Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo",
+  "title": "Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo",
+  "description": "Talaan ng mga liwasang-bayan, pambansang liwasan at iba pang protektadong lugar sa Pilipinas, kasama ang laki, lalawigan, taon ng pagkakatatag, koordinata at kaurian ng IUCN.",
+  "category": "tourism",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_liwasang-bayan_ng_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_liwasang-bayan_ng_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "island_group",
+      "label": "Island Group",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "iucn_category",
+      "label": "Iucn Category",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Batanes Protected landscapes and seascapes",
+      "island_group": "Batanes",
+      "area": "iba-iba",
+      "province": "Batanes",
+      "established": "1993",
+      "coordinates": "20°15′0″N 121°0′0″E to 21°15′0″N 122°15′0″E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Batanes",
+      "island_group": "Batanes",
+      "area": "213,578 ha (824.63 mi kuw)",
+      "province": "Batanes",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Mga Triglipo ng Angono",
+      "island_group": "Luzon at Mindoro",
+      "area": "25 m (82 tal 0 in) na 3 m (9 tal 10 in)",
+      "province": "Angono, Rizal",
+      "established": "1993",
+      "coordinates": "14°32′0″N 121°09′0″E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Apo Reef",
+      "island_group": "Luzon at Mindoro",
+      "area": "11,677 ha (45.09 mi kuw)",
+      "province": "Mindoro Occidental",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": ""
+    },
+    {
+      "name": "Apo Reef",
+      "island_group": "Luzon at Mindoro",
+      "area": "3,400 ha (13 mi kuw)",
+      "province": "Occidental Mindoro",
+      "established": "2006",
+      "coordinates": "12°44′47″N 120°23′46″E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Apo Reef Natural Park",
+      "island_group": "Luzon at Mindoro",
+      "area": "15,792 ha (60.97 mi kuw)",
+      "province": "Sablayan, Occidental Mindoro",
+      "established": "1993",
+      "coordinates": "12°44′47″N 120°23′46″E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Kabayan Mummy Burial Caves",
+      "island_group": "Luzon at Mindoro",
+      "area": "n/a",
+      "province": "Benguet",
+      "established": "2006",
+      "coordinates": "16°33′N 120°45′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Bundok Arayat",
+      "island_group": "Luzon at Mindoro",
+      "area": "3,715 ha (14.34 mi kuw)",
+      "province": "Pampanga",
+      "established": "1933",
+      "coordinates": "15°13′N 120°44′E",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Memoryal ng Aurora",
+      "island_group": "Luzon at Mindoro",
+      "area": "5,676 ha (21.92 mi kuw)",
+      "province": "Nueva Ecija",
+      "established": "1937",
+      "coordinates": "15°39′N 121°21′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Balbalasang-Balbalan",
+      "island_group": "Luzon at Mindoro",
+      "area": "1,338 ha (5.17 mi kuw)",
+      "province": "Kalinga",
+      "established": "1972",
+      "coordinates": "17°26′N 121°07′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Bundok Bulusan",
+      "island_group": "Luzon at Mindoro",
+      "area": "3,673 ha (14.18 mi kuw)",
+      "province": "Sorsogon",
+      "established": "1935",
+      "coordinates": "12°47′N 124°04′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Bundok Banahaw",
+      "island_group": "Luzon at Mindoro",
+      "area": "3,539 ha (13.66 mi kuw)",
+      "province": "Quezon",
+      "established": "1941",
+      "coordinates": "14°01′N 121°28′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Bataan",
+      "island_group": "Luzon at Mindoro",
+      "area": "23,668 ha (91.38 mi kuw)",
+      "province": "Bataan",
+      "established": "1945",
+      "coordinates": "14°44′N 120°27′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Bundok Calavite",
+      "island_group": "Luzon at Mindoro",
+      "area": "17,000 ha (66 mi kuw)",
+      "province": "Mindoro Occidental",
+      "established": "1920",
+      "coordinates": "13°27′N 120°23′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Bundok Data",
+      "island_group": "Luzon at Mindoro",
+      "area": "5,512 ha (21.28 mi kuw)",
+      "province": "Mountain",
+      "established": "1936",
+      "coordinates": "16°52′N 120°55′E",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Hundred Islands",
+      "island_group": "Luzon at Mindoro",
+      "area": "1,676 ha (6.47 mi kuw)",
+      "province": "Pangasinan",
+      "established": "1979",
+      "coordinates": "16°11′N 120°02′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Mga Bundok Iglit-Baco",
+      "island_group": "Luzon at Mindoro",
+      "area": "75,445 ha (291.29 mi kuw)",
+      "province": "Mindoro Occidental",
+      "established": "1970",
+      "coordinates": "12°51′N 121°11′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Bundok Isarog",
+      "island_group": "Luzon at Mindoro",
+      "area": "10,112 ha (39.04 mi kuw)",
+      "province": "Camarines Sur",
+      "established": "1938",
+      "coordinates": "13°38′N 123°24′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Masinloc at Oyon Bay Marine Reserve",
+      "island_group": "Luzon at Mindoro",
+      "area": "7,568 ha (29.22 mi kuw)",
+      "province": "Zambales",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "Ia"
+    },
+    {
+      "name": "Bulkang Mayon",
+      "island_group": "Luzon at Mindoro",
+      "area": "5,459 ha (21.08 mi kuw)",
+      "province": "Albay",
+      "established": "1938",
+      "coordinates": "13°15′N 123°40′E",
+      "iucn_category": "III"
+    },
+    {
+      "name": "Pulo ng Minasawa",
+      "island_group": "Luzon at Mindoro",
+      "area": "10 ha (0.039 mi kuw)",
+      "province": "Quezon",
+      "established": "1964",
+      "coordinates": "14°48′N 122°03′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Lawa ng Naujan",
+      "island_group": "Luzon at Mindoro",
+      "area": "21,655 ha (83.61 mi kuw)",
+      "province": "Mindoro Oriental",
+      "established": "1956",
+      "coordinates": "13°09′N 121°20′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Hilagang Sierra Madre",
+      "island_group": "Luzon at Mindoro",
+      "area": "319,513 ha (1,233.65 mi kuw)",
+      "province": "Cagayan",
+      "established": "1997",
+      "coordinates": "",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Palaui Island Marine Reserve",
+      "island_group": "Luzon at Mindoro",
+      "area": "7,415 ha (28.63 mi kuw)",
+      "province": "Cagayan",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "Ia"
+    },
+    {
+      "name": "Bundok Pulag",
+      "island_group": "Luzon at Mindoro",
+      "area": "11,550 ha (44.6 mi kuw)",
+      "province": "Ifugao",
+      "established": "1987",
+      "coordinates": "16°35′N 120°57′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Quezon",
+      "island_group": "Luzon at Mindoro",
+      "area": "983 ha (3.80 mi kuw)",
+      "province": "Quezon",
+      "established": "1934",
+      "coordinates": "13°58′N 121°56′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Peñablanca",
+      "island_group": "Luzon at Mindoro",
+      "area": "4,136 ha (15.97 mi kuw)",
+      "province": "Cagayan",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Bulkang Taal",
+      "island_group": "Luzon at Mindoro",
+      "area": "4,537 ha (17.52 mi kuw)",
+      "province": "Batangas",
+      "established": "1967",
+      "coordinates": "14°00′N 120°59′E",
+      "iucn_category": "III"
+    },
+    {
+      "name": "Taal Volcano Protected landscape",
+      "island_group": "Luzon at Mindoro",
+      "area": "n/a",
+      "province": "Batangas",
+      "established": "2006",
+      "coordinates": "13°55′0″N 120°55′0″E to 13°55′0″N 120°5′0″E",
+      "iucn_category": "III"
+    },
+    {
+      "name": "Taal Volcano",
+      "island_group": "Luzon at Mindoro",
+      "area": "62,292 ha (240.51 mi kuw)",
+      "province": "Batangas",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Pasong Tirad",
+      "island_group": "Luzon at Mindoro",
+      "area": "6,320 ha (24.4 mi kuw)",
+      "province": "Ilocos Sur",
+      "established": "1938",
+      "coordinates": "16°58′N 120°40′E",
+      "iucn_category": "III"
+    },
+    {
+      "name": "Apo island",
+      "island_group": "Kabisayaan",
+      "area": "691 ha (2.67 mi kuw)",
+      "province": "Negros Oriental",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Bulabog-Putian",
+      "island_group": "Kabisayaan",
+      "area": "854 ha (3.30 mi kuw)",
+      "province": "Panay",
+      "established": "1961",
+      "coordinates": "11°03′N 122°41′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Pambansang monumento ng mga Tsokolateng burol",
+      "island_group": "Kabisayaan",
+      "area": "n/a",
+      "province": "Bohol",
+      "established": "2006",
+      "coordinates": "9°55′N 124°10′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Bulkang Kanlaon",
+      "island_group": "Kabisayaan",
+      "area": "24,558 ha (94.82 mi kuw)",
+      "province": "Negros Occidental",
+      "established": "1934",
+      "coordinates": "10°25′N 123°08′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Lawa ng Danao (Negros)",
+      "island_group": "Kabisayaan",
+      "area": "1,500 ha (5.8 mi kuw)",
+      "province": "Negros Oriental",
+      "established": "1967",
+      "coordinates": "9°20′N 123°15′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Lawa ng Imelda (Leyte)",
+      "island_group": "Kabisayaan",
+      "area": "2,047 ha (7.90 mi kuw)",
+      "province": "Leyte",
+      "established": "1967",
+      "coordinates": "11°05′N 124°42′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Guiuan",
+      "island_group": "Kabisayaan",
+      "area": "60,448 ha (233.39 mi kuw)",
+      "province": "Samar",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Bundok Guiting-Guiting",
+      "island_group": "Kabisayaan",
+      "area": "15,265 ha (58.94 mi kuw)",
+      "province": "Romblon",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Rajah Sikatuna",
+      "island_group": "Kabisayaan",
+      "area": "9,023 ha (34.84 mi kuw)",
+      "province": "Bohol",
+      "established": "1987",
+      "coordinates": "9°44′N 124°13′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Sagay",
+      "island_group": "Kabisayaan",
+      "area": "28,300 ha (109 mi kuw)",
+      "province": "Negros del Norte",
+      "established": "1995",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Sohoton Natural Bridge",
+      "island_group": "Kabisayaan",
+      "area": "840 ha (3.2 mi kuw)",
+      "province": "Western Samar",
+      "established": "1935",
+      "coordinates": "11°26′N 125°09′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Agusan Marsh Wildlife Sanctuary",
+      "island_group": "Mindanao",
+      "area": "14,835.989 ha (57.28207 mi kuw)",
+      "province": "Agusan del Sur",
+      "established": "2006",
+      "coordinates": "8°0′N 125°52′E to 8°19′N 126°2′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Agusan Marsh",
+      "island_group": "Mindanao",
+      "area": "89,539 ha (345.71 mi kuw)",
+      "province": "Agusan del Sur",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Bundok Apo and Mount Hamiguitan : Sanctuaries of Endemism in Mindanao",
+      "island_group": "Mindanao",
+      "area": "64,053 ha (247.31 mi kuw)",
+      "province": "Davao del Sur, North Cotabato, Davao Oriental, Davao City.",
+      "established": "2008",
+      "coordinates": "06°47′N 125°9′E to 07°7′N 125°27′E / and 06°40′N 126°9′E to 06°47′N 126°13′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Ligawasan Marsh",
+      "island_group": "Mindanao",
+      "area": "288,000 ha (1,110 mi kuw)",
+      "province": "Maguindanao, Sultan Kudarat and Cotabato.",
+      "established": "2006",
+      "coordinates": "6°58′N 124°37′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "The Maranao Settlement of Tugaya",
+      "island_group": "Mindanao",
+      "area": "n/a",
+      "province": "Lanao sel Sur",
+      "established": "2006",
+      "coordinates": "",
+      "iucn_category": ""
+    },
+    {
+      "name": "Bundok Apo",
+      "island_group": "Mindanao",
+      "area": "72,113 ha (278.43 mi kuw)",
+      "province": "Davao Del Sur, North Cotabato",
+      "established": "1936",
+      "coordinates": "7°00′N 125°10′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Bundok Apo",
+      "island_group": "Mindanao",
+      "area": "72,113 ha (278.43 mi kuw)",
+      "province": "Davao Del Sur, North Cotabato",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Basilan",
+      "island_group": "Mindanao",
+      "area": "3,100 ha (12 mi kuw)",
+      "province": "Basilan",
+      "established": "1939",
+      "coordinates": "6°35′N 122°07′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Butuan Archeological Sites",
+      "island_group": "Mindanao",
+      "area": "n/a",
+      "province": "Agusan del Norte",
+      "established": "2006",
+      "coordinates": "8°57′0″N 129°29′55″E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Mount Kitanglad",
+      "island_group": "Mindanao",
+      "area": "29,716 ha (114.73 mi kuw)",
+      "province": "Bukidnon",
+      "established": "1990",
+      "coordinates": "8°11′N 124°55′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Bundok Kitanglad",
+      "island_group": "Mindanao",
+      "area": "29,617 ha (114.35 mi kuw)",
+      "province": "Bukidnon",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Liguasan Marsh",
+      "island_group": "Mindanao",
+      "area": "43,930 ha (169.6 mi kuw)",
+      "province": "Maguindanao",
+      "established": "1941",
+      "coordinates": "7°08′N 124°25′E",
+      "iucn_category": "IV"
+    },
+    {
+      "name": "Mount Malindang",
+      "island_group": "Mindanao",
+      "area": "53,262 ha (205.65 mi kuw)",
+      "province": "Misamis Occidental",
+      "established": "1971",
+      "coordinates": "8°17′N 123°32′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Bundok Matutum",
+      "island_group": "Mindanao",
+      "area": "15,600 ha (60 mi kuw)",
+      "province": "South Cotabato",
+      "established": "1995",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Look ng Pujada",
+      "island_group": "Mindanao",
+      "area": "21,200 ha (82 mi kuw)",
+      "province": "Davao Oriental",
+      "established": "1994",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Look ng Sarangani",
+      "island_group": "Mindanao",
+      "area": "215,950 ha (833.8 mi kuw)",
+      "province": "South Cotabato",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Siargao",
+      "island_group": "Mindanao",
+      "area": "278,914 ha (1,076.89 mi kuw)",
+      "province": "Surigao del Norte",
+      "established": "1996",
+      "coordinates": "",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Pulo ng Balabac",
+      "island_group": "Palawan",
+      "area": "",
+      "province": "Palawan",
+      "established": "Iminungkahi",
+      "coordinates": "8°14′N 117°18′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Pulo ng Bugsuk",
+      "island_group": "Palawan",
+      "area": "",
+      "province": "Palawan",
+      "established": "Iminungkahi",
+      "coordinates": "7°53′N 117°02′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Cleopatra's Needle",
+      "island_group": "Palawan",
+      "area": "",
+      "province": "Palawan",
+      "established": "Iminungkahi",
+      "coordinates": "10°07′N 118°58′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Pulo ng Coron",
+      "island_group": "Palawan",
+      "area": "",
+      "province": "Palawan",
+      "established": "Iminungkahi",
+      "coordinates": "11°56′N 120°14′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Coron Island Natural Biotic Area",
+      "island_group": "Palawan",
+      "area": "n/a",
+      "province": "Palawan",
+      "established": "2006",
+      "coordinates": "11°48′N 120°11′E to 12°00′N 120°19′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Pulo ng Culion",
+      "island_group": "Palawan",
+      "area": "",
+      "province": "Palawan",
+      "established": "Iminungkahi",
+      "coordinates": "11°44′N 120°00′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "El Nido - Taytay Managed Resource Protected Area",
+      "island_group": "Palawan",
+      "area": "36,000 ha (140 mi kuw) land / 54,000 ha (210 mi kuw) marine waters",
+      "province": "Palawan",
+      "established": "2006",
+      "coordinates": "11°14′N 119°25′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "St. Paul Subterranean River",
+      "island_group": "Palawan",
+      "area": "3,901 ha (15.06 mi kuw)",
+      "province": "Palawan",
+      "established": "1971",
+      "coordinates": "10°10′N 118°55′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "The Tabon Cave Complex and all of Lipuun",
+      "island_group": "Palawan",
+      "area": "104 ha (0.40 mi kuw)",
+      "province": "Palawan",
+      "established": "2006",
+      "coordinates": "8°N 116°E to 10°N 118°E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Pulo ng Ursula",
+      "island_group": "Palawan",
+      "area": "10 ha (0.039 mi kuw)",
+      "province": "Palawan",
+      "established": "1960",
+      "coordinates": "8°21′N 117°31′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Tubbataha Reef",
+      "island_group": "Marine Parks & Reserves",
+      "area": "33,200 ha (128 mi kuw)",
+      "province": "Sulu",
+      "established": "1988",
+      "coordinates": "8°53′N 119°53′E",
+      "iucn_category": "II"
+    },
+    {
+      "name": "Taklong Island",
+      "island_group": "Marine Parks & Reserves",
+      "area": "1,143 ha (4.41 mi kuw)",
+      "province": "Golpo ng Panay",
+      "established": "1990",
+      "coordinates": "10°24′N 122°30′E",
+      "iucn_category": "V"
+    },
+    {
+      "name": "Turtle Islands Wildlife Sanctuary",
+      "island_group": "Sulu",
+      "area": "308 ha (1.19 mi kuw)",
+      "province": "Sulu",
+      "established": "2006",
+      "coordinates": "6°10′N 118°10′E",
+      "iucn_category": ""
+    },
+    {
+      "name": "Mga simbahang Baroque ng Pilipinas",
+      "island_group": "Iba pa",
+      "area": "n/a",
+      "province": "Cebu, Eastern Samar, Bohol, Siquijor, Isabela",
+      "established": "2006",
+      "coordinates": "",
+      "iucn_category": ""
+    },
+    {
+      "name": "Mga simbahang Hesuita ng pilipinas",
+      "island_group": "Iba pa",
+      "area": "n/a",
+      "province": "Guiwan, Samar; Maragondon, Cavite; Baclayon, Bohol; Loboc, Bohol",
+      "established": "1993",
+      "coordinates": "",
+      "iucn_category": ""
+    }
+  ],
+  "meta": {
+    "title": "Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo - Free Download",
+    "description": "Talaan ng mga liwasang-bayan, pambansang liwasan at iba pang protektadong lugar sa Pilipinas, kasama ang laki, lalawigan, taon ng pagkakatatag, koordinata at kaurian ng IUCN. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo | ListBase",
+    "seo_description": "Download Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_liwasang-bayan_ng_Pilipinas"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-23T02:36:26.123Z",
-  "total_datasets": 616,
-  "total_records": 456105,
+  "generated": "2026-12-24T02:16:58.274Z",
+  "total_datasets": 617,
+  "total_records": 456179,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -17486,6 +17486,34 @@
         "xlsx": {
           "name": "tl-mga-kalihim-ng-turismo_TL.xlsx",
           "size": 7519
+        }
+      }
+    },
+    {
+      "id": "tl-mga-liwasang-bayan-ng-pilipinas",
+      "name": "Mga Liwasang-Bayan at Protektadong Lugar ng Pilipinas ayon sa Pangkat ng Pulo",
+      "category": "tourism",
+      "record_count": 74,
+      "columns": [
+        "name",
+        "island_group",
+        "area",
+        "province",
+        "established",
+        "coordinates",
+        "iucn_category"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_liwasang-bayan_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 21524,
+      "files": {
+        "csv": {
+          "name": "tl-mga-liwasang-bayan-ng-pilipinas_TL.csv",
+          "size": 8128
+        },
+        "xlsx": {
+          "name": "tl-mga-liwasang-bayan-ng-pilipinas_TL.xlsx",
+          "size": 11682
         }
       }
     },
