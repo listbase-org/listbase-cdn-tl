@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-24T02:16:58.274Z",
-  "total_datasets": 617,
-  "total_records": 456179,
+  "generated": "2026-12-24T02:17:07.453Z",
+  "total_datasets": 618,
+  "total_records": 456904,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -17173,6 +17173,30 @@
         "xlsx": {
           "name": "tl-mga-buwan-ng-kalendaryong-juliyano_TL.xlsx",
           "size": 7407
+        }
+      }
+    },
+    {
+      "id": "tl-mga-pangalan-ng-bagyo-ng-pagasa-2001-2029",
+      "name": "Mga Pangalan ng Bagyo ng PAGASA ayon sa Taon (2001–2029)",
+      "category": "time",
+      "record_count": 725,
+      "columns": [
+        "year",
+        "sequence",
+        "name"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Panahon_ng_bagyo_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 57654,
+      "files": {
+        "csv": {
+          "name": "tl-mga-pangalan-ng-bagyo-ng-pagasa-2001-2029_TL.csv",
+          "size": 14646
+        },
+        "xlsx": {
+          "name": "tl-mga-pangalan-ng-bagyo-ng-pagasa-2001-2029_TL.xlsx",
+          "size": 17118
         }
       }
     },
