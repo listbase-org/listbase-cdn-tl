@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-24T02:17:07.453Z",
-  "total_datasets": 618,
-  "total_records": 456904,
+  "generated": "2026-12-24T02:18:28.565Z",
+  "total_datasets": 619,
+  "total_records": 456919,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -3958,6 +3958,30 @@
         "xlsx": {
           "name": "tl-mga-pelikulang-pilipino-ng-dekada-2010_TL.xlsx",
           "size": 44667
+        }
+      }
+    },
+    {
+      "id": "tl-mutya-ng-pilipinas-world-mga-kalahok",
+      "name": "Mga Kinatawan ng Mutya ng Pilipinas sa Mutya ng Pilipinas – World (1977–1991)",
+      "category": "entertainment",
+      "record_count": 15,
+      "columns": [
+        "year",
+        "delegate",
+        "result"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Mutya_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 3359,
+      "files": {
+        "csv": {
+          "name": "tl-mutya-ng-pilipinas-world-mga-kalahok_TL.csv",
+          "size": 715
+        },
+        "xlsx": {
+          "name": "tl-mutya-ng-pilipinas-world-mga-kalahok_TL.xlsx",
+          "size": 7192
         }
       }
     },
