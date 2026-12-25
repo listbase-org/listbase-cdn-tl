@@ -1,0 +1,326 @@
+{
+  "id": "tl-mga-himpilan-ng-mbc-media-group",
+  "name": "Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group",
+  "title": "Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group",
+  "description": "Talaan ng mga himpilan ng radyo at telebisyon ng MBC Media Group sa Pilipinas, kasama ang callsign, frequency, lakas at lokasyon.",
+  "category": "tech",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_MBC_Media_Group",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_MBC_Media_Group",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "branding",
+      "label": "Branding",
+      "type": "string"
+    },
+    {
+      "key": "callsign",
+      "label": "Callsign",
+      "type": "string"
+    },
+    {
+      "key": "channel",
+      "label": "Channel",
+      "type": "number"
+    },
+    {
+      "key": "frequency",
+      "label": "Frequency",
+      "type": "string"
+    },
+    {
+      "key": "power_kw",
+      "label": "Power Kw",
+      "type": "string"
+    },
+    {
+      "key": "station_type",
+      "label": "Station Type",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "medium",
+      "label": "Medium",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "branding": "DZRH Manila",
+      "callsign": "DZRH",
+      "channel": "",
+      "frequency": "666 kHz",
+      "power_kw": "50 kW",
+      "station_type": "Originating",
+      "location": "Metro Manila",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Manila",
+      "callsign": "DWRK",
+      "channel": "",
+      "frequency": "96.3 MHz; (HD3)",
+      "power_kw": "25 kW",
+      "station_type": "Originating",
+      "location": "Metro Manila",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Laoag",
+      "callsign": "DZMT",
+      "channel": "",
+      "frequency": "990 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Laoag",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Dagupan",
+      "callsign": "DWDH",
+      "channel": "",
+      "frequency": "1440 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Dagupan",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Baguio",
+      "callsign": "DWSP",
+      "channel": "",
+      "frequency": "612 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Baguio",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Tuguegarao",
+      "callsign": "DZHR",
+      "channel": "",
+      "frequency": "576 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Tuguegarao",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Santiago",
+      "callsign": "DWRH",
+      "channel": "",
+      "frequency": "828 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Santiago City",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Lucena",
+      "callsign": "DWSR",
+      "channel": "",
+      "frequency": "1224 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Lucena",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Palawan",
+      "callsign": "DYPH",
+      "channel": "",
+      "frequency": "693 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Puerto Princesa",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Naga",
+      "callsign": "DWMT",
+      "channel": "",
+      "frequency": "981 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Naga",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Sorsogon",
+      "callsign": "DZZH",
+      "channel": "",
+      "frequency": "1287 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Sorsogon",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Kalibo",
+      "callsign": "DYKX",
+      "channel": "",
+      "frequency": "693 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Kalibo, Aklan",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Iloilo",
+      "callsign": "DYDH",
+      "channel": "",
+      "frequency": "1485 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Iloilo",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Bacolod",
+      "callsign": "DYBH",
+      "channel": "",
+      "frequency": "1080 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Bacolod",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Cebu",
+      "callsign": "DYCH",
+      "channel": "",
+      "frequency": "1395 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Cebu",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Tacloban",
+      "callsign": "DYTH",
+      "channel": "",
+      "frequency": "990 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Tacloban",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Zamboanga",
+      "callsign": "DXZH",
+      "channel": "",
+      "frequency": "855 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Zamboanga",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Cagayan De Oro",
+      "callsign": "DXKH",
+      "channel": "",
+      "frequency": "972 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Cagayan de Oro",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Davao",
+      "callsign": "DXDH",
+      "channel": "",
+      "frequency": "1260 kHz",
+      "power_kw": "10 kW",
+      "station_type": "Relay",
+      "location": "Davao",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH General Santos",
+      "callsign": "DXGH",
+      "channel": "",
+      "frequency": "540 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "General Santos",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Bislig",
+      "callsign": "DXBH",
+      "channel": "",
+      "frequency": "1035 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Bislig, Surigao del Sur",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH Cotabato",
+      "callsign": "DXCH",
+      "channel": "",
+      "frequency": "567 kHz",
+      "power_kw": "5 kW",
+      "station_type": "Relay",
+      "location": "Cotabato",
+      "medium": "radyo"
+    },
+    {
+      "branding": "91.7 Ben FM",
+      "callsign": "DYBG",
+      "channel": "",
+      "frequency": "91.7 MHz",
+      "power_kw": "5 kW",
+      "station_type": "",
+      "location": "Medellin",
+      "medium": "radyo"
+    },
+    {
+      "branding": "DZRH News Television Iloilo",
+      "callsign": "DYOK-DTV",
+      "channel": "43",
+      "frequency": "647.143 MHz",
+      "power_kw": "1 kW",
+      "station_type": "",
+      "location": "Lungsod ng Iloilo",
+      "medium": "telebisyon"
+    },
+    {
+      "branding": "DZRH News Television Bacolod",
+      "callsign": "DYEZ-DTV",
+      "channel": "39",
+      "frequency": "629.143 MHz",
+      "power_kw": "1 kW",
+      "station_type": "",
+      "location": "Lungsod ng Bacolod",
+      "medium": "telebisyon"
+    },
+    {
+      "branding": "DZRH News Television Cebu",
+      "callsign": "DYBU-DTV",
+      "channel": "43",
+      "frequency": "647.143 MHz",
+      "power_kw": "1 kW",
+      "station_type": "",
+      "location": "Lungsod ng Cebu",
+      "medium": "telebisyon"
+    }
+  ],
+  "meta": {
+    "title": "Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group - Free Download",
+    "description": "Talaan ng mga himpilan ng radyo at telebisyon ng MBC Media Group sa Pilipinas, kasama ang callsign, frequency, lakas at lokasyon. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group | ListBase",
+    "seo_description": "Download Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_MBC_Media_Group"
+    ]
+  }
+}

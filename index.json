@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-25T02:18:15.256Z",
-  "total_datasets": 621,
-  "total_records": 457124,
+  "generated": "2026-12-25T02:18:24.190Z",
+  "total_datasets": 622,
+  "total_records": 457150,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -17108,6 +17108,35 @@
         "xlsx": {
           "name": "tl-mga-himpilan-ng-gma-network_TL.xlsx",
           "size": 10560
+        }
+      }
+    },
+    {
+      "id": "tl-mga-himpilan-ng-mbc-media-group",
+      "name": "Mga Himpilan ng Radyo at Telebisyon ng MBC Media Group",
+      "category": "tech",
+      "record_count": 26,
+      "columns": [
+        "branding",
+        "callsign",
+        "channel",
+        "frequency",
+        "power_kw",
+        "station_type",
+        "location",
+        "medium"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_himpilan_ng_MBC_Media_Group",
+      "updated": "2026-12",
+      "size": 8389,
+      "files": {
+        "csv": {
+          "name": "tl-mga-himpilan-ng-mbc-media-group_TL.csv",
+          "size": 2061
+        },
+        "xlsx": {
+          "name": "tl-mga-himpilan-ng-mbc-media-group_TL.xlsx",
+          "size": 8259
         }
       }
     },
