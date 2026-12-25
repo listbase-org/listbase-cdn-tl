@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-24T02:18:28.565Z",
-  "total_datasets": 619,
-  "total_records": 456919,
+  "generated": "2026-12-25T02:18:05.218Z",
+  "total_datasets": 620,
+  "total_records": 457102,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -7031,6 +7031,29 @@
         "xlsx": {
           "name": "tl-paghahambing-ng-salita-sa-mga-wikang-austronesyo_TL.xlsx",
           "size": 10384
+        }
+      }
+    },
+    {
+      "id": "tl-talaan-ng-mga-wika-sa-pilipinas",
+      "name": "Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika",
+      "category": "language",
+      "record_count": 183,
+      "columns": [
+        "language",
+        "status"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Mga_wika_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 14831,
+      "files": {
+        "csv": {
+          "name": "tl-talaan-ng-mga-wika-sa-pilipinas_TL.csv",
+          "size": 4602
+        },
+        "xlsx": {
+          "name": "tl-talaan-ng-mga-wika-sa-pilipinas_TL.xlsx",
+          "size": 10165
         }
       }
     },

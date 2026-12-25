@@ -1,0 +1,768 @@
+{
+  "id": "tl-talaan-ng-mga-wika-sa-pilipinas",
+  "name": "Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika",
+  "title": "Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika",
+  "description": "Talaan ng mga buhay at patay na wika sa Pilipinas batay sa artikulong Mga wika sa Pilipinas.",
+  "category": "language",
+  "source": "https://tl.wikipedia.org/wiki/Mga_wika_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Mga_wika_sa_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 183,
+  "columns": [
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "language": "Agta (Alabat Island)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Camarines Norte)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Casiguran Dumagat)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Central Cagayan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Dupaninan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Isarog)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Mt. Iraya)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Mt. Iriga)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Remontado)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Umiray Dumaget)",
+      "status": "buhay"
+    },
+    {
+      "language": "Agutaynen",
+      "status": "buhay"
+    },
+    {
+      "language": "Aklanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Alangan",
+      "status": "buhay"
+    },
+    {
+      "language": "Alta (Northern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Alta (Southern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Arta",
+      "status": "buhay"
+    },
+    {
+      "language": "Ata",
+      "status": "buhay"
+    },
+    {
+      "language": "Ati",
+      "status": "buhay"
+    },
+    {
+      "language": "Atta (Faire)",
+      "status": "buhay"
+    },
+    {
+      "language": "Atta (Pamplona)",
+      "status": "buhay"
+    },
+    {
+      "language": "Atta (Pudtol)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Abenlen)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Ambala)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Bataan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Mag-Anchi)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Mag-Indi)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ayta (Sorsogon)",
+      "status": "buhay"
+    },
+    {
+      "language": "Balangao",
+      "status": "buhay"
+    },
+    {
+      "language": "Balangingi",
+      "status": "buhay"
+    },
+    {
+      "language": "Bantoanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Batak",
+      "status": "buhay"
+    },
+    {
+      "language": "Bicolano (Albay)",
+      "status": "buhay"
+    },
+    {
+      "language": "Bicolano (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Bicolano (Iriga)",
+      "status": "buhay"
+    },
+    {
+      "language": "Bicolano (Hilagang Catanduanes)",
+      "status": "buhay"
+    },
+    {
+      "language": "Bicolano (Timog Catanduanes)",
+      "status": "buhay"
+    },
+    {
+      "language": "Binukid",
+      "status": "buhay"
+    },
+    {
+      "language": "Blaan (Koronadal)",
+      "status": "buhay"
+    },
+    {
+      "language": "Blaan (Sarangani)",
+      "status": "buhay"
+    },
+    {
+      "language": "Bolinao",
+      "status": "buhay"
+    },
+    {
+      "language": "Bontoc (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Buhid",
+      "status": "buhay"
+    },
+    {
+      "language": "Butuanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Caluyanun",
+      "status": "buhay"
+    },
+    {
+      "language": "Capampangan",
+      "status": "buhay"
+    },
+    {
+      "language": "Capiznon",
+      "status": "buhay"
+    },
+    {
+      "language": "Cebuano",
+      "status": "buhay"
+    },
+    {
+      "language": "Cuyonon",
+      "status": "buhay"
+    },
+    {
+      "language": "Dabawenyo",
+      "status": "buhay"
+    },
+    {
+      "language": "English / Ingles",
+      "status": "buhay"
+    },
+    {
+      "language": "Espanyol / Kastila / Spanish / Castillian",
+      "status": "buhay"
+    },
+    {
+      "language": "Filipino",
+      "status": "buhay"
+    },
+    {
+      "language": "Finallig",
+      "status": "buhay"
+    },
+    {
+      "language": "Ga'dang",
+      "status": "buhay"
+    },
+    {
+      "language": "Gaddang",
+      "status": "buhay"
+    },
+    {
+      "language": "Giangan",
+      "status": "buhay"
+    },
+    {
+      "language": "Hanunoo",
+      "status": "buhay"
+    },
+    {
+      "language": "Higaonon",
+      "status": "buhay"
+    },
+    {
+      "language": "Hiligaynon",
+      "status": "buhay"
+    },
+    {
+      "language": "Ibaloi",
+      "status": "buhay"
+    },
+    {
+      "language": "Ibanag",
+      "status": "buhay"
+    },
+    {
+      "language": "Ibatan",
+      "status": "buhay"
+    },
+    {
+      "language": "Ifugao (Amganad)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ifugao (Batad)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ifugao (Mayoyao)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ifugao (Tuwali)",
+      "status": "buhay"
+    },
+    {
+      "language": "Iloko",
+      "status": "buhay"
+    },
+    {
+      "language": "Ilongot",
+      "status": "buhay"
+    },
+    {
+      "language": "Inabaknon",
+      "status": "buhay"
+    },
+    {
+      "language": "Inonhan",
+      "status": "buhay"
+    },
+    {
+      "language": "Intsik (Mandarin)",
+      "status": "buhay"
+    },
+    {
+      "language": "Intsik (Min Nan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Intsik (Yue)",
+      "status": "buhay"
+    },
+    {
+      "language": "Iranon probinsiya ng Shariff Kabunsuan, Maguindanao, Lanao Del sur at parte ng Zamboanga",
+      "status": "buhay"
+    },
+    {
+      "language": "Iraya",
+      "status": "buhay"
+    },
+    {
+      "language": "Isinai",
+      "status": "buhay"
+    },
+    {
+      "language": "Isnag",
+      "status": "buhay"
+    },
+    {
+      "language": "Itawit",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Adasen)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Banao)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Binongan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Inlaod)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Maeng)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Masadiit)",
+      "status": "buhay"
+    },
+    {
+      "language": "Itneg (Moyadan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Ivatan",
+      "status": "buhay"
+    },
+    {
+      "language": "I-wak",
+      "status": "buhay"
+    },
+    {
+      "language": "Kagayanen",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalagan (Kagan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalagan (Tagakaulu)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Butbut)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Limos)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Lower Tanudan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Lubuagan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Mabaka Valley)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Madukayang)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Southern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kalinga (Upper Tanudan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kallahan (Kayapa)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kallahan (Keley-i)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kallahan (Tinoc)",
+      "status": "buhay"
+    },
+    {
+      "language": "Kamayo",
+      "status": "buhay"
+    },
+    {
+      "language": "Kankanaey",
+      "status": "buhay"
+    },
+    {
+      "language": "Kankanay (Northern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Karao",
+      "status": "buhay"
+    },
+    {
+      "language": "Karolanos",
+      "status": "buhay"
+    },
+    {
+      "language": "Kasiguranin",
+      "status": "buhay"
+    },
+    {
+      "language": "Kinaray-a",
+      "status": "buhay"
+    },
+    {
+      "language": "Magahat",
+      "status": "buhay"
+    },
+    {
+      "language": "Maguindanao",
+      "status": "buhay"
+    },
+    {
+      "language": "Malaynon",
+      "status": "buhay"
+    },
+    {
+      "language": "Mamanwa",
+      "status": "buhay"
+    },
+    {
+      "language": "Mandaya (Cataelano)",
+      "status": "buhay"
+    },
+    {
+      "language": "Mandaya (Karaga)",
+      "status": "buhay"
+    },
+    {
+      "language": "Mandaya (Sangab)",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Manobo",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Agusan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Ata)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Cinamiguin)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Cotabato)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Dibabawon)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Ilianen)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Matigsalug)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Obo)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Rajah Kabunsuwan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Sarangani)",
+      "status": "buhay"
+    },
+    {
+      "language": "Manobo (Kanlurang Bukidnon)",
+      "status": "buhay"
+    },
+    {
+      "language": "Mansaka",
+      "status": "buhay"
+    },
+    {
+      "language": "Mapun",
+      "status": "buhay"
+    },
+    {
+      "language": "Maranao",
+      "status": "buhay"
+    },
+    {
+      "language": "Masbatenyo",
+      "status": "buhay"
+    },
+    {
+      "language": "Molbog",
+      "status": "buhay"
+    },
+    {
+      "language": "Palawano (Brooke's Point)",
+      "status": "buhay"
+    },
+    {
+      "language": "Palawano (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Palawano (Southwest)",
+      "status": "buhay"
+    },
+    {
+      "language": "Pangasinense",
+      "status": "buhay"
+    },
+    {
+      "language": "Paranan",
+      "status": "buhay"
+    },
+    {
+      "language": "Philippine Sign Language",
+      "status": "buhay"
+    },
+    {
+      "language": "Porohanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Ratagnon",
+      "status": "buhay"
+    },
+    {
+      "language": "Romblomanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Sama",
+      "status": "buhay"
+    },
+    {
+      "language": "Sama (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Sama (Pangutaran)",
+      "status": "buhay"
+    },
+    {
+      "language": "Sama (Southern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Sambal",
+      "status": "buhay"
+    },
+    {
+      "language": "Sangil",
+      "status": "buhay"
+    },
+    {
+      "language": "Sorsogon (Masbate)",
+      "status": "buhay"
+    },
+    {
+      "language": "Sorsogon (Waray)",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Subanen",
+      "status": "buhay"
+    },
+    {
+      "language": "Subanen (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Subanen (Northern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Subanon",
+      "status": "buhay"
+    },
+    {
+      "language": "Subanon (Kolibugan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Subanon (Western)",
+      "status": "buhay"
+    },
+    {
+      "language": "Subanon (Lapuyan)",
+      "status": "buhay"
+    },
+    {
+      "language": "Sulod",
+      "status": "buhay"
+    },
+    {
+      "language": "Surigaonon",
+      "status": "buhay"
+    },
+    {
+      "language": "Tadyawan",
+      "status": "buhay"
+    },
+    {
+      "language": "Tagabawa",
+      "status": "buhay"
+    },
+    {
+      "language": "Tagalog",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Tagbanwa",
+      "status": "buhay"
+    },
+    {
+      "language": "Tagbanwa",
+      "status": "buhay"
+    },
+    {
+      "language": "Tagbanwa (Calamian)",
+      "status": "buhay"
+    },
+    {
+      "language": "Tagbanwa (Central)",
+      "status": "buhay"
+    },
+    {
+      "language": "Tausug",
+      "status": "buhay"
+    },
+    {
+      "language": "Tawbuid (Eastern)",
+      "status": "buhay"
+    },
+    {
+      "language": "Tawbuid (Western)",
+      "status": "buhay"
+    },
+    {
+      "language": "Tboli",
+      "status": "buhay"
+    },
+    {
+      "language": "Tiruray",
+      "status": "buhay"
+    },
+    {
+      "language": "Waray-Waray",
+      "status": "buhay"
+    },
+    {
+      "language": "Yakan",
+      "status": "buhay"
+    },
+    {
+      "language": "Yogad",
+      "status": "buhay"
+    },
+    {
+      "language": "Zamboangueño; Chavacano (Chabacano de Zamboanga)",
+      "status": "buhay"
+    },
+    {
+      "language": "Caviteño; Chavacano (Chabacano de Cavite)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ternateño; Chavacano (Chabacano de Barra)",
+      "status": "buhay"
+    },
+    {
+      "language": "Ermiteño; Chavacano (Chabacano de Ermita)",
+      "status": "buhay"
+    },
+    {
+      "language": "Wikang Bolinao",
+      "status": "buhay"
+    },
+    {
+      "language": "Hernan",
+      "status": "buhay"
+    },
+    {
+      "language": "Agta (Dicamay)",
+      "status": "patay"
+    },
+    {
+      "language": "Agta (Villa Viciosa)",
+      "status": "patay"
+    },
+    {
+      "language": "Ayta (Tayabas)",
+      "status": "patay"
+    },
+    {
+      "language": "Katabaga",
+      "status": "patay"
+    }
+  ],
+  "meta": {
+    "title": "Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika - Free Download",
+    "description": "Talaan ng mga buhay at patay na wika sa Pilipinas batay sa artikulong Mga wika sa Pilipinas. Contains 183 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika | ListBase",
+    "seo_description": "Download Talaan ng mga Wika sa Pilipinas: Buhay at Patay na mga Wika — 183 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 183 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Mga_wika_sa_Pilipinas"
+    ]
+  }
+}
