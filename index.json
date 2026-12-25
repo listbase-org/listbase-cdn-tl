@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-25T02:18:05.218Z",
-  "total_datasets": 620,
-  "total_records": 457102,
+  "generated": "2026-12-25T02:18:15.256Z",
+  "total_datasets": 621,
+  "total_records": 457124,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -16241,6 +16241,35 @@
         "xlsx": {
           "name": "tl-mga-palya-sa-pilipinas_TL.xlsx",
           "size": 7787
+        }
+      }
+    },
+    {
+      "id": "tl-mga-potensyal-na-aktibong-bulkan",
+      "name": "Mga Potensyal na Aktibong Bulkan sa Pilipinas",
+      "category": "science",
+      "record_count": 22,
+      "columns": [
+        "volcano",
+        "elevation_m",
+        "elevation_ft",
+        "coordinates_dms",
+        "latitude",
+        "longitude",
+        "province",
+        "last_eruption"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_potensiyal_na_aktibong_bulkan_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 8350,
+      "files": {
+        "csv": {
+          "name": "tl-mga-potensyal-na-aktibong-bulkan_TL.csv",
+          "size": 2291
+        },
+        "xlsx": {
+          "name": "tl-mga-potensyal-na-aktibong-bulkan_TL.xlsx",
+          "size": 8613
         }
       }
     },

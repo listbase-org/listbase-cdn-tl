@@ -1,0 +1,286 @@
+{
+  "id": "tl-mga-potensyal-na-aktibong-bulkan",
+  "name": "Mga Potensyal na Aktibong Bulkan sa Pilipinas",
+  "title": "Mga Potensyal na Aktibong Bulkan sa Pilipinas",
+  "description": "Talaan ng mga bulkan sa Pilipinas na maaaring aktibo ayon sa PHIVOLCS, kasama ang taas, lalawigan, koordinado at huling pagsabog.",
+  "category": "science",
+  "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_potensiyal_na_aktibong_bulkan_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_potensiyal_na_aktibong_bulkan_sa_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "volcano",
+      "label": "Volcano",
+      "type": "string"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "number"
+    },
+    {
+      "key": "elevation_ft",
+      "label": "Elevation Ft",
+      "type": "string"
+    },
+    {
+      "key": "coordinates_dms",
+      "label": "Coordinates Dms",
+      "type": "string"
+    },
+    {
+      "key": "latitude",
+      "label": "Latitude",
+      "type": "number"
+    },
+    {
+      "key": "longitude",
+      "label": "Longitude",
+      "type": "number"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "last_eruption",
+      "label": "Last Eruption",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "volcano": "Amorong",
+      "elevation_m": "376",
+      "elevation_ft": "1,234",
+      "coordinates_dms": "15°49′41″N 120°48′18″E",
+      "latitude": "15.828",
+      "longitude": "120.805",
+      "province": "Pangasinan",
+      "last_eruption": "Pleistoseno"
+    },
+    {
+      "volcano": "Apo",
+      "elevation_m": "2,954",
+      "elevation_ft": "9,692",
+      "coordinates_dms": "7°00′29″N 125°16′12″E",
+      "latitude": "7.008",
+      "longitude": "125.27",
+      "province": "Cotabato, Davao del Sur",
+      "last_eruption": "1640s?"
+    },
+    {
+      "volcano": "Arayat",
+      "elevation_m": "1,026",
+      "elevation_ft": "3,366",
+      "coordinates_dms": "15°12′00″N 120°44′31″E",
+      "latitude": "15.20",
+      "longitude": "120.742",
+      "province": "Pampanga",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Balatukan",
+      "elevation_m": "2,450",
+      "elevation_ft": "8,040",
+      "coordinates_dms": "8°46′N 124°59′E",
+      "latitude": "8.77",
+      "longitude": "124.98",
+      "province": "Misamis Oriental",
+      "last_eruption": "Pleistoseno"
+    },
+    {
+      "volcano": "Balut",
+      "elevation_m": "852",
+      "elevation_ft": "2,795",
+      "coordinates_dms": "5°24′00″N 125°22′30″E",
+      "latitude": "5.40",
+      "longitude": "125.375",
+      "province": "Sarangani, Davao Occidental",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Cancajanag",
+      "elevation_m": "900",
+      "elevation_ft": "3,000",
+      "coordinates_dms": "10°24′43″N 124°31′55″E",
+      "latitude": "10.412",
+      "longitude": "124.532",
+      "province": "Leyte",
+      "last_eruption": "—"
+    },
+    {
+      "volcano": "Cuernos de Negros (o Talinis)",
+      "elevation_m": "1,862",
+      "elevation_ft": "6,109",
+      "coordinates_dms": "9°15′29″N 123°10′30″E",
+      "latitude": "9.258",
+      "longitude": "123.175",
+      "province": "Negros Oriental",
+      "last_eruption": "12,000 BCE"
+    },
+    {
+      "volcano": "Dakut",
+      "elevation_m": "474",
+      "elevation_ft": "1,555",
+      "coordinates_dms": "5°26′N 120°34′E",
+      "latitude": "5.44",
+      "longitude": "120.56",
+      "province": "Sulu",
+      "last_eruption": "—"
+    },
+    {
+      "volcano": "Kalatungan",
+      "elevation_m": "2,824",
+      "elevation_ft": "9,265",
+      "coordinates_dms": "7°57′N 124°48′E",
+      "latitude": "7.95",
+      "longitude": "124.80",
+      "province": "Bukidnon",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Labo",
+      "elevation_m": "943",
+      "elevation_ft": "3,094",
+      "coordinates_dms": "14°01′12″N 122°47′31″E",
+      "latitude": "14.02",
+      "longitude": "122.792",
+      "province": "Camarines Norte",
+      "last_eruption": "27,000 BCE"
+    },
+    {
+      "volcano": "Laguna Caldera",
+      "elevation_m": "743",
+      "elevation_ft": "2,438",
+      "coordinates_dms": "14°25′N 121°16′E",
+      "latitude": "14.42",
+      "longitude": "121.27",
+      "province": "Laguna",
+      "last_eruption": "28,000 BCE"
+    },
+    {
+      "volcano": "Latukan",
+      "elevation_m": "2,158",
+      "elevation_ft": "7,080",
+      "coordinates_dms": "7°39′N 124°28′E",
+      "latitude": "7.65",
+      "longitude": "124.47",
+      "province": "Lanao del Sur",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Mahagnao",
+      "elevation_m": "800",
+      "elevation_ft": "2,600",
+      "coordinates_dms": "10°52′19″N 124°51′11″E",
+      "latitude": "10.872",
+      "longitude": "124.853",
+      "province": "Leyte",
+      "last_eruption": "—"
+    },
+    {
+      "volcano": "Malinao",
+      "elevation_m": "1,548",
+      "elevation_ft": "5,079",
+      "coordinates_dms": "13°25′19″N 123°35′49″E",
+      "latitude": "13.422",
+      "longitude": "123.597",
+      "province": "Albay",
+      "last_eruption": "1980?"
+    },
+    {
+      "volcano": "Malindig",
+      "elevation_m": "1,157",
+      "elevation_ft": "3,796",
+      "coordinates_dms": "13°14′24″N 122°01′05″E",
+      "latitude": "13.240",
+      "longitude": "122.018",
+      "province": "Marinduque",
+      "last_eruption": "—"
+    },
+    {
+      "volcano": "Mandalagan",
+      "elevation_m": "1,879",
+      "elevation_ft": "6,165",
+      "coordinates_dms": "10°39′N 123°15′E",
+      "latitude": "10.65",
+      "longitude": "123.25",
+      "province": "Negros Occidental",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Mariveles",
+      "elevation_m": "1,388",
+      "elevation_ft": "4,554",
+      "coordinates_dms": "14°31′N 120°28′E",
+      "latitude": "14.52",
+      "longitude": "120.47",
+      "province": "Bataan",
+      "last_eruption": "4000 BCE - 190,000 BCE"
+    },
+    {
+      "volcano": "Natib",
+      "elevation_m": "1,287",
+      "elevation_ft": "4,222",
+      "coordinates_dms": "14°42′18″N 120°24′00″E",
+      "latitude": "14.705",
+      "longitude": "120.40",
+      "province": "Bataan",
+      "last_eruption": "Holoseno"
+    },
+    {
+      "volcano": "Panay",
+      "elevation_m": "501",
+      "elevation_ft": "1,644",
+      "coordinates_dms": "13°43′23″N 120°53′35″E",
+      "latitude": "13.723",
+      "longitude": "120.893",
+      "province": "Batangas",
+      "last_eruption": "Pleistoseno"
+    },
+    {
+      "volcano": "San Cristobal",
+      "elevation_m": "",
+      "elevation_ft": "",
+      "coordinates_dms": "14°04′N 121°26′E",
+      "latitude": "14.067",
+      "longitude": "121.433",
+      "province": "Laguna, Quezon",
+      "last_eruption": "—"
+    },
+    {
+      "volcano": "Santo Tomas",
+      "elevation_m": "2,260",
+      "elevation_ft": "7,410",
+      "coordinates_dms": "16°20′N 120°33′E",
+      "latitude": "16.33",
+      "longitude": "120.55",
+      "province": "Benguet",
+      "last_eruption": "1641?"
+    },
+    {
+      "volcano": "Silay",
+      "elevation_m": "1,535",
+      "elevation_ft": "5,036",
+      "coordinates_dms": "10°46′N 123°14′E",
+      "latitude": "10.77",
+      "longitude": "123.23",
+      "province": "Negros Occidental",
+      "last_eruption": "Holoseno"
+    }
+  ],
+  "meta": {
+    "title": "Mga Potensyal na Aktibong Bulkan sa Pilipinas - Free Download",
+    "description": "Talaan ng mga bulkan sa Pilipinas na maaaring aktibo ayon sa PHIVOLCS, kasama ang taas, lalawigan, koordinado at huling pagsabog. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Potensyal na Aktibong Bulkan sa Pilipinas | ListBase",
+    "seo_description": "Download Mga Potensyal na Aktibong Bulkan sa Pilipinas — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Talaan_ng_mga_potensiyal_na_aktibong_bulkan_sa_Pilipinas"
+    ]
+  }
+}
