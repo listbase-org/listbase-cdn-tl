@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-26T02:36:30.416Z",
-  "total_datasets": 624,
-  "total_records": 457550,
+  "generated": "2026-12-26T02:36:40.216Z",
+  "total_datasets": 625,
+  "total_records": 457562,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -7400,6 +7400,31 @@
         "xlsx": {
           "name": "tl-populasyon-ng-mga-bilangguan-ayon-sa-rehiyon-2025_TL.xlsx",
           "size": 7719
+        }
+      }
+    },
+    {
+      "id": "tl-diskograpiya-ni-johnny-alegre",
+      "name": "Diskograpiya ni Johnny Alegre",
+      "category": "music",
+      "record_count": 12,
+      "columns": [
+        "album",
+        "catalog_or_upc",
+        "label",
+        "year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3311,
+      "files": {
+        "csv": {
+          "name": "tl-diskograpiya-ni-johnny-alegre_TL.csv",
+          "size": 827
+        },
+        "xlsx": {
+          "name": "tl-diskograpiya-ni-johnny-alegre_TL.xlsx",
+          "size": 7396
         }
       }
     },
