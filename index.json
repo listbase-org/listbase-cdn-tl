@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-25T02:18:24.190Z",
-  "total_datasets": 622,
-  "total_records": 457150,
+  "generated": "2026-12-26T02:36:20.463Z",
+  "total_datasets": 623,
+  "total_records": 457451,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -5039,6 +5039,31 @@
         "xlsx": {
           "name": "tl-presyong-tingi-ng-karne-manok-at-itlog-ayon-sa-rehiyon_TL.xlsx",
           "size": 15199
+        }
+      }
+    },
+    {
+      "id": "tl-presyong-tingi-ng-prutas-ayon-sa-rehiyon",
+      "name": "Karaniwang Presyong Tingi ng mga Prutas ayon sa Rehiyon (2024–2025)",
+      "category": "food",
+      "record_count": 301,
+      "columns": [
+        "area",
+        "commodity",
+        "avg_retail_price_2024_php",
+        "avg_retail_price_2025_php"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 61321,
+      "files": {
+        "csv": {
+          "name": "tl-presyong-tingi-ng-prutas-ayon-sa-rehiyon_TL.csv",
+          "size": 24965
+        },
+        "xlsx": {
+          "name": "tl-presyong-tingi-ng-prutas-ayon-sa-rehiyon_TL.xlsx",
+          "size": 14467
         }
       }
     },
