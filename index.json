@@ -1,12 +1,12 @@
 {
   "lang": "tl",
-  "generated": "2026-12-26T02:36:20.463Z",
-  "total_datasets": 623,
-  "total_records": 457451,
+  "generated": "2026-12-26T02:36:30.416Z",
+  "total_datasets": 624,
+  "total_records": 457550,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -231,6 +231,45 @@
         "xlsx": {
           "name": "tl-produksiyon-at-ani-ng-palay-at-mais-bawat-taon_TL.xlsx",
           "size": 9589
+        }
+      }
+    },
+    {
+      "id": "tl-produksiyon-ng-gulay-at-lamang-ugat-ayon-sa-lalawigan-2025",
+      "name": "Produksiyon ng mga Gulay at Lamang-ugat ayon sa Lalawigan (2025)",
+      "category": "agriculture",
+      "record_count": 99,
+      "columns": [
+        "lugar",
+        "antas",
+        "rehiyon",
+        "ampalaya_mt",
+        "cabbage_mt",
+        "camote_mt",
+        "cassava_mt",
+        "eggplant_mt",
+        "mongo_mt",
+        "onion_mt",
+        "tomato_mt",
+        "potato_mt",
+        "carrot_mt",
+        "gabi_mt",
+        "garlic_mt",
+        "ginger_mt",
+        "squash_mt",
+        "sitao_mt"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 53951,
+      "files": {
+        "csv": {
+          "name": "tl-produksiyon-ng-gulay-at-lamang-ugat-ayon-sa-lalawigan-2025_TL.csv",
+          "size": 17986
+        },
+        "xlsx": {
+          "name": "tl-produksiyon-ng-gulay-at-lamang-ugat-ayon-sa-lalawigan-2025_TL.xlsx",
+          "size": 18345
         }
       }
     },
