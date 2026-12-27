@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-27T02:27:15.697Z",
-  "total_datasets": 627,
-  "total_records": 457603,
+  "generated": "2026-12-27T02:27:24.380Z",
+  "total_datasets": 628,
+  "total_records": 457638,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6638,6 +6638,30 @@
         "xlsx": {
           "name": "tl-malalaking-sakuna-sa-pilipinas_TL.xlsx",
           "size": 8786
+        }
+      }
+    },
+    {
+      "id": "tl-mga-alkalde-ng-lungsod-ng-valenzuela",
+      "name": "Mga Alkalde ng Lungsod ng Valenzuela",
+      "category": "history",
+      "record_count": 35,
+      "columns": [
+        "mayor",
+        "term_start",
+        "term_end"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_Alkalde_ng_Lungsod_ng_Valenzuela",
+      "updated": "2026-12",
+      "size": 5329,
+      "files": {
+        "csv": {
+          "name": "tl-mga-alkalde-ng-lungsod-ng-valenzuela_TL.csv",
+          "size": 1372
+        },
+        "xlsx": {
+          "name": "tl-mga-alkalde-ng-lungsod-ng-valenzuela_TL.xlsx",
+          "size": 7879
         }
       }
     },
