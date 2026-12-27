@@ -1,0 +1,144 @@
+{
+  "id": "tl-mga-kabisera-ng-sinaunang-kaharian-at-republika",
+  "name": "Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas",
+  "title": "Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas",
+  "description": "Talaan ng mga kabisera ng mga sinaunang kaharian, sultanato, kedatuan at republikang umiral sa kapuluan ng Pilipinas, kasama ang lugar, panahon at paglalarawan.",
+  "category": "history",
+  "source": "https://tl.wikipedia.org/wiki/Kabisera_ng_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Kabisera_ng_Pilipinas",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "capital",
+      "label": "Capital",
+      "type": "string"
+    },
+    {
+      "key": "polity",
+      "label": "Polity",
+      "type": "string"
+    },
+    {
+      "key": "present_area",
+      "label": "Present Area",
+      "type": "string"
+    },
+    {
+      "key": "from",
+      "label": "From",
+      "type": "number"
+    },
+    {
+      "key": "until",
+      "label": "Until",
+      "type": "number"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "capital": "Bacolod",
+      "polity": "Republika ng Negros",
+      "present_area": "Negros",
+      "from": "1898",
+      "until": "1901",
+      "description": "Ang lungsod ay idineklara ng kapital pagkatapos ng Rebolusyong Negros ."
+    },
+    {
+      "capital": "Zamboanga City",
+      "polity": "Republika ng Zamboanga",
+      "present_area": "Zamboanga Peninsula",
+      "from": "1898",
+      "until": "1901",
+      "description": "Saklaw ng lugar ang buong Zamboanga Peninsula at inaangkin ang buong Mindanao bilang teritoryo nito."
+    },
+    {
+      "capital": "Butuan",
+      "polity": "Si Rajahnate ng Butuan",
+      "present_area": "Northeast Mindanao",
+      "from": "1001",
+      "until": "1756",
+      "description": "Si Butuan ay unang nagpasok ng mga nakasulat na tala nang ang Pangalan na si Kiling ay nagpadala ng parangal sa Song Dynasty Emperor ng China noong 1001 AD."
+    },
+    {
+      "capital": "Singhapala (kasalukuyang Cebu City)",
+      "polity": "Si Rajahnate ng Cebu",
+      "present_area": "Cebu",
+      "from": "1200s",
+      "until": "1565",
+      "description": "Ang Cebu ay itinatag ni Tamil na bumaba sa Rajah na nagngangalang Sri Lumay. Si Rajah Tupas ang huling pinuno ng isang independiyenteng Cebu hanggang sa pagsakop nito ng Spain."
+    },
+    {
+      "capital": "Batan (kasalukuyang Kalibo)",
+      "polity": "Kedatuan ng Madja-as",
+      "present_area": "Panay",
+      "from": "1200",
+      "until": "1570",
+      "description": "Ang pagtatatag ng Kastila na pag-areglo sa Oton at pagsakop sa Panay na mabisang pinatay ang pagkakaugnay."
+    },
+    {
+      "capital": "Tagbilaran",
+      "polity": "Kedatuan ng Dapitan",
+      "present_area": "Bohol",
+      "from": "1100s",
+      "until": "1563",
+      "description": "Ang Kedatuan ng Dapitan ay umiral sa Bohol mula pa noong 1100 hanggang sa pagkawasak ng Papuan Sultanate ng Ternate, kung gayon ang mga refugee ng Dapitan ay muling itinatag ang Dapitan sa hilagang Mindanao."
+    },
+    {
+      "capital": "Marawi",
+      "polity": "Confederation ng mga sultanates sa Lanao",
+      "present_area": "Lanao del Sur",
+      "from": "1640",
+      "until": "1889",
+      "description": "Noong 1640, itinatag ng Balindong Bsar ang Confederation of the Sultanates of Lanao hanggang sa pagsasanib ng Amerika noong 1889."
+    },
+    {
+      "capital": "Kuta Wato (kasalukuyang Cotabato City)",
+      "polity": "Sultanate ng Maguindanao",
+      "present_area": "Maguindanao",
+      "from": "1500",
+      "until": "1888",
+      "description": "Sakop ng sultanato ang kasalukuyang rehiyon ng Cotabato at ang Lalawigan ng Maguindanao ."
+    },
+    {
+      "capital": "Astana Putih (kasalukuyang Jolo)",
+      "polity": "Sultanate ng Sulu",
+      "present_area": "Sulu",
+      "from": "1405",
+      "until": "1915",
+      "description": "Ang Sultanate ng Sulu ay independyente hanggang 1915."
+    },
+    {
+      "capital": "Tondo",
+      "polity": "Dinastiya ng Tondo",
+      "present_area": "Metropolitan Manila",
+      "from": "c.900 CE",
+      "until": "1500",
+      "description": "Ang kaharian ng Tundun o Tondo ay itinatag bilang isang napatibay na lungsod sa bukana ng ilog Pasig na ginagawa itong isang kapital kahit bago ang 900 AD (batay sa LCI ), noong 1500 ang pagsalakay ng Imperyo ng Bruneian sa Lusung na ginawa ang Maynila na kabisera ng Kaharian ng Maynila sa gayon ay pinalitan ang kahalagahan ng Tondo dahil sa pagkawala ng battle of Manila ng Tondo ."
+    },
+    {
+      "capital": "Maynila",
+      "polity": "Kaharian ng Maynila",
+      "present_area": "Metropolitan Manila",
+      "from": "1500",
+      "until": "1570",
+      "description": "Ang pagkawasak ng Fort Seludong at ang pagtatatag ng Intramuros ay nagtapos sa pamamahala ng mga lokal na pinuno ng Muslim at dinala ang panahon ng Espanya."
+    }
+  ],
+  "meta": {
+    "title": "Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas - Free Download",
+    "description": "Talaan ng mga kabisera ng mga sinaunang kaharian, sultanato, kedatuan at republikang umiral sa kapuluan ng Pilipinas, kasama ang lugar, panahon at paglalarawan. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas | ListBase",
+    "seo_description": "Download Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Kabisera_ng_Pilipinas"
+    ]
+  }
+}

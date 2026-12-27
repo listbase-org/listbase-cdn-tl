@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-26T02:36:40.216Z",
-  "total_datasets": 625,
-  "total_records": 457562,
+  "generated": "2026-12-27T02:27:06.766Z",
+  "total_datasets": 626,
+  "total_records": 457573,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6765,6 +6765,33 @@
         "xlsx": {
           "name": "tl-mga-gobernador-heneral-ng-pilipinas_TL.xlsx",
           "size": 11697
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kabisera-ng-sinaunang-kaharian-at-republika",
+      "name": "Mga kabisera ng mga sinaunang kaharian, sultanato at republika sa Pilipinas",
+      "category": "history",
+      "record_count": 11,
+      "columns": [
+        "capital",
+        "polity",
+        "present_area",
+        "from",
+        "until",
+        "description"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kabisera_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 5866,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kabisera-ng-sinaunang-kaharian-at-republika_TL.csv",
+          "size": 2534
+        },
+        "xlsx": {
+          "name": "tl-mga-kabisera-ng-sinaunang-kaharian-at-republika_TL.xlsx",
+          "size": 8172
         }
       }
     },
