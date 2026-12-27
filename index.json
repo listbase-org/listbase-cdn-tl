@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-27T02:27:06.766Z",
-  "total_datasets": 626,
-  "total_records": 457573,
+  "generated": "2026-12-27T02:27:15.697Z",
+  "total_datasets": 627,
+  "total_records": 457603,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -7200,6 +7200,31 @@
         "xlsx": {
           "name": "tl-insidente-ng-krimen-ayon-sa-rehiyon_TL.xlsx",
           "size": 7989
+        }
+      }
+    },
+    {
+      "id": "tl-mga-hepe-ng-pambansang-pulisya",
+      "name": "Mga Hepe ng Pambansang Pulisya ng Pilipinas",
+      "category": "law",
+      "record_count": 30,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Pambansang_Pulisya_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 6022,
+      "files": {
+        "csv": {
+          "name": "tl-mga-hepe-ng-pambansang-pulisya_TL.csv",
+          "size": 1869
+        },
+        "xlsx": {
+          "name": "tl-mga-hepe-ng-pambansang-pulisya_TL.xlsx",
+          "size": 8155
         }
       }
     },
