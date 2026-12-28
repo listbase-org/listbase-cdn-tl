@@ -1,0 +1,142 @@
+{
+  "id": "tl-mga-institusyong-hesuwita",
+  "name": "Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas",
+  "title": "Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas",
+  "description": "Mga pamantasan at paaralang pinamamahalaan ng mga Heswita sa Pilipinas, kasama ang lokasyon, bilang ng mag-aaral, palayaw sa palakasan, mga kulay at taon ng pagkakatatag.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "enrollment",
+      "label": "Enrollment",
+      "type": "string"
+    },
+    {
+      "key": "sports_nickname",
+      "label": "Sports Nickname",
+      "type": "string"
+    },
+    {
+      "key": "colors",
+      "label": "Colors",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ateneo de Davao University",
+      "location": "Davao City",
+      "enrollment": "13,676",
+      "sports_nickname": "Blue Knights",
+      "colors": "blue, white",
+      "founded": "1948",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Ateneo de Manila University",
+      "location": "Quezon City , Metro Manila",
+      "enrollment": "11,465",
+      "sports_nickname": "Blue Eagles",
+      "colors": "blue, white",
+      "founded": "1859",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Ateneo de Naga University",
+      "location": "Naga , Camarines Sur",
+      "enrollment": "",
+      "sports_nickname": "Golden Knights",
+      "colors": "blue, gold",
+      "founded": "1940",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Ateneo de Zamboanga University",
+      "location": "Zamboanga City",
+      "enrollment": "10,000 approx.",
+      "sports_nickname": "Blue Eagles",
+      "colors": "blue, white",
+      "founded": "1912",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Loyola College of Culion",
+      "location": "Culion, Palawan",
+      "enrollment": "554",
+      "sports_nickname": "",
+      "colors": "black, white",
+      "founded": "1936",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Xavier University – Ateneo de Cagayan",
+      "location": "Cagayan de Oro , Misamis Oriental",
+      "enrollment": "14,564",
+      "sports_nickname": "Crusaders",
+      "colors": "blue, white",
+      "founded": "1933",
+      "type": "pamantasan"
+    },
+    {
+      "name": "Ateneo de Iloilo – Santa Maria Catholic School",
+      "location": "Iloilo City , Iloilo",
+      "enrollment": "",
+      "sports_nickname": "Blue Dragons",
+      "colors": "blue, white",
+      "founded": "1958",
+      "type": "paaralan"
+    },
+    {
+      "name": "Sacred Heart School – Ateneo de Cebu",
+      "location": "Mandaue , Cebu",
+      "enrollment": "",
+      "sports_nickname": "Blue Eagles",
+      "colors": "blue, gold, white",
+      "founded": "1955",
+      "type": "paaralan"
+    },
+    {
+      "name": "Xavier School",
+      "location": "San Juan , Metro Manila",
+      "enrollment": "4,000 approx.",
+      "sports_nickname": "Stallions",
+      "colors": "blue, gold",
+      "founded": "1957",
+      "type": "paaralan"
+    }
+  ],
+  "meta": {
+    "title": "Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas - Free Download",
+    "description": "Mga pamantasan at paaralang pinamamahalaan ng mga Heswita sa Pilipinas, kasama ang lokasyon, bilang ng mag-aaral, palayaw sa palakasan, mga kulay at taon ng pagkakatatag. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas | ListBase",
+    "seo_description": "Download Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

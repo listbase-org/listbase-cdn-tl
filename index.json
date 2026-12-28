@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-27T02:27:24.380Z",
-  "total_datasets": 628,
-  "total_records": 457638,
+  "generated": "2026-12-28T02:19:17.445Z",
+  "total_datasets": 629,
+  "total_records": 457647,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 43
+      "dataset_count": 44
     },
     {
       "id": "entertainment",
@@ -3163,6 +3163,34 @@
         "xlsx": {
           "name": "tl-metro-manila-paaralan_TL.xlsx",
           "size": 102823
+        }
+      }
+    },
+    {
+      "id": "tl-mga-institusyong-hesuwita",
+      "name": "Mga Institusyong Pang-edukasyon na Heswita sa Pilipinas",
+      "category": "education",
+      "record_count": 9,
+      "columns": [
+        "name",
+        "location",
+        "enrollment",
+        "sports_nickname",
+        "colors",
+        "founded",
+        "type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4168,
+      "files": {
+        "csv": {
+          "name": "tl-mga-institusyong-hesuwita_TL.csv",
+          "size": 1072
+        },
+        "xlsx": {
+          "name": "tl-mga-institusyong-hesuwita_TL.xlsx",
+          "size": 7445
         }
       }
     },
