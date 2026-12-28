@@ -1,0 +1,126 @@
+{
+  "id": "tl-mga-merkado-ng-radyo-ayon-sa-rehiyon",
+  "name": "Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon",
+  "title": "Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon",
+  "description": "Mga merkado ng radyo sa Pilipinas ayon sa grupo ng mga isla at rehiyon.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "island_group",
+      "label": "Island Group",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "markets",
+      "label": "Markets",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "island_group": "Luzon",
+      "region": "Pambansang Punong Rehiyon (NCR)",
+      "markets": "Metro Manila"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Rehiyon ng Ilocos (Rehiyon I)",
+      "markets": "Dagupan, Laoag, San Fernando-Agoo (La Union), Vigan-Bangued (kasama ang Abra)"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Lambak ng Cagayan (Rehiyon II)",
+      "markets": "Bayombong, Cauayan-Santiago, Tuguegarao"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Gitnang Luzon (Rehiyon III)",
+      "markets": "Cabanatuan, Olongapo-Subic, San Fernando-Angeles (Pampanga), Tarlac"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Lupaing Timog Katagalugan (CALABARZON; Rehiyon IV)",
+      "markets": "Batangas-Lipa, Lucena-San Pablo, Western Laguna"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Rehiyon ng Timog-kanlurang Katagalugan (MIMAROPA)",
+      "markets": "Calapan, Puerto Princesa, San Jose (Occidental Mindoro)"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Rehiyon ng Bicol (Rehiyon V)",
+      "markets": "Daet, Legazpi, Masbate, Naga-Iriga, Sorsogon"
+    },
+    {
+      "island_group": "Luzon",
+      "region": "Rehiyong Pampangasiwaan ng Cordillera (CAR)",
+      "markets": "Baguio, Vigan-Bangued (kasama ang Ilocos Sur)"
+    },
+    {
+      "island_group": "Visayas",
+      "region": "Kanlurang Visayas (Rehiyon VI)",
+      "markets": "Bacolod, Iloilo Kalibo, Roxas, San Jose (Antique)"
+    },
+    {
+      "island_group": "Visayas",
+      "region": "Gitnang Visayas (Rehiyon VII)",
+      "markets": "Bohol, Cebu, Dumaguete, North Cebu"
+    },
+    {
+      "island_group": "Visayas",
+      "region": "Silangang Visayas (Rehiyon VIII)",
+      "markets": "Borongan, Calbayog-Catarman, Catbalogan, Maasin-Sogod, Tacloban-Ormoc"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "Tangway ng Zamboanga (Rehiyon IX)",
+      "markets": "Dipolog, Pagadian, Zamboanga"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "Hilagang Mindanao (Rehiyon X)",
+      "markets": "Cagayan de Oro, Iligan, Malaybalay-Valencia, Ozamiz-Oroquieta"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "Rehiyon ng Davao (Rehiyon XI)",
+      "markets": "Davao, Mati"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "SOCCSKSARGEN (Rehiyon XII)",
+      "markets": "Cotabato City-Midsayap (kasama ang Lungsod Cotabato), General Santos, Kidapawan, Koronadal-Surallah, Tacurong-Isulan"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "Rehiyon ng Caraga (Rehiyon XIII)",
+      "markets": "Bislig-Trento, Butuan, San Francisco, Surigao City, Tandag"
+    },
+    {
+      "island_group": "Mindanao",
+      "region": "Rehiyong Awtonomo ng Bangsamoro sa Muslim Mindanao (BARMM)",
+      "markets": "Cotabato City-Midsayap (kasama ang Hilagang Cotabato), Sulu and Tawi-Tawi"
+    }
+  ],
+  "meta": {
+    "title": "Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon - Free Download",
+    "description": "Mga merkado ng radyo sa Pilipinas ayon sa grupo ng mga isla at rehiyon. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon | ListBase",
+    "seo_description": "Download Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

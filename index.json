@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-28T02:19:17.445Z",
-  "total_datasets": 629,
-  "total_records": 457647,
+  "generated": "2026-12-28T02:19:27.239Z",
+  "total_datasets": 630,
+  "total_records": 457664,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -3975,6 +3975,30 @@
         "xlsx": {
           "name": "tl-mga-kandidata-ng-binibining-pilipinas_TL.xlsx",
           "size": 14100
+        }
+      }
+    },
+    {
+      "id": "tl-mga-merkado-ng-radyo-ayon-sa-rehiyon",
+      "name": "Mga Merkado ng Radyo sa Pilipinas ayon sa Rehiyon",
+      "category": "entertainment",
+      "record_count": 17,
+      "columns": [
+        "island_group",
+        "region",
+        "markets"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4253,
+      "files": {
+        "csv": {
+          "name": "tl-mga-merkado-ng-radyo-ayon-sa-rehiyon_TL.csv",
+          "size": 1768
+        },
+        "xlsx": {
+          "name": "tl-mga-merkado-ng-radyo-ayon-sa-rehiyon_TL.xlsx",
+          "size": 7758
         }
       }
     },
