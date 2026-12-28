@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-28T02:19:27.239Z",
-  "total_datasets": 630,
-  "total_records": 457664,
+  "generated": "2026-12-28T02:19:36.600Z",
+  "total_datasets": 631,
+  "total_records": 457693,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 44
+      "dataset_count": 45
     },
     {
       "id": "economy",
@@ -1354,6 +1354,29 @@
         "xlsx": {
           "name": "tl-metro-manila-simbahan_TL.xlsx",
           "size": 19153
+        }
+      }
+    },
+    {
+      "id": "tl-mga-alamat-at-kwentong-bayan",
+      "name": "Mga Alamat at Kwentong-Bayang Pilipino",
+      "category": "culture",
+      "record_count": 29,
+      "columns": [
+        "title",
+        "section"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4148,
+      "files": {
+        "csv": {
+          "name": "tl-mga-alamat-at-kwentong-bayan_TL.csv",
+          "size": 1576
+        },
+        "xlsx": {
+          "name": "tl-mga-alamat-at-kwentong-bayan_TL.xlsx",
+          "size": 7429
         }
       }
     },
