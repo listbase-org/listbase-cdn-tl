@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-29T02:24:36.074Z",
-  "total_datasets": 632,
-  "total_records": 457717,
+  "generated": "2026-12-29T02:24:49.073Z",
+  "total_datasets": 633,
+  "total_records": 457752,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -17906,6 +17906,29 @@
         "xlsx": {
           "name": "tl-mga-liwasang-bayan-ng-pilipinas_TL.xlsx",
           "size": 11682
+        }
+      }
+    },
+    {
+      "id": "tl-mga-pook-palatandaan-ng-maynila",
+      "name": "Mga Pook-Palatandaan ng Lungsod ng Maynila",
+      "category": "tourism",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "type"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Maynila",
+      "updated": "2026-12",
+      "size": 4594,
+      "files": {
+        "csv": {
+          "name": "tl-mga-pook-palatandaan-ng-maynila_TL.csv",
+          "size": 1751
+        },
+        "xlsx": {
+          "name": "tl-mga-pook-palatandaan-ng-maynila_TL.xlsx",
+          "size": 7634
         }
       }
     },
