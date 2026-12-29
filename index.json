@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-28T02:19:36.600Z",
-  "total_datasets": 631,
-  "total_records": 457693,
+  "generated": "2026-12-29T02:24:36.074Z",
+  "total_datasets": 632,
+  "total_records": 457717,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -16754,6 +16754,29 @@
         "xlsx": {
           "name": "tl-mga-pahayagan-sa-pilipinas_TL.xlsx",
           "size": 9340
+        }
+      }
+    },
+    {
+      "id": "tl-mga-pangkat-etniko-sa-pilipinas",
+      "name": "Mga Pangkat Etniko sa Pilipinas",
+      "category": "society",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "group"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Mga_pangkat_etniko_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 3542,
+      "files": {
+        "csv": {
+          "name": "tl-mga-pangkat-etniko-sa-pilipinas_TL.csv",
+          "size": 1101
+        },
+        "xlsx": {
+          "name": "tl-mga-pangkat-etniko-sa-pilipinas_TL.xlsx",
+          "size": 7137
         }
       }
     },
