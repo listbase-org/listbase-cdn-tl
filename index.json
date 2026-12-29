@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-29T02:24:49.073Z",
-  "total_datasets": 633,
-  "total_records": 457752,
+  "generated": "2026-12-29T02:25:01.500Z",
+  "total_datasets": 634,
+  "total_records": 458166,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -4759,6 +4759,29 @@
         "xlsx": {
           "name": "tl-inaprubahang-dayuhang-pamumuhunan-ayon-sa-bansa_TL.xlsx",
           "size": 8186
+        }
+      }
+    },
+    {
+      "id": "tl-mga-bangkong-kooperatiba-at-rural",
+      "name": "Mga Bangkong Kooperatiba at Rural sa Pilipinas ayon sa Lalawigan",
+      "category": "finance",
+      "record_count": 414,
+      "columns": [
+        "name",
+        "location"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Tala_ng_mga_bangko_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 37800,
+      "files": {
+        "csv": {
+          "name": "tl-mga-bangkong-kooperatiba-at-rural_TL.csv",
+          "size": 17177
+        },
+        "xlsx": {
+          "name": "tl-mga-bangkong-kooperatiba-at-rural_TL.xlsx",
+          "size": 14855
         }
       }
     },
