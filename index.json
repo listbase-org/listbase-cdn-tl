@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-30T02:19:14.329Z",
+  "generated": "2026-12-30T02:19:48.009Z",
   "total_datasets": 635,
-  "total_records": 458187,
+  "total_records": 458189,
   "categories": [
     {
       "id": "agriculture",
@@ -7216,22 +7216,22 @@
       "id": "tl-pagbati-tagalog-at-sebwano",
       "name": "Mga Pagbati at Karaniwang Parirala sa Tagalog at Sebwano",
       "category": "language",
-      "record_count": 21,
+      "record_count": 23,
       "columns": [
         "tagalog",
         "cebuano"
       ],
       "source": "https://tl.wikipedia.org/wiki/Wikang_Sebwano",
       "updated": "2026-12",
-      "size": 3093,
+      "size": 3227,
       "files": {
         "csv": {
           "name": "tl-pagbati-tagalog-at-sebwano_TL.csv",
-          "size": 709
+          "size": 747
         },
         "xlsx": {
           "name": "tl-pagbati-tagalog-at-sebwano_TL.xlsx",
-          "size": 7297
+          "size": 7333
         }
       }
     },
