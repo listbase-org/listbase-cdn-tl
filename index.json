@@ -1,6 +1,6 @@
 {
   "lang": "tl",
-  "generated": "2026-12-30T02:21:27.793Z",
+  "generated": "2026-12-30T02:26:09.773Z",
   "total_datasets": 637,
   "total_records": 458213,
   "categories": [
@@ -5077,7 +5077,7 @@
     },
     {
       "id": "tl-mga-tinapay-ng-pilipinas",
-      "name": "Mga Tinapay at Kakanin sa Pagbe-baking sa Pilipinas",
+      "name": "Mga Tinapay ng Pilipinas",
       "category": "food",
       "record_count": 15,
       "columns": [
@@ -5086,15 +5086,15 @@
       ],
       "source": "https://tl.wikipedia.org/wiki/Kategorya%3AMga_tinapay_ng_Pilipinas",
       "updated": "2026-12",
-      "size": 4742,
+      "size": 4741,
       "files": {
         "csv": {
           "name": "tl-mga-tinapay-ng-pilipinas_TL.csv",
-          "size": 2511
+          "size": 2713
         },
         "xlsx": {
           "name": "tl-mga-tinapay-ng-pilipinas_TL.xlsx",
-          "size": 7932
+          "size": 7998
         }
       }
     },
