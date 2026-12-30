@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-30T02:20:00.868Z",
-  "total_datasets": 636,
-  "total_records": 458198,
+  "generated": "2026-12-30T02:21:27.793Z",
+  "total_datasets": 637,
+  "total_records": 458213,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -5072,6 +5072,29 @@
         "xlsx": {
           "name": "tl-mga-panghimagas_TL.xlsx",
           "size": 7621
+        }
+      }
+    },
+    {
+      "id": "tl-mga-tinapay-ng-pilipinas",
+      "name": "Mga Tinapay at Kakanin sa Pagbe-baking sa Pilipinas",
+      "category": "food",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kategorya%3AMga_tinapay_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 4742,
+      "files": {
+        "csv": {
+          "name": "tl-mga-tinapay-ng-pilipinas_TL.csv",
+          "size": 2511
+        },
+        "xlsx": {
+          "name": "tl-mga-tinapay-ng-pilipinas_TL.xlsx",
+          "size": 7932
         }
       }
     },
