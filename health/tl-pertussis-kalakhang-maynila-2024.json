@@ -1,0 +1,100 @@
+{
+  "id": "tl-pertussis-kalakhang-maynila-2024",
+  "name": "Pagkalat ng Pertussis sa Kalakhang Maynila (2024)",
+  "title": "Pagkalat ng Pertussis sa Kalakhang Maynila (2024)",
+  "description": "Bilang ng kaso at nasawi sa pagkalat ng pertussis sa mga lungsod ng Kalakhang Maynila noong Marso 2024.",
+  "category": "health",
+  "source": "https://tl.wikipedia.org/wiki/Pagkalat_ng_Pertussis_sa_Kalakhang_Maynila",
+  "source_url": "https://tl.wikipedia.org/wiki/Pagkalat_ng_Pertussis_sa_Kalakhang_Maynila",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "cases",
+      "label": "Cases",
+      "type": "number"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "number"
+    },
+    {
+      "key": "last_recorded",
+      "label": "Last Recorded",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "city": "Pasig",
+      "cases": 26,
+      "deaths": 2,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Lungsod Quezon",
+      "cases": 23,
+      "deaths": 2,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Taguig",
+      "cases": 13,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Maynila",
+      "cases": 10,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Caloocan",
+      "cases": 7,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Marikina",
+      "cases": 6,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Valenzuela",
+      "cases": 6,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Mandaluyong",
+      "cases": 5,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    },
+    {
+      "city": "Muntinlupa",
+      "cases": 5,
+      "deaths": 0,
+      "last_recorded": "Marso 21, 2024"
+    }
+  ],
+  "meta": {
+    "title": "Pagkalat ng Pertussis sa Kalakhang Maynila (2024) - Free Download",
+    "description": "Bilang ng kaso at nasawi sa pagkalat ng pertussis sa mga lungsod ng Kalakhang Maynila noong Marso 2024. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pagkalat ng Pertussis sa Kalakhang Maynila (2024) | ListBase",
+    "seo_description": "Download Pagkalat ng Pertussis sa Kalakhang Maynila (2024) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Pagkalat_ng_Pertussis_sa_Kalakhang_Maynila"
+    ]
+  }
+}

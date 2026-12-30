@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-30T02:19:48.009Z",
-  "total_datasets": 635,
-  "total_records": 458189,
+  "generated": "2026-12-30T02:20:00.868Z",
+  "total_datasets": 636,
+  "total_records": 458198,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -6687,6 +6687,31 @@
         "xlsx": {
           "name": "tl-pasilidad-pangkalusugan-maxicare_TL.xlsx",
           "size": 39914
+        }
+      }
+    },
+    {
+      "id": "tl-pertussis-kalakhang-maynila-2024",
+      "name": "Pagkalat ng Pertussis sa Kalakhang Maynila (2024)",
+      "category": "health",
+      "record_count": 9,
+      "columns": [
+        "city",
+        "cases",
+        "deaths",
+        "last_recorded"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Pagkalat_ng_Pertussis_sa_Kalakhang_Maynila",
+      "updated": "2026-12",
+      "size": 2720,
+      "files": {
+        "csv": {
+          "name": "tl-pertussis-kalakhang-maynila-2024_TL.csv",
+          "size": 377
+        },
+        "xlsx": {
+          "name": "tl-pertussis-kalakhang-maynila-2024_TL.xlsx",
+          "size": 6950
         }
       }
     },
