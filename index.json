@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-29T02:25:01.500Z",
-  "total_datasets": 634,
-  "total_records": 458166,
+  "generated": "2026-12-30T02:19:14.329Z",
+  "total_datasets": 635,
+  "total_records": 458187,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -7209,6 +7209,29 @@
         "xlsx": {
           "name": "tl-mga-wika-sa-pilipinas-ayon-sa-mananalita_TL.xlsx",
           "size": 6931
+        }
+      }
+    },
+    {
+      "id": "tl-pagbati-tagalog-at-sebwano",
+      "name": "Mga Pagbati at Karaniwang Parirala sa Tagalog at Sebwano",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "tagalog",
+        "cebuano"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Wikang_Sebwano",
+      "updated": "2026-12",
+      "size": 3093,
+      "files": {
+        "csv": {
+          "name": "tl-pagbati-tagalog-at-sebwano_TL.csv",
+          "size": 709
+        },
+        "xlsx": {
+          "name": "tl-pagbati-tagalog-at-sebwano_TL.xlsx",
+          "size": 7297
         }
       }
     },
