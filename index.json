@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-31T02:24:06.264Z",
-  "total_datasets": 639,
-  "total_records": 458264,
+  "generated": "2026-12-31T02:24:17.861Z",
+  "total_datasets": 640,
+  "total_records": 458275,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -17569,6 +17569,29 @@
         "xlsx": {
           "name": "tl-mga-himpilan-ng-radyo-sa-pilipinas_TL.xlsx",
           "size": 24454
+        }
+      }
+    },
+    {
+      "id": "tl-mga-kompanya-ng-telekomunikasyon",
+      "name": "Mga Kompanya ng Telekomunikasyon sa Pilipinas",
+      "category": "tech",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kategorya:Telekomunikasyong_kompanya_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 4628,
+      "files": {
+        "csv": {
+          "name": "tl-mga-kompanya-ng-telekomunikasyon_TL.csv",
+          "size": 2602
+        },
+        "xlsx": {
+          "name": "tl-mga-kompanya-ng-telekomunikasyon_TL.xlsx",
+          "size": 7764
         }
       }
     },
