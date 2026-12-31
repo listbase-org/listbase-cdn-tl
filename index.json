@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-31T02:23:54.494Z",
-  "total_datasets": 638,
-  "total_records": 458231,
+  "generated": "2026-12-31T02:24:06.264Z",
+  "total_datasets": 639,
+  "total_records": 458264,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -16549,6 +16549,29 @@
         "xlsx": {
           "name": "tl-mga-babala-ng-bagyo-psws_TL.xlsx",
           "size": 7857
+        }
+      }
+    },
+    {
+      "id": "tl-mga-imbentor-at-siyentipiko",
+      "name": "Mga Imbentor at Siyentipiko ng Pilipinas",
+      "category": "science",
+      "record_count": 33,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kategorya:Mga_imbentor_at_siyentipiko_ng_Pilipinas",
+      "updated": "2026-12",
+      "size": 10222,
+      "files": {
+        "csv": {
+          "name": "tl-mga-imbentor-at-siyentipiko_TL.csv",
+          "size": 7182
+        },
+        "xlsx": {
+          "name": "tl-mga-imbentor-at-siyentipiko_TL.xlsx",
+          "size": 9952
         }
       }
     },
