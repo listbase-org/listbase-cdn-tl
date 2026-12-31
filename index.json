@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2026-12-30T02:26:09.773Z",
-  "total_datasets": 637,
-  "total_records": 458213,
+  "generated": "2026-12-31T02:23:54.494Z",
+  "total_datasets": 638,
+  "total_records": 458231,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -2209,6 +2209,29 @@
         "xlsx": {
           "name": "tl-mga-kompanyang-nakahimpil-sa-pilipinas_TL.xlsx",
           "size": 11041
+        }
+      }
+    },
+    {
+      "id": "tl-mga-negosyanteng-pilipino",
+      "name": "Mga Negosyante mula sa Pilipinas",
+      "category": "economy",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Kategorya:Mga_negosyante_mula_sa_Pilipinas",
+      "updated": "2026-12",
+      "size": 5789,
+      "files": {
+        "csv": {
+          "name": "tl-mga-negosyanteng-pilipino_TL.csv",
+          "size": 3550
+        },
+        "xlsx": {
+          "name": "tl-mga-negosyanteng-pilipino_TL.xlsx",
+          "size": 8483
         }
       }
     },
