@@ -1,12 +1,12 @@
 {
   "lang": "tl",
-  "generated": "2026-12-31T02:24:17.861Z",
-  "total_datasets": 640,
-  "total_records": 458275,
+  "generated": "2027-01-01T02:21:55.687Z",
+  "total_datasets": 641,
+  "total_records": 458289,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -102,6 +102,30 @@
     }
   ],
   "datasets": [
+    {
+      "id": "tl-asf-mga-pinatay-na-baboy-2019-2020",
+      "name": "Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020)",
+      "category": "agriculture",
+      "record_count": 14,
+      "columns": [
+        "location",
+        "region",
+        "culled_count"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Pagkalat_ng_ASF_sa_Pilipinas_ng_2019%E2%80%9320",
+      "updated": "2027-01",
+      "size": 3335,
+      "files": {
+        "csv": {
+          "name": "tl-asf-mga-pinatay-na-baboy-2019-2020_TL.csv",
+          "size": 560
+        },
+        "xlsx": {
+          "name": "tl-asf-mga-pinatay-na-baboy-2019-2020_TL.xlsx",
+          "size": 7147
+        }
+      }
+    },
     {
       "id": "tl-imbentaryo-ng-hayop-at-manok-1950-2026",
       "name": "Imbentaryo ng mga Hayop at Manok sa Pilipinas (1950–2026)",

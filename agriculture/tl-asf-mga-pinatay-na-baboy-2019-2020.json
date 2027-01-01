@@ -1,0 +1,111 @@
+{
+  "id": "tl-asf-mga-pinatay-na-baboy-2019-2020",
+  "name": "Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020)",
+  "title": "Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020)",
+  "description": "Bilang ng mga pinatay na hayop ayon sa lokasyon at rehiyon sa panahon ng pagkalat ng African Swine Fever sa Pilipinas noong 2019–2020.",
+  "category": "agriculture",
+  "source": "https://tl.wikipedia.org/wiki/Pagkalat_ng_ASF_sa_Pilipinas_ng_2019%E2%80%9320",
+  "source_url": "https://tl.wikipedia.org/wiki/Pagkalat_ng_ASF_sa_Pilipinas_ng_2019%E2%80%9320",
+  "updated": "2027-01",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "culled_count",
+      "label": "Culled Count",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "location": "Rizal",
+      "region": "Calabarzon",
+      "culled_count": 14300
+    },
+    {
+      "location": "Davao Occidental",
+      "region": "Rehiyon ng Davao",
+      "culled_count": 6624
+    },
+    {
+      "location": "Pangasinan",
+      "region": "Rehiyon ng Ilocos",
+      "culled_count": 6000
+    },
+    {
+      "location": "Lungsod ng Davao",
+      "region": "Rehiyon ng Davao",
+      "culled_count": 3564
+    },
+    {
+      "location": "Davao del Sur",
+      "region": "Rehiyon ng Davao",
+      "culled_count": 2039
+    },
+    {
+      "location": "Batangas",
+      "region": "Calabarzon",
+      "culled_count": 1400
+    },
+    {
+      "location": "Isabela",
+      "region": "Lambak ng Cagayan",
+      "culled_count": 1137
+    },
+    {
+      "location": "Bulacan",
+      "region": "Gitnang Luzon",
+      "culled_count": 1023
+    },
+    {
+      "location": "Laguna",
+      "region": "Calabarzon",
+      "culled_count": 1000
+    },
+    {
+      "location": "Camarines Sur",
+      "region": "Rehiyon ng Bicol",
+      "culled_count": 736
+    },
+    {
+      "location": "Nueva Vizcaya",
+      "region": "Gitnang Luzon",
+      "culled_count": 217
+    },
+    {
+      "location": "Lungsod Quezon",
+      "region": "Kalakhang Maynila",
+      "culled_count": 400
+    },
+    {
+      "location": "Albay",
+      "region": "Rehiyon ng Bicol",
+      "culled_count": 100
+    },
+    {
+      "location": "Timog Cotabato",
+      "region": "Soccsksargen",
+      "culled_count": 42
+    }
+  ],
+  "meta": {
+    "title": "Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020) - Free Download",
+    "description": "Bilang ng mga pinatay na hayop ayon sa lokasyon at rehiyon sa panahon ng pagkalat ng African Swine Fever sa Pilipinas noong 2019–2020. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020) | ListBase",
+    "seo_description": "Download Mga Pinatay na Hayop sa Pagkalat ng African Swine Fever sa Pilipinas (2019–2020) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Pagkalat_ng_ASF_sa_Pilipinas_ng_2019%E2%80%9320"
+    ]
+  }
+}
