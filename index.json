@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2027-01-01T02:22:06.344Z",
-  "total_datasets": 642,
-  "total_records": 458325,
+  "generated": "2027-01-01T02:22:15.128Z",
+  "total_datasets": 643,
+  "total_records": 458375,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -17889,6 +17889,31 @@
         "xlsx": {
           "name": "tl-mga-sona-ng-oras-sa-asean_TL.xlsx",
           "size": 7322
+        }
+      }
+    },
+    {
+      "id": "tl-mmff-mga-lugar-ng-gabi-ng-parangal",
+      "name": "Mga Lugar ng Gabi ng Parangal ng Paligsahan ng mga Pelikula ng Kalakhang Maynila (1975–2024)",
+      "category": "time",
+      "record_count": 50,
+      "columns": [
+        "edition",
+        "year",
+        "venue",
+        "city"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Paligsahan_ng_mga_Pelikula_ng_Kalakhang_Maynila",
+      "updated": "2027-01",
+      "size": 8437,
+      "files": {
+        "csv": {
+          "name": "tl-mmff-mga-lugar-ng-gabi-ng-parangal_TL.csv",
+          "size": 2714
+        },
+        "xlsx": {
+          "name": "tl-mmff-mga-lugar-ng-gabi-ng-parangal_TL.xlsx",
+          "size": 8245
         }
       }
     },
