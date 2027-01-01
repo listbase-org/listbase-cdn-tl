@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2027-01-01T02:21:55.687Z",
-  "total_datasets": 641,
-  "total_records": 458289,
+  "generated": "2027-01-01T02:22:06.344Z",
+  "total_datasets": 642,
+  "total_records": 458325,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -7972,6 +7972,29 @@
         "xlsx": {
           "name": "tl-mga-pilipinong-mang-aawit-at-musikero_TL.xlsx",
           "size": 19815
+        }
+      }
+    },
+    {
+      "id": "tl-pambansang-paligsahan-ng-musika-artistang-kabataan",
+      "name": "Mga Artistang Nakalista sa Pambansang Paligsahan ng Musika ng mga Artistang Kabataan",
+      "category": "music",
+      "record_count": 36,
+      "columns": [
+        "category",
+        "name"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Pambansang_Paligsahan_ng_Musika_ng_mga_Artistang_Kabataan",
+      "updated": "2027-01",
+      "size": 5172,
+      "files": {
+        "csv": {
+          "name": "tl-pambansang-paligsahan-ng-musika-artistang-kabataan_TL.csv",
+          "size": 1680
+        },
+        "xlsx": {
+          "name": "tl-pambansang-paligsahan-ng-musika-artistang-kabataan_TL.xlsx",
+          "size": 7628
         }
       }
     },
