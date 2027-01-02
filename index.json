@@ -1,8 +1,8 @@
 {
   "lang": "tl",
-  "generated": "2027-01-01T02:22:15.128Z",
-  "total_datasets": 643,
-  "total_records": 458375,
+  "generated": "2027-01-02T02:23:08.491Z",
+  "total_datasets": 644,
+  "total_records": 458393,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -6493,6 +6493,37 @@
         "xlsx": {
           "name": "tl-bilang-ng-manggagamot-ng-gobyerno-ayon-sa-rehiyon_TL.xlsx",
           "size": 9428
+        }
+      }
+    },
+    {
+      "id": "tl-covid-19-ayon-sa-rehiyon-abril-2020",
+      "name": "Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020)",
+      "category": "health",
+      "record_count": 18,
+      "columns": [
+        "region",
+        "cases",
+        "deaths",
+        "deaths_percent",
+        "active",
+        "active_percent",
+        "recovered",
+        "recovered_percent",
+        "unconfirmed",
+        "unconfirmed_percent"
+      ],
+      "source": "https://tl.wikipedia.org/wiki/Pandemya_ng_COVID-19_sa_Pilipinas",
+      "updated": "2027-01",
+      "size": 7705,
+      "files": {
+        "csv": {
+          "name": "tl-covid-19-ayon-sa-rehiyon-abril-2020_TL.csv",
+          "size": 1338
+        },
+        "xlsx": {
+          "name": "tl-covid-19-ayon-sa-rehiyon-abril-2020_TL.xlsx",
+          "size": 8106
         }
       }
     },

@@ -1,0 +1,292 @@
+{
+  "id": "tl-covid-19-ayon-sa-rehiyon-abril-2020",
+  "name": "Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020)",
+  "title": "Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020)",
+  "description": "Makasaysayang tala ng mga kaso, namatay, aktibong kaso, at gumaling sa COVID-19 sa bawat rehiyon ng Pilipinas noong ika-15 ng Abril 2020.",
+  "category": "health",
+  "source": "https://tl.wikipedia.org/wiki/Pandemya_ng_COVID-19_sa_Pilipinas",
+  "source_url": "https://tl.wikipedia.org/wiki/Pandemya_ng_COVID-19_sa_Pilipinas",
+  "updated": "2027-01",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "cases",
+      "label": "Cases",
+      "type": "number"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "number"
+    },
+    {
+      "key": "deaths_percent",
+      "label": "Deaths Percent",
+      "type": "number"
+    },
+    {
+      "key": "active",
+      "label": "Active",
+      "type": "number"
+    },
+    {
+      "key": "active_percent",
+      "label": "Active Percent",
+      "type": "number"
+    },
+    {
+      "key": "recovered",
+      "label": "Recovered",
+      "type": "number"
+    },
+    {
+      "key": "recovered_percent",
+      "label": "Recovered Percent",
+      "type": "number"
+    },
+    {
+      "key": "unconfirmed",
+      "label": "Unconfirmed",
+      "type": "number"
+    },
+    {
+      "key": "unconfirmed_percent",
+      "label": "Unconfirmed Percent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Kalakhang Maynila",
+      "cases": "3785",
+      "deaths": "207",
+      "deaths_percent": "5.5",
+      "active": "2374",
+      "active_percent": "62.7",
+      "recovered": "203",
+      "recovered_percent": "5.4",
+      "unconfirmed": "1001",
+      "unconfirmed_percent": "26.4"
+    },
+    {
+      "region": "Cordillera",
+      "cases": "23",
+      "deaths": "1",
+      "deaths_percent": "4.3",
+      "active": "13",
+      "active_percent": "56.5",
+      "recovered": "8",
+      "recovered_percent": "34.8",
+      "unconfirmed": "1",
+      "unconfirmed_percent": "4.3"
+    },
+    {
+      "region": "Rehiyon ng Ilocos",
+      "cases": "61",
+      "deaths": "10",
+      "deaths_percent": "16.4",
+      "active": "34",
+      "active_percent": "55.7",
+      "recovered": "2",
+      "recovered_percent": "3.3",
+      "unconfirmed": "15",
+      "unconfirmed_percent": "24.6"
+    },
+    {
+      "region": "Lambak ng Cagayan",
+      "cases": "35",
+      "deaths": "1",
+      "deaths_percent": "2.9",
+      "active": "17",
+      "active_percent": "48.6",
+      "recovered": "11",
+      "recovered_percent": "31.4",
+      "unconfirmed": "6",
+      "unconfirmed_percent": "17.1"
+    },
+    {
+      "region": "Gitnang Luzon",
+      "cases": "285",
+      "deaths": "25",
+      "deaths_percent": "8.8",
+      "active": "185",
+      "active_percent": "64.9",
+      "recovered": "13",
+      "recovered_percent": "4.6",
+      "unconfirmed": "62",
+      "unconfirmed_percent": "21.8"
+    },
+    {
+      "region": "Calabarzon",
+      "cases": "818",
+      "deaths": "62",
+      "deaths_percent": "7.6",
+      "active": "498",
+      "active_percent": "60.9",
+      "recovered": "39",
+      "recovered_percent": "4.8",
+      "unconfirmed": "219",
+      "unconfirmed_percent": "26.8"
+    },
+    {
+      "region": "Mimaropa",
+      "cases": "15",
+      "deaths": "2",
+      "deaths_percent": "13.3",
+      "active": "6",
+      "active_percent": "40",
+      "recovered": "6",
+      "recovered_percent": "40",
+      "unconfirmed": "1",
+      "unconfirmed_percent": "6.67"
+    },
+    {
+      "region": "Kabikulan",
+      "cases": "28",
+      "deaths": "1",
+      "deaths_percent": "3.6",
+      "active": "17",
+      "active_percent": "60.7",
+      "recovered": "1",
+      "recovered_percent": "3.6",
+      "unconfirmed": "9",
+      "unconfirmed_percent": "32.1"
+    },
+    {
+      "region": "Kanlurang Kabisayaan",
+      "cases": "47",
+      "deaths": "7",
+      "deaths_percent": "14.9",
+      "active": "14",
+      "active_percent": "29.8",
+      "recovered": "0",
+      "recovered_percent": "0.0",
+      "unconfirmed": "26",
+      "unconfirmed_percent": "25.5"
+    },
+    {
+      "region": "Gitnang Kabisayaan",
+      "cases": "98",
+      "deaths": "9",
+      "deaths_percent": "9.2",
+      "active": "11",
+      "active_percent": "13.3",
+      "recovered": "19",
+      "recovered_percent": "19.4",
+      "unconfirmed": "59",
+      "unconfirmed_percent": "60.2"
+    },
+    {
+      "region": "Silangang Kabisayaan",
+      "cases": "7",
+      "deaths": "0",
+      "deaths_percent": "0.0",
+      "active": "4",
+      "active_percent": "57.1",
+      "recovered": "1",
+      "recovered_percent": "14.3",
+      "unconfirmed": "2",
+      "unconfirmed_percent": "28.6"
+    },
+    {
+      "region": "Tangway ng Zamboanga",
+      "cases": "12",
+      "deaths": "0",
+      "deaths_percent": "0.0",
+      "active": "10",
+      "active_percent": "83.3",
+      "recovered": "1",
+      "recovered_percent": "8.3",
+      "unconfirmed": "1",
+      "unconfirmed_percent": "8.3"
+    },
+    {
+      "region": "Hilagang Mindanao",
+      "cases": "12",
+      "deaths": "3",
+      "deaths_percent": "25",
+      "active": "5",
+      "active_percent": "41.7",
+      "recovered": "3",
+      "recovered_percent": "25",
+      "unconfirmed": "1",
+      "unconfirmed_percent": "8.3"
+    },
+    {
+      "region": "Rehiyon ng Davao",
+      "cases": "97",
+      "deaths": "16",
+      "deaths_percent": "16.5",
+      "active": "38",
+      "active_percent": "39.2",
+      "recovered": "39",
+      "recovered_percent": "40.2",
+      "unconfirmed": "5",
+      "unconfirmed_percent": "6.2"
+    },
+    {
+      "region": "Soccsksargen",
+      "cases": "17",
+      "deaths": "1",
+      "deaths_percent": "5.9",
+      "active": "8",
+      "active_percent": "47.1",
+      "recovered": "3",
+      "recovered_percent": "17.6",
+      "unconfirmed": "5",
+      "unconfirmed_percent": "29.4"
+    },
+    {
+      "region": "Caraga",
+      "cases": "1",
+      "deaths": "0",
+      "deaths_percent": "0.0",
+      "active": "1",
+      "active_percent": "100",
+      "recovered": "0",
+      "recovered_percent": "0.0",
+      "unconfirmed": "0",
+      "unconfirmed_percent": "0.0"
+    },
+    {
+      "region": "Bangsamoro",
+      "cases": "9",
+      "deaths": "3",
+      "deaths_percent": "33.3",
+      "active": "5",
+      "active_percent": "55.6",
+      "recovered": "1",
+      "recovered_percent": "11.1",
+      "unconfirmed": "0",
+      "unconfirmed_percent": "0.0"
+    },
+    {
+      "region": "Pilipinas",
+      "cases": "5453",
+      "deaths": "349",
+      "deaths_percent": "6.4",
+      "active": "3253",
+      "active_percent": "59.7",
+      "recovered": "353",
+      "recovered_percent": "6.5",
+      "unconfirmed": "1498",
+      "unconfirmed_percent": "27.5"
+    }
+  ],
+  "meta": {
+    "title": "Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020) - Free Download",
+    "description": "Makasaysayang tala ng mga kaso, namatay, aktibong kaso, at gumaling sa COVID-19 sa bawat rehiyon ng Pilipinas noong ika-15 ng Abril 2020. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020) | ListBase",
+    "seo_description": "Download Mga Kaso ng COVID-19 sa Pilipinas ayon sa Rehiyon (15 Abril 2020) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tl.wikipedia.org/wiki/Pandemya_ng_COVID-19_sa_Pilipinas"
+    ]
+  }
+}
